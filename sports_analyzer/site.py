@@ -65,20 +65,34 @@ def _decorate_payload(raw_payload: dict) -> dict:
     all_matches: list[dict] = []
     rankings: list[dict] = []
 
+    football_mode = "live" if any(payload.get("upcoming_detail") for payload in football.values()) else "offline"
+    nba_mode = "live" if nba.get("upcoming_detail") else "offline"
+
     for competition, payload in football.items():
         for row in payload["power_table"]:
             rankings.append({"sport": "football", "competition": competition, "competition_label": COMPETITION_LABELS[competition], **row})
+        details = {
+            (item["home_team"], item["away_team"]): item for item in payload.get("upcoming_detail", [])
+        }
         for projection in payload["projections"]:
             favorite = projection["home_team"] if projection["home_win_prob"] >= projection["away_win_prob"] else projection["away_team"]
             favorite_prob = max(projection["home_win_prob"], projection["away_win_prob"])
+            detail = details.get((projection["home_team"], projection["away_team"]), {})
+            metrics = detail.get("metrics", {})
             item = {
                 "sport": "football",
                 "sport_label": SPORT_LABELS["football"],
                 "competition": competition,
                 "competition_label": COMPETITION_LABELS[competition],
+                "mode": football_mode,
                 "favorite": favorite,
                 "favorite_prob": favorite_prob,
                 "confidence_bucket": _confidence_bucket(projection["confidence"]),
+                "date": detail.get("date"),
+                "home_abbr": detail.get("home_abbr", projection["home_team"][:3].upper()),
+                "away_abbr": detail.get("away_abbr", projection["away_team"][:3].upper()),
+                "home_metrics": metrics.get("home", {}),
+                "away_metrics": metrics.get("away", {}),
                 **projection,
             }
             item["analysis_text"] = _recommendation_text(item, "football")
@@ -86,17 +100,28 @@ def _decorate_payload(raw_payload: dict) -> dict:
 
     for row in nba["power_table"]:
         rankings.append({"sport": "nba", "competition": "nba", "competition_label": "NBA", **row})
+    nba_details = {
+        (item["home_team"], item["away_team"]): item for item in nba.get("upcoming_detail", [])
+    }
     for projection in nba["projections"]:
         favorite = projection["home_team"] if projection["home_win_prob"] >= projection["away_win_prob"] else projection["away_team"]
         favorite_prob = max(projection["home_win_prob"], projection["away_win_prob"])
+        detail = nba_details.get((projection["home_team"], projection["away_team"]), {})
+        metrics = detail.get("metrics", {})
         item = {
             "sport": "nba",
             "sport_label": SPORT_LABELS["nba"],
             "competition": "nba",
             "competition_label": "NBA",
+            "mode": nba_mode,
             "favorite": favorite,
             "favorite_prob": favorite_prob,
             "confidence_bucket": _confidence_bucket(projection["confidence"]),
+            "date": detail.get("date"),
+            "home_abbr": detail.get("home_abbr", projection["home_team"][:3].upper()),
+            "away_abbr": detail.get("away_abbr", projection["away_team"][:3].upper()),
+            "home_metrics": metrics.get("home", {}),
+            "away_metrics": metrics.get("away", {}),
             **projection,
         }
         item["analysis_text"] = _recommendation_text(item, "nba")
@@ -112,6 +137,9 @@ def _decorate_payload(raw_payload: dict) -> dict:
         "nba_games": len([m for m in all_matches if m["sport"] == "nba"]),
         "competitions": len(FOOTBALL_COMPETITIONS) + 1,
         "updated_at": raw_payload["generated_at"],
+        "top_picks": len(raw_payload["top_picks"]),
+        "mode": "live" if football_mode == "live" or nba_mode == "live" else "offline",
+        "sports": 2,
     }
     return raw_payload
 
@@ -224,6 +252,14 @@ def render_dashboard_html(payload: dict) -> str:
     .detail-grid { display:grid; grid-template-columns: repeat(2, 1fr); gap: 12px; margin-top: 14px; }
     .detail-item { background: rgba(255,255,255,.03); border-radius: 14px; padding: 12px; border: 1px solid var(--line); }
     .detail-item span { display:block; color: var(--muted); font-size: 12px; margin-bottom: 6px; }
+    .metric-bars { display:grid; gap:10px; margin-top:14px; }
+    .metric-bar { display:grid; gap:6px; }
+    .metric-bar-head { display:flex; justify-content:space-between; font-size:12px; color: var(--muted); }
+    .metric-track { height:10px; border-radius:999px; background: rgba(255,255,255,.06); overflow:hidden; position:relative; }
+    .metric-fill { height:100%; border-radius:999px; background: linear-gradient(90deg, var(--accent), var(--accent-2)); }
+    .explain { display:inline-flex; align-items:center; justify-content:center; width:18px; height:18px; border-radius:50%; border:1px solid var(--line); color:var(--muted); font-size:11px; cursor:help; }
+    .team-line { display:flex; align-items:center; gap:10px; }
+    .team-token { width:38px; height:38px; border-radius:12px; background: rgba(255,255,255,.05); border:1px solid var(--line); display:flex; align-items:center; justify-content:center; font-weight:800; }
     .ranking-wrap { display:grid; grid-template-columns: repeat(2, 1fr); gap: 18px; }
     .ranking-card { padding: 20px; }
     table { width:100%; border-collapse: collapse; }
@@ -333,7 +369,7 @@ def render_dashboard_html(payload: dict) -> str:
       <div class=\"section-head\">
         <div>
           <h3>Picks destacados</h3>
-          <p>Selección visual de los escenarios con mejor mezcla de favoritismo y confianza.</p>
+          <p>Selección visual de los escenarios con mejor mezcla de favoritismo y confianza. <span class="explain" title="Picks destacados basados en probabilidad favorita + confianza del modelo heurístico">?</span></p>
         </div>
       </div>
       <div class=\"picks-grid\" id=\"topPicks\"></div>
@@ -343,7 +379,7 @@ def render_dashboard_html(payload: dict) -> str:
       <div class=\"section-head\">
         <div>
           <h3>Partidos y juegos analizados</h3>
-          <p>Cards escaneables con detalles expandibles para leer cada enfrentamiento sin salir del panel.</p>
+          <p>Cards escaneables con detalle ampliado del modelo. <span class="explain" title="Modelo basado en Elo, forma reciente, ataque y defensa. En NBA también usa net rating simplificado.">?</span></p>
         </div>
         <div class=\"subtle\"><span id=\"matchCounter\">0</span> resultados visibles</div>
       </div>
@@ -355,7 +391,7 @@ def render_dashboard_html(payload: dict) -> str:
       <div class=\"section-head\">
         <div>
           <h3>Rankings de fuerza</h3>
-          <p>Lectura de poder relativo por equipo, forma reciente y performance ofensiva y defensiva.</p>
+          <p>Lectura de poder relativo por equipo, forma reciente y performance ofensiva y defensiva. <span class="explain" title="Strength index: combinación heurística de rating, forma y producción ofensiva/defensiva.">?</span></p>
         </div>
       </div>
       <div class=\"ranking-wrap\" id=\"rankingsWrap\"></div>
@@ -403,6 +439,10 @@ def render_dashboard_html(payload: dict) -> str:
         ['Partidos de fútbol', data.summary.football_matches],
         ['Juegos NBA', data.summary.nba_games],
         ['Competiciones', data.summary.competitions],
+        ['Picks destacados', data.summary.top_picks],
+        ['Deportes cubiertos', data.summary.sports],
+        ['Modo actual', data.summary.mode],
+        ['Última actualización', new Date(data.summary.updated_at).toLocaleTimeString()],
       ];
       kpiContainer.innerHTML = items.map(([label, value]) => `
         <article class="panel kpi">
@@ -424,7 +464,7 @@ def render_dashboard_html(payload: dict) -> str:
               <span class="badge">${item.competition_label}</span>
             </div>
             <h4>${escapeHtml(item.home_team)} vs ${escapeHtml(item.away_team)}</h4>
-            <div class="subtle">Favorito: <span class="favorite">${escapeHtml(item.favorite)}</span></div>
+            <div class="subtle">Favorito: <span class="favorite">${escapeHtml(item.favorite)}</span> · ${item.date ? new Date(item.date).toLocaleString() : 'Fecha pendiente'}</div>
             <p class="summary-line">${escapeHtml(item.analysis_text)}</p>
             <div class="odds-row">
               <div class="odd"><span>Local</span><strong>${formatPct(item.home_win_prob)}</strong></div>
@@ -463,8 +503,8 @@ def render_dashboard_html(payload: dict) -> str:
                   <span class="badge">${item.competition_label}</span>
                   <span class="badge conf-${item.confidence_bucket}">${confidenceLabel(item.confidence)}</span>
                 </div>
-                <h4>${escapeHtml(item.home_team)} vs ${escapeHtml(item.away_team)}</h4>
-                <div class="subtle">Favorito: <span class="favorite">${escapeHtml(item.favorite)}</span> · Marcador esperado: ${formatScore(item.expected_home_score, item.expected_away_score)}</div>
+                <div class="team-line"><div class="team-token">${escapeHtml(item.home_abbr)}</div><h4>${escapeHtml(item.home_team)} vs ${escapeHtml(item.away_team)}</h4><div class="team-token">${escapeHtml(item.away_abbr)}</div></div>
+                <div class="subtle">${item.date ? new Date(item.date).toLocaleString() + ' · ' : ''}Favorito: <span class="favorite">${escapeHtml(item.favorite)}</span> · Marcador esperado: ${formatScore(item.expected_home_score, item.expected_away_score)}</div>
               </div>
               <div class="subtle">Prob. favorita<br><strong>${formatPct(item.favorite_prob)}</strong></div>
             </div>
@@ -481,8 +521,26 @@ def render_dashboard_html(payload: dict) -> str:
                 <div class="detail-item"><span>Confianza</span><strong>${formatPct(item.confidence)}</strong></div>
                 <div class="detail-item"><span>Producción esperada local</span><strong>${item.expected_home_score}</strong></div>
                 <div class="detail-item"><span>Producción esperada visitante</span><strong>${item.expected_away_score}</strong></div>
-                <div class="detail-item"><span>Contexto</span><strong>${escapeHtml(item.competition_label)} · ${escapeHtml(item.sport_label)}</strong></div>
+                <div class="detail-item"><span>Contexto</span><strong>${escapeHtml(item.competition_label)} · ${escapeHtml(item.sport_label)} · ${escapeHtml(item.mode)}</strong></div>
                 <div class="detail-item"><span>Lectura rápida</span><strong>${escapeHtml(item.analysis_text)}</strong></div>
+              </div>
+              <div class="metric-bars">
+                <div class="metric-bar">
+                  <div class="metric-bar-head"><span>Elo comparado</span><span>${(item.home_metrics.rating || 1500).toFixed(1)} vs ${(item.away_metrics.rating || 1500).toFixed(1)}</span></div>
+                  <div class="metric-track"><div class="metric-fill" style="width:${Math.max(8, Math.min(92, ((item.home_metrics.rating || 1500) / ((item.home_metrics.rating || 1500) + (item.away_metrics.rating || 1500))) * 100))}%"></div></div>
+                </div>
+                <div class="metric-bar">
+                  <div class="metric-bar-head"><span>Forma reciente</span><span>${((item.home_metrics.form || 0)).toFixed(3)} vs ${((item.away_metrics.form || 0)).toFixed(3)}</span></div>
+                  <div class="metric-track"><div class="metric-fill" style="width:${Math.max(8, Math.min(92, ((((item.home_metrics.form || 0)+1) / (((item.home_metrics.form || 0)+1) + ((item.away_metrics.form || 0)+1))) * 100))}%"></div></div>
+                </div>
+                <div class="metric-bar">
+                  <div class="metric-bar-head"><span>Ataque</span><span>${((item.home_metrics.offense || 0)).toFixed(2)} vs ${((item.away_metrics.offense || 0)).toFixed(2)}</span></div>
+                  <div class="metric-track"><div class="metric-fill" style="width:${Math.max(8, Math.min(92, (((item.home_metrics.offense || 0.01) / ((item.home_metrics.offense || 0.01) + (item.away_metrics.offense || 0.01))) * 100))}%"></div></div>
+                </div>
+                <div class="metric-bar">
+                  <div class="metric-bar-head"><span>${item.sport === 'nba' ? 'Net rating simplificado' : 'Solidez defensiva'}</span><span>${item.sport === 'nba' ? ((item.home_metrics.net || 0)).toFixed(2) + ' vs ' + ((item.away_metrics.net || 0)).toFixed(2) : ((item.home_metrics.defense || 0)).toFixed(2) + ' vs ' + ((item.away_metrics.defense || 0)).toFixed(2)}</span></div>
+                  <div class="metric-track"><div class="metric-fill" style="width:${item.sport === 'nba' ? Math.max(8, Math.min(92, ((((item.home_metrics.net || 0)+10) / (((item.home_metrics.net || 0)+10) + ((item.away_metrics.net || 0)+10))) * 100)) : Math.max(8, Math.min(92, (((item.away_metrics.defense || 0.01) / ((item.home_metrics.defense || 0.01) + (item.away_metrics.defense || 0.01))) * 100))}%"></div></div>
+                </div>
               </div>
             </details>
           </article>
