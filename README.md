@@ -16,7 +16,8 @@ Analizador local de partidos de fútbol y NBA.
 
 - CLI local
 - Funciona sin claves API
-- Usa datasets de ejemplo incluidos
+- Usa datos reales próximos desde ESPN público cuando se activa `--live`
+- Tiene fallback local offline con datasets incluidos
 - Análisis basado en forma reciente, rating Elo, producción ofensiva y solidez defensiva
 - Reportes legibles en consola y en JSON
 
@@ -30,22 +31,34 @@ pip install -r requirements.txt
 
 ## Uso
 
-Reporte de fútbol:
+Reporte de fútbol offline:
 
 ```bash
 python3 -m sports_analyzer football --competition premier_league --top 5
 ```
 
-Reporte de Champions:
+Reporte de próximos partidos reales de fútbol:
 
 ```bash
-python3 -m sports_analyzer football --competition champions_league --format json
+python3 -m sports_analyzer football --competition premier_league --live --days-ahead 5 --top 5
 ```
 
-Reporte NBA:
+Reporte de Champions en JSON:
+
+```bash
+python3 -m sports_analyzer football --competition champions_league --live --days-ahead 7 --format json
+```
+
+Reporte NBA offline:
 
 ```bash
 python3 -m sports_analyzer nba --top 5
+```
+
+Reporte de próximos juegos reales NBA:
+
+```bash
+python3 -m sports_analyzer nba --live --days-ahead 7 --top 5
 ```
 
 Ver competiciones:
@@ -82,4 +95,4 @@ python3 -m sports_analyzer competitions
 
 ## Notas
 
-El proyecto está preparado para poder añadir proveedores remotos en el futuro, pero por defecto funciona offline con datos incluidos.
+En modo `--live`, consulta endpoints públicos de ESPN para próximos partidos y juegos. El modelo de predicción combina esos calendarios con forma histórica local o reciente.

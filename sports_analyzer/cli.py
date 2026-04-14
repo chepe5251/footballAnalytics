@@ -4,6 +4,8 @@ import argparse
 
 from sports_analyzer.analyzers.football import FootballAnalyzer
 from sports_analyzer.analyzers.nba import NBAAnalyzer
+from sports_analyzer.history import football_history, nba_history
+from sports_analyzer.live import build_live_football_payload, build_live_nba_payload
 from sports_analyzer.providers.sample_data import SampleDataProvider
 from sports_analyzer.reporting import render_json, render_power_table, render_projections, rows_to_payload
 
@@ -18,10 +20,14 @@ def build_parser() -> argparse.ArgumentParser:
     football = subparsers.add_parser("football", help="Análisis de fútbol")
     football.add_argument("--competition", required=True)
     football.add_argument("--top", type=int, default=5)
+    football.add_argument("--days-ahead", type=int, default=7)
+    football.add_argument("--live", action="store_true")
     football.add_argument("--format", choices=["table", "json"], default="table")
 
     nba = subparsers.add_parser("nba", help="Análisis NBA")
     nba.add_argument("--top", type=int, default=5)
+    nba.add_argument("--days-ahead", type=int, default=7)
+    nba.add_argument("--live", action="store_true")
     nba.add_argument("--format", choices=["table", "json"], default="table")
 
     return parser
@@ -34,7 +40,17 @@ def run_competitions() -> None:
     print("nba")
 
 
-def run_football(competition: str, top: int, output_format: str) -> None:
+def run_football(competition: str, top: int, days_ahead: int, live: bool, output_format: str) -> None:
+    if live:
+        payload = build_live_football_payload(competition, days_ahead, top)
+        if output_format == "json":
+            render_json(payload)
+            return
+        render_power_table([FootballAnalyzer().power_table(football_history(competition))[:top]][0], f"Power ranking {competition}")
+        from sports_analyzer.models import MatchProjection
+        projections = [MatchProjection(**row) for row in payload["projections"]]
+        render_projections(projections, f"Próximos partidos {competition}", include_draw=True)
+        return
     provider = SampleDataProvider()
     analyzer = FootballAnalyzer()
     matches = provider.load_football_matches(competition)
@@ -47,7 +63,17 @@ def run_football(competition: str, top: int, output_format: str) -> None:
     render_projections(projections, f"Proyecciones {competition}", include_draw=True)
 
 
-def run_nba(top: int, output_format: str) -> None:
+def run_nba(top: int, days_ahead: int, live: bool, output_format: str) -> None:
+    if live:
+        payload = build_live_nba_payload(days_ahead, top)
+        if output_format == "json":
+            render_json(payload)
+            return
+        render_power_table([NBAAnalyzer().power_table(nba_history())[:top]][0], "Power ranking NBA")
+        from sports_analyzer.models import MatchProjection
+        projections = [MatchProjection(**row) for row in payload["projections"]]
+        render_projections(projections, "Próximos juegos NBA", include_draw=False)
+        return
     provider = SampleDataProvider()
     analyzer = NBAAnalyzer()
     games = provider.load_nba_games()
@@ -66,9 +92,9 @@ def main() -> None:
     if args.command == "competitions":
         run_competitions()
     elif args.command == "football":
-        run_football(args.competition, args.top, args.format)
+        run_football(args.competition, args.top, args.days_ahead, args.live, args.format)
     elif args.command == "nba":
-        run_nba(args.top, args.format)
+        run_nba(args.top, args.days_ahead, args.live, args.format)
 
 
 if __name__ == "__main__":

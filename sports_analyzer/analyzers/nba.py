@@ -4,6 +4,7 @@ from collections import defaultdict
 from math import exp
 
 from sports_analyzer.models import AnalysisRow, GameRecord, MatchProjection, TeamMetrics, normalize_probability_map
+from sports_analyzer.providers.espn import UpcomingEvent
 
 K_FACTOR = 24.0
 HOME_ADVANTAGE = 65.0
@@ -89,6 +90,35 @@ class NBAAnalyzer:
                 MatchProjection(
                     home_team=game.home_team,
                     away_team=game.away_team,
+                    home_win_prob=round(probs["home"], 3),
+                    draw_prob=0.0,
+                    away_win_prob=round(probs["away"], 3),
+                    expected_home_score=round(expected_home, 1),
+                    expected_away_score=round(expected_away, 1),
+                    confidence=round(confidence, 3),
+                )
+            )
+        return projections
+
+    def project_upcoming_games(self, history: list[GameRecord], upcoming: list[UpcomingEvent]) -> list[MatchProjection]:
+        metrics = self.build_team_metrics(history)
+        projections: list[MatchProjection] = []
+        for event in upcoming:
+            home = metrics.get(event.home_team, TeamMetrics(team=event.home_team))
+            away = metrics.get(event.away_team, TeamMetrics(team=event.away_team))
+            elo_delta = (home.elo + HOME_ADVANTAGE) - away.elo
+            form_delta = (home.recent_form - away.recent_form) * 100
+            net_edge = ((home.offense - home.defense) - (away.offense - away.defense)) * 3
+            raw_home = 1 / (1 + exp(-(elo_delta + form_delta + net_edge) / 90))
+            probs = normalize_probability_map({"home": raw_home, "away": 1 - raw_home, "draw": 0.0})
+
+            expected_home = max(90.0, (home.offense + away.defense) / 2 + 3)
+            expected_away = max(88.0, (away.offense + home.defense) / 2)
+            confidence = min(0.97, 0.52 + abs(probs["home"] - probs["away"]))
+            projections.append(
+                MatchProjection(
+                    home_team=event.home_team,
+                    away_team=event.away_team,
                     home_win_prob=round(probs["home"], 3),
                     draw_prob=0.0,
                     away_win_prob=round(probs["away"], 3),
