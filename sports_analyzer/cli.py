@@ -8,6 +8,7 @@ from sports_analyzer.history import football_history, nba_history
 from sports_analyzer.live import build_live_football_payload, build_live_nba_payload
 from sports_analyzer.providers.sample_data import SampleDataProvider
 from sports_analyzer.reporting import render_json, render_power_table, render_projections, rows_to_payload
+from sports_analyzer.site import generate_site
 
 
 def build_parser() -> argparse.ArgumentParser:
@@ -29,6 +30,10 @@ def build_parser() -> argparse.ArgumentParser:
     nba.add_argument("--days-ahead", type=int, default=7)
     nba.add_argument("--live", action="store_true")
     nba.add_argument("--format", choices=["table", "json"], default="table")
+
+    site = subparsers.add_parser("site", help="Genera la web local")
+    site.add_argument("--top", type=int, default=8)
+    site.add_argument("--days-ahead", type=int, default=7)
 
     return parser
 
@@ -95,6 +100,10 @@ def main() -> None:
         run_football(args.competition, args.top, args.days_ahead, args.live, args.format)
     elif args.command == "nba":
         run_nba(args.top, args.days_ahead, args.live, args.format)
+    elif args.command == "site":
+        html_path, json_path = generate_site(days_ahead=args.days_ahead, top=args.top)
+        print(html_path)
+        print(json_path)
 
 
 if __name__ == "__main__":

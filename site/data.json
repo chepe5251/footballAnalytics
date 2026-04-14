@@ -1,0 +1,942 @@
+{
+  "generated_at": "2026-04-14T02:33:26.506546+00:00",
+  "days_ahead": 7,
+  "top": 8,
+  "football": {
+    "premier_league": {
+      "power_table": [
+        {
+          "team": "Manchester United",
+          "rating": 1514.28,
+          "form": 1.0,
+          "offense": 2.0,
+          "defense": 0.0,
+          "strength_index": 5.743
+        },
+        {
+          "team": "Arsenal",
+          "rating": 1531.46,
+          "form": 1.0,
+          "offense": 2.0,
+          "defense": 1.0,
+          "strength_index": 5.015
+        },
+        {
+          "team": "Manchester City",
+          "rating": 1517.33,
+          "form": 0.75,
+          "offense": 2.5,
+          "defense": 1.5,
+          "strength_index": 4.373
+        },
+        {
+          "team": "Newcastle United",
+          "rating": 1497.8,
+          "form": 0.5,
+          "offense": 1.0,
+          "defense": 1.0,
+          "strength_index": 2.378
+        },
+        {
+          "team": "Liverpool",
+          "rating": 1485.1,
+          "form": 0.25,
+          "offense": 1.5,
+          "defense": 2.0,
+          "strength_index": 1.301
+        },
+        {
+          "team": "Tottenham Hotspur",
+          "rating": 1489.36,
+          "form": 0.25,
+          "offense": 1.0,
+          "defense": 1.5,
+          "strength_index": 1.244
+        },
+        {
+          "team": "Chelsea",
+          "rating": 1464.66,
+          "form": 0.0,
+          "offense": 0.5,
+          "defense": 2.5,
+          "strength_index": -1.053
+        }
+      ],
+      "projections": [
+        {
+          "home_team": "Brentford",
+          "away_team": "Fulham",
+          "home_win_prob": 0.484,
+          "draw_prob": 0.211,
+          "away_win_prob": 0.306,
+          "expected_home_score": 0.4,
+          "expected_away_score": 0.3,
+          "confidence": 0.678
+        },
+        {
+          "home_team": "Leeds United",
+          "away_team": "Wolverhampton Wanderers",
+          "home_win_prob": 0.484,
+          "draw_prob": 0.211,
+          "away_win_prob": 0.306,
+          "expected_home_score": 0.4,
+          "expected_away_score": 0.3,
+          "confidence": 0.678
+        },
+        {
+          "home_team": "Newcastle United",
+          "away_team": "AFC Bournemouth",
+          "home_win_prob": 0.656,
+          "draw_prob": 0.16,
+          "away_win_prob": 0.184,
+          "expected_home_score": 0.68,
+          "expected_away_score": 0.5,
+          "confidence": 0.95
+        },
+        {
+          "home_team": "Tottenham Hotspur",
+          "away_team": "Brighton & Hove Albion",
+          "home_win_prob": 0.623,
+          "draw_prob": 0.17,
+          "away_win_prob": 0.208,
+          "expected_home_score": 0.59,
+          "expected_away_score": 0.75,
+          "confidence": 0.915
+        },
+        {
+          "home_team": "Chelsea",
+          "away_team": "Manchester United",
+          "home_win_prob": 0.286,
+          "draw_prob": 0.203,
+          "away_win_prob": 0.511,
+          "expected_home_score": 0.4,
+          "expected_away_score": 2.5,
+          "confidence": 0.725
+        },
+        {
+          "home_team": "Aston Villa",
+          "away_team": "Sunderland",
+          "home_win_prob": 0.484,
+          "draw_prob": 0.211,
+          "away_win_prob": 0.306,
+          "expected_home_score": 0.4,
+          "expected_away_score": 0.3,
+          "confidence": 0.678
+        },
+        {
+          "home_team": "Everton",
+          "away_team": "Liverpool",
+          "home_win_prob": 0.322,
+          "draw_prob": 0.218,
+          "away_win_prob": 0.46,
+          "expected_home_score": 1.0,
+          "expected_away_score": 0.81,
+          "confidence": 0.637
+        },
+        {
+          "home_team": "Nottingham Forest",
+          "away_team": "Burnley",
+          "home_win_prob": 0.484,
+          "draw_prob": 0.211,
+          "away_win_prob": 0.306,
+          "expected_home_score": 0.4,
+          "expected_away_score": 0.3,
+          "confidence": 0.678
+        }
+      ],
+      "source": "espn_upcoming + local_form_model",
+      "competition": "premier_league",
+      "upcoming_matches": 11
+    },
+    "la_liga": {
+      "power_table": [
+        {
+          "team": "Real Sociedad",
+          "rating": 1513.57,
+          "form": 1.0,
+          "offense": 2.0,
+          "defense": 1.0,
+          "strength_index": 4.836
+        },
+        {
+          "team": "Barcelona",
+          "rating": 1517.0,
+          "form": 0.667,
+          "offense": 2.0,
+          "defense": 1.0,
+          "strength_index": 4.07
+        },
+        {
+          "team": "Real Madrid",
+          "rating": 1511.37,
+          "form": 0.75,
+          "offense": 2.0,
+          "defense": 1.5,
+          "strength_index": 3.764
+        },
+        {
+          "team": "Atlético Madrid",
+          "rating": 1515.77,
+          "form": 0.75,
+          "offense": 1.5,
+          "defense": 1.0,
+          "strength_index": 3.708
+        },
+        {
+          "team": "Athletic Club",
+          "rating": 1486.43,
+          "form": 0.0,
+          "offense": 1.0,
+          "defense": 2.0,
+          "strength_index": 0.164
+        },
+        {
+          "team": "Sevilla",
+          "rating": 1471.9,
+          "form": 0.0,
+          "offense": 0.0,
+          "defense": 1.5,
+          "strength_index": -0.631
+        },
+        {
+          "team": "Girona",
+          "rating": 1483.96,
+          "form": 0.0,
+          "offense": 1.0,
+          "defense": 3.0,
+          "strength_index": -0.76
+        }
+      ],
+      "projections": [
+        {
+          "home_team": "Athletic Club",
+          "away_team": "Osasuna",
+          "home_win_prob": 0.596,
+          "draw_prob": 0.178,
+          "away_win_prob": 0.226,
+          "expected_home_score": 0.5,
+          "expected_away_score": 1.0,
+          "confidence": 0.87
+        },
+        {
+          "home_team": "Mallorca",
+          "away_team": "Valencia",
+          "home_win_prob": 0.484,
+          "draw_prob": 0.211,
+          "away_win_prob": 0.306,
+          "expected_home_score": 0.4,
+          "expected_away_score": 0.3,
+          "confidence": 0.678
+        },
+        {
+          "home_team": "Girona",
+          "away_team": "Real Betis",
+          "home_win_prob": 0.634,
+          "draw_prob": 0.166,
+          "away_win_prob": 0.199,
+          "expected_home_score": 0.5,
+          "expected_away_score": 1.5,
+          "confidence": 0.935
+        },
+        {
+          "home_team": "Real Madrid",
+          "away_team": "Alavés",
+          "home_win_prob": 0.757,
+          "draw_prob": 0.13,
+          "away_win_prob": 0.112,
+          "expected_home_score": 1.26,
+          "expected_away_score": 0.75,
+          "confidence": 0.95
+        }
+      ],
+      "source": "espn_upcoming + local_form_model",
+      "competition": "la_liga",
+      "upcoming_matches": 4
+    },
+    "bundesliga": {
+      "power_table": [
+        {
+          "team": "Bayern Munich",
+          "rating": 1529.82,
+          "form": 0.833,
+          "offense": 2.0,
+          "defense": 1.0,
+          "strength_index": 4.598
+        },
+        {
+          "team": "Bayer Leverkusen",
+          "rating": 1513.65,
+          "form": 0.75,
+          "offense": 1.5,
+          "defense": 0.5,
+          "strength_index": 4.137
+        },
+        {
+          "team": "VfB Stuttgart",
+          "rating": 1502.2,
+          "form": 0.5,
+          "offense": 1.0,
+          "defense": 1.0,
+          "strength_index": 2.422
+        },
+        {
+          "team": "Borussia Dortmund",
+          "rating": 1503.28,
+          "form": 0.5,
+          "offense": 1.5,
+          "defense": 2.0,
+          "strength_index": 2.083
+        },
+        {
+          "team": "Eintracht Frankfurt",
+          "rating": 1485.02,
+          "form": 0.25,
+          "offense": 1.0,
+          "defense": 1.5,
+          "strength_index": 1.2
+        },
+        {
+          "team": "RB Leipzig",
+          "rating": 1466.03,
+          "form": 0.0,
+          "offense": 0.5,
+          "defense": 2.0,
+          "strength_index": -0.59
+        }
+      ],
+      "projections": [
+        {
+          "home_team": "St. Pauli",
+          "away_team": "FC Cologne",
+          "home_win_prob": 0.484,
+          "draw_prob": 0.211,
+          "away_win_prob": 0.306,
+          "expected_home_score": 0.4,
+          "expected_away_score": 0.3,
+          "confidence": 0.678
+        },
+        {
+          "home_team": "1. FC Union Berlin",
+          "away_team": "VfL Wolfsburg",
+          "home_win_prob": 0.484,
+          "draw_prob": 0.211,
+          "away_win_prob": 0.306,
+          "expected_home_score": 0.4,
+          "expected_away_score": 0.3,
+          "confidence": 0.678
+        },
+        {
+          "home_team": "Bayer Leverkusen",
+          "away_team": "FC Augsburg",
+          "home_win_prob": 0.715,
+          "draw_prob": 0.143,
+          "away_win_prob": 0.142,
+          "expected_home_score": 1.01,
+          "expected_away_score": 0.3,
+          "confidence": 0.95
+        },
+        {
+          "home_team": "TSG Hoffenheim",
+          "away_team": "Borussia Dortmund",
+          "home_win_prob": 0.265,
+          "draw_prob": 0.194,
+          "away_win_prob": 0.541,
+          "expected_home_score": 1.0,
+          "expected_away_score": 0.88,
+          "confidence": 0.777
+        },
+        {
+          "home_team": "Werder Bremen",
+          "away_team": "Hamburg SV",
+          "home_win_prob": 0.484,
+          "draw_prob": 0.211,
+          "away_win_prob": 0.306,
+          "expected_home_score": 0.4,
+          "expected_away_score": 0.3,
+          "confidence": 0.678
+        },
+        {
+          "home_team": "Eintracht Frankfurt",
+          "away_team": "RB Leipzig",
+          "home_win_prob": 0.566,
+          "draw_prob": 0.187,
+          "away_win_prob": 0.248,
+          "expected_home_score": 1.59,
+          "expected_away_score": 1.0,
+          "confidence": 0.818
+        },
+        {
+          "home_team": "SC Freiburg",
+          "away_team": "1. FC Heidenheim 1846",
+          "home_win_prob": 0.484,
+          "draw_prob": 0.211,
+          "away_win_prob": 0.306,
+          "expected_home_score": 0.4,
+          "expected_away_score": 0.3,
+          "confidence": 0.678
+        },
+        {
+          "home_team": "Bayern Munich",
+          "away_team": "VfB Stuttgart",
+          "home_win_prob": 0.638,
+          "draw_prob": 0.165,
+          "away_win_prob": 0.197,
+          "expected_home_score": 1.79,
+          "expected_away_score": 1.12,
+          "confidence": 0.941
+        }
+      ],
+      "source": "espn_upcoming + local_form_model",
+      "competition": "bundesliga",
+      "upcoming_matches": 9
+    },
+    "serie_a": {
+      "power_table": [
+        {
+          "team": "Atalanta",
+          "rating": 1517.43,
+          "form": 0.75,
+          "offense": 2.5,
+          "defense": 1.5,
+          "strength_index": 4.374
+        },
+        {
+          "team": "Napoli",
+          "rating": 1516.23,
+          "form": 0.75,
+          "offense": 1.5,
+          "defense": 1.0,
+          "strength_index": 3.712
+        },
+        {
+          "team": "Inter Milan",
+          "rating": 1515.97,
+          "form": 0.75,
+          "offense": 1.5,
+          "defense": 1.0,
+          "strength_index": 3.71
+        },
+        {
+          "team": "AS Roma",
+          "rating": 1497.8,
+          "form": 0.5,
+          "offense": 2.0,
+          "defense": 2.0,
+          "strength_index": 2.578
+        },
+        {
+          "team": "Juventus",
+          "rating": 1499.77,
+          "form": 0.5,
+          "offense": 1.0,
+          "defense": 1.0,
+          "strength_index": 2.398
+        },
+        {
+          "team": "AC Milan",
+          "rating": 1468.03,
+          "form": 0.0,
+          "offense": 0.5,
+          "defense": 1.5,
+          "strength_index": -0.12
+        },
+        {
+          "team": "Lazio",
+          "rating": 1484.77,
+          "form": 0.0,
+          "offense": 1.0,
+          "defense": 3.0,
+          "strength_index": -0.752
+        }
+      ],
+      "projections": [
+        {
+          "home_team": "Sassuolo",
+          "away_team": "Como",
+          "home_win_prob": 0.484,
+          "draw_prob": 0.211,
+          "away_win_prob": 0.306,
+          "expected_home_score": 0.4,
+          "expected_away_score": 0.3,
+          "confidence": 0.678
+        },
+        {
+          "home_team": "Internazionale",
+          "away_team": "Cagliari",
+          "home_win_prob": 0.484,
+          "draw_prob": 0.211,
+          "away_win_prob": 0.306,
+          "expected_home_score": 0.4,
+          "expected_away_score": 0.3,
+          "confidence": 0.678
+        },
+        {
+          "home_team": "Udinese",
+          "away_team": "Parma",
+          "home_win_prob": 0.484,
+          "draw_prob": 0.211,
+          "away_win_prob": 0.306,
+          "expected_home_score": 0.4,
+          "expected_away_score": 0.3,
+          "confidence": 0.678
+        },
+        {
+          "home_team": "Napoli",
+          "away_team": "Lazio",
+          "home_win_prob": 0.609,
+          "draw_prob": 0.174,
+          "away_win_prob": 0.217,
+          "expected_home_score": 2.51,
+          "expected_away_score": 1.0,
+          "confidence": 0.892
+        },
+        {
+          "home_team": "AS Roma",
+          "away_team": "Atalanta",
+          "home_win_prob": 0.399,
+          "draw_prob": 0.236,
+          "away_win_prob": 0.366,
+          "expected_home_score": 1.93,
+          "expected_away_score": 2.44,
+          "confidence": 0.533
+        },
+        {
+          "home_team": "Cremonese",
+          "away_team": "Torino",
+          "home_win_prob": 0.484,
+          "draw_prob": 0.211,
+          "away_win_prob": 0.306,
+          "expected_home_score": 0.4,
+          "expected_away_score": 0.3,
+          "confidence": 0.678
+        },
+        {
+          "home_team": "Hellas Verona",
+          "away_team": "AC Milan",
+          "home_win_prob": 0.449,
+          "draw_prob": 0.221,
+          "away_win_prob": 0.33,
+          "expected_home_score": 0.75,
+          "expected_away_score": 0.3,
+          "confidence": 0.619
+        },
+        {
+          "home_team": "Pisa",
+          "away_team": "Genoa",
+          "home_win_prob": 0.484,
+          "draw_prob": 0.211,
+          "away_win_prob": 0.306,
+          "expected_home_score": 0.4,
+          "expected_away_score": 0.3,
+          "confidence": 0.678
+        }
+      ],
+      "source": "espn_upcoming + local_form_model",
+      "competition": "serie_a",
+      "upcoming_matches": 10
+    },
+    "ligue_1": {
+      "power_table": [
+        {
+          "team": "Paris Saint-Germain",
+          "rating": 1531.14,
+          "form": 0.833,
+          "offense": 2.333,
+          "defense": 1.333,
+          "strength_index": 4.678
+        },
+        {
+          "team": "Monaco",
+          "rating": 1500.68,
+          "form": 0.5,
+          "offense": 2.0,
+          "defense": 2.0,
+          "strength_index": 2.607
+        },
+        {
+          "team": "Lille",
+          "rating": 1499.32,
+          "form": 0.5,
+          "offense": 1.5,
+          "defense": 1.5,
+          "strength_index": 2.493
+        },
+        {
+          "team": "Lyon",
+          "rating": 1494.89,
+          "form": 0.5,
+          "offense": 1.0,
+          "defense": 1.0,
+          "strength_index": 2.349
+        },
+        {
+          "team": "Marseille",
+          "rating": 1487.54,
+          "form": 0.25,
+          "offense": 1.0,
+          "defense": 2.0,
+          "strength_index": 0.775
+        },
+        {
+          "team": "Nice",
+          "rating": 1486.43,
+          "form": 0.0,
+          "offense": 0.0,
+          "defense": 1.0,
+          "strength_index": -0.036
+        }
+      ],
+      "projections": [
+        {
+          "home_team": "Lens",
+          "away_team": "Toulouse",
+          "home_win_prob": 0.484,
+          "draw_prob": 0.211,
+          "away_win_prob": 0.306,
+          "expected_home_score": 0.4,
+          "expected_away_score": 0.3,
+          "confidence": 0.678
+        },
+        {
+          "home_team": "Lorient",
+          "away_team": "Marseille",
+          "home_win_prob": 0.336,
+          "draw_prob": 0.223,
+          "away_win_prob": 0.441,
+          "expected_home_score": 1.0,
+          "expected_away_score": 0.56,
+          "confidence": 0.605
+        },
+        {
+          "home_team": "Angers",
+          "away_team": "Le Havre AC",
+          "home_win_prob": 0.484,
+          "draw_prob": 0.211,
+          "away_win_prob": 0.306,
+          "expected_home_score": 0.4,
+          "expected_away_score": 0.3,
+          "confidence": 0.678
+        },
+        {
+          "home_team": "Lille",
+          "away_team": "Nice",
+          "home_win_prob": 0.679,
+          "draw_prob": 0.153,
+          "away_win_prob": 0.168,
+          "expected_home_score": 1.43,
+          "expected_away_score": 0.75,
+          "confidence": 0.95
+        },
+        {
+          "home_team": "AS Monaco",
+          "away_team": "AJ Auxerre",
+          "home_win_prob": 0.484,
+          "draw_prob": 0.211,
+          "away_win_prob": 0.306,
+          "expected_home_score": 0.4,
+          "expected_away_score": 0.3,
+          "confidence": 0.678
+        },
+        {
+          "home_team": "Metz",
+          "away_team": "Paris FC",
+          "home_win_prob": 0.484,
+          "draw_prob": 0.211,
+          "away_win_prob": 0.306,
+          "expected_home_score": 0.4,
+          "expected_away_score": 0.3,
+          "confidence": 0.678
+        },
+        {
+          "home_team": "Nantes",
+          "away_team": "Brest",
+          "home_win_prob": 0.484,
+          "draw_prob": 0.211,
+          "away_win_prob": 0.306,
+          "expected_home_score": 0.4,
+          "expected_away_score": 0.3,
+          "confidence": 0.678
+        },
+        {
+          "home_team": "Strasbourg",
+          "away_team": "Stade Rennais",
+          "home_win_prob": 0.484,
+          "draw_prob": 0.211,
+          "away_win_prob": 0.306,
+          "expected_home_score": 0.4,
+          "expected_away_score": 0.3,
+          "confidence": 0.678
+        }
+      ],
+      "source": "espn_upcoming + local_form_model",
+      "competition": "ligue_1",
+      "upcoming_matches": 9
+    },
+    "champions_league": {
+      "power_table": [
+        {
+          "team": "Real Madrid",
+          "rating": 1513.57,
+          "form": 1.0,
+          "offense": 2.0,
+          "defense": 1.0,
+          "strength_index": 4.836
+        },
+        {
+          "team": "Barcelona",
+          "rating": 1513.57,
+          "form": 1.0,
+          "offense": 2.0,
+          "defense": 1.0,
+          "strength_index": 4.836
+        },
+        {
+          "team": "Arsenal",
+          "rating": 1513.57,
+          "form": 1.0,
+          "offense": 1.0,
+          "defense": 0.0,
+          "strength_index": 4.636
+        },
+        {
+          "team": "Paris Saint-Germain",
+          "rating": 1516.74,
+          "form": 0.75,
+          "offense": 2.5,
+          "defense": 1.5,
+          "strength_index": 4.367
+        },
+        {
+          "team": "Manchester City",
+          "rating": 1499.55,
+          "form": 0.5,
+          "offense": 1.5,
+          "defense": 1.5,
+          "strength_index": 2.496
+        },
+        {
+          "team": "Bayern Munich",
+          "rating": 1484.68,
+          "form": 0.25,
+          "offense": 1.0,
+          "defense": 1.5,
+          "strength_index": 1.197
+        },
+        {
+          "team": "Atlético Madrid",
+          "rating": 1486.43,
+          "form": 0.0,
+          "offense": 0.0,
+          "defense": 1.0,
+          "strength_index": -0.036
+        },
+        {
+          "team": "Inter Milan",
+          "rating": 1471.88,
+          "form": 0.0,
+          "offense": 1.0,
+          "defense": 2.5,
+          "strength_index": -0.431
+        }
+      ],
+      "projections": [
+        {
+          "home_team": "Atlético Madrid",
+          "away_team": "Barcelona",
+          "home_win_prob": 0.219,
+          "draw_prob": 0.175,
+          "away_win_prob": 0.606,
+          "expected_home_score": 0.5,
+          "expected_away_score": 1.75,
+          "confidence": 0.887
+        },
+        {
+          "home_team": "Liverpool",
+          "away_team": "Paris Saint-Germain",
+          "home_win_prob": 0.202,
+          "draw_prob": 0.167,
+          "away_win_prob": 0.631,
+          "expected_home_score": 0.75,
+          "expected_away_score": 1.44,
+          "confidence": 0.929
+        },
+        {
+          "home_team": "Arsenal",
+          "away_team": "Sporting CP",
+          "home_win_prob": 0.715,
+          "draw_prob": 0.143,
+          "away_win_prob": 0.142,
+          "expected_home_score": 0.85,
+          "expected_away_score": 0.3,
+          "confidence": 0.95
+        },
+        {
+          "home_team": "Bayern Munich",
+          "away_team": "Real Madrid",
+          "home_win_prob": 0.297,
+          "draw_prob": 0.207,
+          "away_win_prob": 0.496,
+          "expected_home_score": 1.09,
+          "expected_away_score": 2.0,
+          "confidence": 0.699
+        }
+      ],
+      "source": "espn_upcoming + local_form_model",
+      "competition": "champions_league",
+      "upcoming_matches": 4
+    }
+  },
+  "nba": {
+    "power_table": [
+      {
+        "team": "Denver Nuggets",
+        "rating": 1664.9,
+        "form": 1.0,
+        "offense": 128.786,
+        "defense": 118.214,
+        "strength_index": 5.97
+      },
+      {
+        "team": "San Antonio Spurs",
+        "rating": 1654.56,
+        "form": 0.6,
+        "offense": 124.267,
+        "defense": 110.333,
+        "strength_index": 5.487
+      },
+      {
+        "team": "Detroit Pistons",
+        "rating": 1638.71,
+        "form": 0.8,
+        "offense": 119.438,
+        "defense": 109.562,
+        "strength_index": 5.222
+      },
+      {
+        "team": "Boston Celtics",
+        "rating": 1629.66,
+        "form": 0.8,
+        "offense": 117.6,
+        "defense": 107.867,
+        "strength_index": 5.113
+      },
+      {
+        "team": "Oklahoma City Thunder",
+        "rating": 1623.87,
+        "form": 0.6,
+        "offense": 121.067,
+        "defense": 108.333,
+        "strength_index": 5.03
+      },
+      {
+        "team": "Charlotte Hornets",
+        "rating": 1593.77,
+        "form": 0.6,
+        "offense": 118.429,
+        "defense": 105.643,
+        "strength_index": 4.736
+      },
+      {
+        "team": "Houston Rockets",
+        "rating": 1586.1,
+        "form": 0.8,
+        "offense": 119.75,
+        "defense": 110.438,
+        "strength_index": 4.625
+      },
+      {
+        "team": "Portland Trail Blazers",
+        "rating": 1584.36,
+        "form": 0.6,
+        "offense": 116.467,
+        "defense": 107.133,
+        "strength_index": 4.21
+      }
+    ],
+    "projections": [
+      {
+        "home_team": "Charlotte Hornets",
+        "away_team": "Miami Heat",
+        "home_win_prob": 0.936,
+        "draw_prob": 0.0,
+        "away_win_prob": 0.064,
+        "expected_home_score": 126.2,
+        "expected_away_score": 114.4,
+        "confidence": 0.97
+      },
+      {
+        "home_team": "Phoenix Suns",
+        "away_team": "Portland Trail Blazers",
+        "home_win_prob": 0.411,
+        "draw_prob": 0.0,
+        "away_win_prob": 0.589,
+        "expected_home_score": 113.0,
+        "expected_away_score": 113.7,
+        "confidence": 0.697
+      },
+      {
+        "home_team": "Philadelphia 76ers",
+        "away_team": "Orlando Magic",
+        "home_win_prob": 0.706,
+        "draw_prob": 0.0,
+        "away_win_prob": 0.294,
+        "expected_home_score": 121.2,
+        "expected_away_score": 115.7,
+        "confidence": 0.932
+      },
+      {
+        "home_team": "LA Clippers",
+        "away_team": "Golden State Warriors",
+        "home_win_prob": 0.936,
+        "draw_prob": 0.0,
+        "away_win_prob": 0.064,
+        "expected_home_score": 119.8,
+        "expected_away_score": 112.5,
+        "confidence": 0.97
+      },
+      {
+        "home_team": "TBD",
+        "away_team": "TBD",
+        "home_win_prob": 0.673,
+        "draw_prob": 0.0,
+        "away_win_prob": 0.327,
+        "expected_home_score": 90.0,
+        "expected_away_score": 88.0,
+        "confidence": 0.866
+      },
+      {
+        "home_team": "TBD",
+        "away_team": "TBD",
+        "home_win_prob": 0.673,
+        "draw_prob": 0.0,
+        "away_win_prob": 0.327,
+        "expected_home_score": 90.0,
+        "expected_away_score": 88.0,
+        "confidence": 0.866
+      },
+      {
+        "home_team": "Cleveland Cavaliers",
+        "away_team": "Toronto Raptors",
+        "home_win_prob": 0.737,
+        "draw_prob": 0.0,
+        "away_win_prob": 0.263,
+        "expected_home_score": 119.4,
+        "expected_away_score": 119.0,
+        "confidence": 0.97
+      },
+      {
+        "home_team": "Denver Nuggets",
+        "away_team": "Minnesota Timberwolves",
+        "home_win_prob": 0.949,
+        "draw_prob": 0.0,
+        "away_win_prob": 0.051,
+        "expected_home_score": 123.6,
+        "expected_away_score": 116.6,
+        "confidence": 0.97
+      }
+    ],
+    "source": "espn_upcoming + espn_recent_or_local_fallback",
+    "competition": "nba",
+    "upcoming_games": 14
+  }
+}
