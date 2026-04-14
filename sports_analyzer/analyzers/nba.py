@@ -1,7 +1,7 @@
 from __future__ import annotations
 
 from collections import defaultdict
-from math import exp
+from math import exp, sqrt
 
 from sports_analyzer.models import AnalysisRow, GameRecord, MatchProjection, TeamMetrics
 from sports_analyzer.providers.espn import UpcomingEvent
@@ -35,6 +35,23 @@ def _forma_score(forma: float, n_max: int) -> float:
 def _shrink_value(valor: float, partidos: int, min_partidos_estables: int, baseline: float) -> float:
     peso = min(1.0, partidos / float(min_partidos_estables)) if min_partidos_estables > 0 else 1.0
     return peso * valor + (1.0 - peso) * baseline
+
+
+def _mean(values: list[float]) -> float:
+    return sum(values) / len(values) if values else 0.0
+
+
+def _std(values: list[float], mean_value: float) -> float:
+    if len(values) < 2:
+        return 1.0
+    variance = sum((value - mean_value) ** 2 for value in values) / len(values)
+    return sqrt(variance) if variance > 0 else 1.0
+
+
+def _z_score(value: float, mu: float, sigma: float) -> float:
+    if sigma == 0:
+        return 0.0
+    return (value - mu) / sigma
 
 
 class NBAAnalyzer:
@@ -108,10 +125,27 @@ class NBAAnalyzer:
 
     def power_table(self, games: list[GameRecord]) -> list[AnalysisRow]:
         metrics = self.build_team_metrics(games)
+        teams = list(metrics.values())
         promedio_puntos_equipo, elo_promedio_liga = self._league_baselines(metrics)
+
+        elo_values = [team.elo for team in teams]
+        form_values = [team.recent_form for team in teams]
+        net_values = [team.offense - team.defense for team in teams]
+
+        mu_elo = _mean(elo_values)
+        mu_form = _mean(form_values)
+        mu_net = _mean(net_values)
+        sigma_elo = _std(elo_values, mu_elo)
+        sigma_form = _std(form_values, mu_form)
+        sigma_net = _std(net_values, mu_net)
+
         rows: list[AnalysisRow] = []
         for team, item in metrics.items():
-            strength = self._strength_index(item, promedio_puntos_equipo, elo_promedio_liga)
+            net = item.offense - item.defense
+            z_elo = _z_score(item.elo, mu_elo, sigma_elo)
+            z_form = _z_score(item.recent_form, mu_form, sigma_form)
+            z_net = _z_score(net, mu_net, sigma_net)
+            strength = self.params["peso_elo"] * z_elo + self.params["peso_net"] * z_net + self.params["peso_forma"] * z_form
             rows.append(
                 AnalysisRow(
                     team=team,

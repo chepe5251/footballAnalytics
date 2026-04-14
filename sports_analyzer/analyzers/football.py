@@ -2,7 +2,7 @@ from __future__ import annotations
 
 from collections import defaultdict
 from dataclasses import dataclass
-from math import exp, factorial
+from math import exp, factorial, sqrt
 
 from sports_analyzer.models import AnalysisRow, MatchProjection, MatchRecord, TeamMetrics
 from sports_analyzer.providers.espn import UpcomingEvent
@@ -47,6 +47,23 @@ def _forma_factor(forma: float, n_max: int, forma_k: float) -> float:
         return 1.0
     forma_norm = (forma / n_max) - 0.5
     return 1.0 + forma_k * forma_norm * 2.0
+
+
+def _mean(values: list[float]) -> float:
+    return sum(values) / len(values) if values else 0.0
+
+
+def _std(values: list[float], mean_value: float) -> float:
+    if len(values) < 2:
+        return 1.0
+    variance = sum((value - mean_value) ** 2 for value in values) / len(values)
+    return sqrt(variance) if variance > 0 else 1.0
+
+
+def _z_score(value: float, mu: float, sigma: float) -> float:
+    if sigma == 0:
+        return 0.0
+    return (value - mu) / sigma
 
 
 class FootballAnalyzer:
@@ -169,9 +186,28 @@ class FootballAnalyzer:
 
     def power_table(self, matches: list[MatchRecord]) -> list[AnalysisRow]:
         metrics = self.build_team_metrics(matches)
+        teams = list(metrics.values())
+        elo_values = [team.elo for team in teams]
+        form_values = [team.recent_form for team in teams]
+        atk_values = [team.offense for team in teams]
+        def_values = [team.defense for team in teams]
+
+        mu_elo = _mean(elo_values)
+        mu_form = _mean(form_values)
+        mu_atk = _mean(atk_values)
+        mu_def = _mean(def_values)
+        sigma_elo = _std(elo_values, mu_elo)
+        sigma_form = _std(form_values, mu_form)
+        sigma_atk = _std(atk_values, mu_atk)
+        sigma_def = _std(def_values, mu_def)
+
         rows: list[AnalysisRow] = []
         for team, item in metrics.items():
-            strength = ((item.elo - 1500) / 150) + item.recent_form + (item.offense - item.defense)
+            z_elo = _z_score(item.elo, mu_elo, sigma_elo)
+            z_form = _z_score(item.recent_form, mu_form, sigma_form)
+            z_atk = _z_score(item.offense, mu_atk, sigma_atk)
+            z_def = _z_score(item.defense, mu_def, sigma_def)
+            strength = 0.55 * z_elo + 0.20 * z_form + 0.20 * z_atk - 0.05 * z_def
             rows.append(
                 AnalysisRow(
                     team=team,

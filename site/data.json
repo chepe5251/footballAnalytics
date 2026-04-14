@@ -1,25 +1,25 @@
 {
-  "generated_at": "2026-04-14T03:49:30.656375+00:00",
+  "generated_at": "2026-04-14T03:53:42.047565+00:00",
   "days_ahead": 7,
   "top": 8,
   "football": {
     "premier_league": {
       "power_table": [
         {
-          "team": "Manchester United",
-          "rating": 1514.28,
-          "form": 1.0,
-          "offense": 2.0,
-          "defense": 0.0,
-          "strength_index": 3.095
-        },
-        {
           "team": "Arsenal",
           "rating": 1531.46,
           "form": 1.0,
           "offense": 2.0,
           "defense": 1.0,
-          "strength_index": 2.21
+          "strength_index": 1.256
+        },
+        {
+          "team": "Manchester United",
+          "rating": 1514.28,
+          "form": 1.0,
+          "offense": 2.0,
+          "defense": 0.0,
+          "strength_index": 0.873
         },
         {
           "team": "Manchester City",
@@ -27,7 +27,7 @@
           "form": 0.75,
           "offense": 2.5,
           "defense": 1.5,
-          "strength_index": 1.866
+          "strength_index": 0.868
         },
         {
           "team": "Newcastle United",
@@ -35,15 +35,7 @@
           "form": 0.5,
           "offense": 1.0,
           "defense": 1.0,
-          "strength_index": 0.485
-        },
-        {
-          "team": "Tottenham Hotspur",
-          "rating": 1489.36,
-          "form": 0.25,
-          "offense": 1.0,
-          "defense": 1.5,
-          "strength_index": -0.321
+          "strength_index": -0.206
         },
         {
           "team": "Liverpool",
@@ -51,7 +43,15 @@
           "form": 0.25,
           "offense": 1.5,
           "defense": 2.0,
-          "strength_index": -0.349
+          "strength_index": -0.591
+        },
+        {
+          "team": "Tottenham Hotspur",
+          "rating": 1489.36,
+          "form": 0.25,
+          "offense": 1.0,
+          "defense": 1.5,
+          "strength_index": -0.598
         },
         {
           "team": "Chelsea",
@@ -59,7 +59,7 @@
           "form": 0.0,
           "offense": 0.5,
           "defense": 2.5,
-          "strength_index": -2.236
+          "strength_index": -1.603
         }
       ],
       "projections": [
@@ -219,7 +219,7 @@
               "form": 0.5,
               "offense": 1.0,
               "defense": 1.0,
-              "strength_index": 0.485
+              "strength_index": -0.206
             },
             "away": {
               "rating": 1500.0,
@@ -250,7 +250,7 @@
               "form": 0.25,
               "offense": 1.0,
               "defense": 1.5,
-              "strength_index": -0.321
+              "strength_index": -0.598
             },
             "away": {
               "rating": 1500.0,
@@ -281,14 +281,14 @@
               "form": 0.0,
               "offense": 0.5,
               "defense": 2.5,
-              "strength_index": -2.236
+              "strength_index": -1.603
             },
             "away": {
               "rating": 1514.28,
               "form": 1.0,
               "offense": 2.0,
               "defense": 0.0,
-              "strength_index": 3.095
+              "strength_index": 0.873
             }
           },
           "projection": {
@@ -350,7 +350,7 @@
               "form": 0.25,
               "offense": 1.5,
               "defense": 2.0,
-              "strength_index": -0.349
+              "strength_index": -0.591
             }
           },
           "projection": {
@@ -406,7 +406,7 @@
           "form": 1.0,
           "offense": 2.0,
           "defense": 1.0,
-          "strength_index": 2.09
+          "strength_index": 0.932
         },
         {
           "team": "Barcelona",
@@ -414,7 +414,7 @@
           "form": 0.667,
           "offense": 2.0,
           "defense": 1.0,
-          "strength_index": 1.78
+          "strength_index": 0.876
         },
         {
           "team": "Atlético Madrid",
@@ -422,7 +422,7 @@
           "form": 0.75,
           "offense": 1.5,
           "defense": 1.0,
-          "strength_index": 1.355
+          "strength_index": 0.734
         },
         {
           "team": "Real Madrid",
@@ -430,7 +430,7 @@
           "form": 0.75,
           "offense": 2.0,
           "defense": 1.5,
-          "strength_index": 1.326
+          "strength_index": 0.701
         },
         {
           "team": "Athletic Club",
@@ -438,15 +438,7 @@
           "form": 0.0,
           "offense": 1.0,
           "defense": 2.0,
-          "strength_index": -1.09
-        },
-        {
-          "team": "Sevilla",
-          "rating": 1471.9,
-          "form": 0.0,
-          "offense": 0.0,
-          "defense": 1.5,
-          "strength_index": -1.687
+          "strength_index": -0.792
         },
         {
           "team": "Girona",
@@ -454,7 +446,15 @@
           "form": 0.0,
           "offense": 1.0,
           "defense": 3.0,
-          "strength_index": -2.107
+          "strength_index": -0.945
+        },
+        {
+          "team": "Sevilla",
+          "rating": 1471.9,
+          "form": 0.0,
+          "offense": 0.0,
+          "defense": 1.5,
+          "strength_index": -1.507
         }
       ],
       "projections": [
@@ -512,7 +512,7 @@
               "form": 0.0,
               "offense": 1.0,
               "defense": 2.0,
-              "strength_index": -1.09
+              "strength_index": -0.792
             },
             "away": {
               "rating": 1500.0,
@@ -574,7 +574,7 @@
               "form": 0.0,
               "offense": 1.0,
               "defense": 3.0,
-              "strength_index": -2.107
+              "strength_index": -0.945
             },
             "away": {
               "rating": 1500.0,
@@ -605,7 +605,7 @@
               "form": 0.75,
               "offense": 2.0,
               "defense": 1.5,
-              "strength_index": 1.326
+              "strength_index": 0.701
             },
             "away": {
               "rating": 1500.0,
@@ -637,7 +637,7 @@
           "form": 0.833,
           "offense": 2.0,
           "defense": 1.0,
-          "strength_index": 2.032
+          "strength_index": 1.407
         },
         {
           "team": "Bayer Leverkusen",
@@ -645,15 +645,7 @@
           "form": 0.75,
           "offense": 1.5,
           "defense": 0.5,
-          "strength_index": 1.841
-        },
-        {
-          "team": "VfB Stuttgart",
-          "rating": 1502.2,
-          "form": 0.5,
-          "offense": 1.0,
-          "defense": 1.0,
-          "strength_index": 0.515
+          "strength_index": 0.746
         },
         {
           "team": "Borussia Dortmund",
@@ -661,7 +653,15 @@
           "form": 0.5,
           "offense": 1.5,
           "defense": 2.0,
-          "strength_index": 0.022
+          "strength_index": 0.153
+        },
+        {
+          "team": "VfB Stuttgart",
+          "rating": 1502.2,
+          "form": 0.5,
+          "offense": 1.0,
+          "defense": 1.0,
+          "strength_index": 0.005
         },
         {
           "team": "Eintracht Frankfurt",
@@ -669,7 +669,7 @@
           "form": 0.25,
           "offense": 1.0,
           "defense": 1.5,
-          "strength_index": -0.35
+          "strength_index": -0.683
         },
         {
           "team": "RB Leipzig",
@@ -677,7 +677,7 @@
           "form": 0.0,
           "offense": 0.5,
           "defense": 2.0,
-          "strength_index": -1.726
+          "strength_index": -1.628
         }
       ],
       "projections": [
@@ -837,7 +837,7 @@
               "form": 0.75,
               "offense": 1.5,
               "defense": 0.5,
-              "strength_index": 1.841
+              "strength_index": 0.746
             },
             "away": {
               "rating": 1500.0,
@@ -875,7 +875,7 @@
               "form": 0.5,
               "offense": 1.5,
               "defense": 2.0,
-              "strength_index": 0.022
+              "strength_index": 0.153
             }
           },
           "projection": {
@@ -930,14 +930,14 @@
               "form": 0.25,
               "offense": 1.0,
               "defense": 1.5,
-              "strength_index": -0.35
+              "strength_index": -0.683
             },
             "away": {
               "rating": 1466.03,
               "form": 0.0,
               "offense": 0.5,
               "defense": 2.0,
-              "strength_index": -1.726
+              "strength_index": -1.628
             }
           },
           "projection": {
@@ -992,14 +992,14 @@
               "form": 0.833,
               "offense": 2.0,
               "defense": 1.0,
-              "strength_index": 2.032
+              "strength_index": 1.407
             },
             "away": {
               "rating": 1502.2,
               "form": 0.5,
               "offense": 1.0,
               "defense": 1.0,
-              "strength_index": 0.515
+              "strength_index": 0.005
             }
           },
           "projection": {
@@ -1024,7 +1024,7 @@
           "form": 0.75,
           "offense": 2.5,
           "defense": 1.5,
-          "strength_index": 1.866
+          "strength_index": 1.089
         },
         {
           "team": "Napoli",
@@ -1032,7 +1032,7 @@
           "form": 0.75,
           "offense": 1.5,
           "defense": 1.0,
-          "strength_index": 1.358
+          "strength_index": 0.766
         },
         {
           "team": "Inter Milan",
@@ -1040,15 +1040,7 @@
           "form": 0.75,
           "offense": 1.5,
           "defense": 1.0,
-          "strength_index": 1.356
-        },
-        {
-          "team": "Juventus",
-          "rating": 1499.77,
-          "form": 0.5,
-          "offense": 1.0,
-          "defense": 1.0,
-          "strength_index": 0.498
+          "strength_index": 0.758
         },
         {
           "team": "AS Roma",
@@ -1056,15 +1048,15 @@
           "form": 0.5,
           "offense": 2.0,
           "defense": 2.0,
-          "strength_index": 0.485
+          "strength_index": 0.105
         },
         {
-          "team": "AC Milan",
-          "rating": 1468.03,
-          "form": 0.0,
-          "offense": 0.5,
-          "defense": 1.5,
-          "strength_index": -1.213
+          "team": "Juventus",
+          "rating": 1499.77,
+          "form": 0.5,
+          "offense": 1.0,
+          "defense": 1.0,
+          "strength_index": -0.08
         },
         {
           "team": "Lazio",
@@ -1072,7 +1064,15 @@
           "form": 0.0,
           "offense": 1.0,
           "defense": 3.0,
-          "strength_index": -2.102
+          "strength_index": -1.027
+        },
+        {
+          "team": "AC Milan",
+          "rating": 1468.03,
+          "form": 0.0,
+          "offense": 0.5,
+          "defense": 1.5,
+          "strength_index": -1.611
         }
       ],
       "projections": [
@@ -1263,14 +1263,14 @@
               "form": 0.75,
               "offense": 1.5,
               "defense": 1.0,
-              "strength_index": 1.358
+              "strength_index": 0.766
             },
             "away": {
               "rating": 1484.77,
               "form": 0.0,
               "offense": 1.0,
               "defense": 3.0,
-              "strength_index": -2.102
+              "strength_index": -1.027
             }
           },
           "projection": {
@@ -1294,14 +1294,14 @@
               "form": 0.5,
               "offense": 2.0,
               "defense": 2.0,
-              "strength_index": 0.485
+              "strength_index": 0.105
             },
             "away": {
               "rating": 1517.43,
               "form": 0.75,
               "offense": 2.5,
               "defense": 1.5,
-              "strength_index": 1.866
+              "strength_index": 1.089
             }
           },
           "projection": {
@@ -1363,7 +1363,7 @@
               "form": 0.0,
               "offense": 0.5,
               "defense": 1.5,
-              "strength_index": -1.213
+              "strength_index": -1.611
             }
           },
           "projection": {
@@ -1419,7 +1419,7 @@
           "form": 0.833,
           "offense": 2.333,
           "defense": 1.333,
-          "strength_index": 2.041
+          "strength_index": 1.749
         },
         {
           "team": "Monaco",
@@ -1427,7 +1427,7 @@
           "form": 0.5,
           "offense": 2.0,
           "defense": 2.0,
-          "strength_index": 0.505
+          "strength_index": 0.198
         },
         {
           "team": "Lille",
@@ -1435,7 +1435,7 @@
           "form": 0.5,
           "offense": 1.5,
           "defense": 1.5,
-          "strength_index": 0.495
+          "strength_index": 0.077
         },
         {
           "team": "Lyon",
@@ -1443,7 +1443,7 @@
           "form": 0.5,
           "offense": 1.0,
           "defense": 1.0,
-          "strength_index": 0.466
+          "strength_index": -0.157
         },
         {
           "team": "Marseille",
@@ -1451,7 +1451,7 @@
           "form": 0.25,
           "offense": 1.0,
           "defense": 2.0,
-          "strength_index": -0.833
+          "strength_index": -0.744
         },
         {
           "team": "Nice",
@@ -1459,7 +1459,7 @@
           "form": 0.0,
           "offense": 0.0,
           "defense": 1.0,
-          "strength_index": -1.09
+          "strength_index": -1.122
         }
       ],
       "projections": [
@@ -1595,7 +1595,7 @@
               "form": 0.25,
               "offense": 1.0,
               "defense": 2.0,
-              "strength_index": -0.833
+              "strength_index": -0.744
             }
           },
           "projection": {
@@ -1650,14 +1650,14 @@
               "form": 0.5,
               "offense": 1.5,
               "defense": 1.5,
-              "strength_index": 0.495
+              "strength_index": 0.077
             },
             "away": {
               "rating": 1486.43,
               "form": 0.0,
               "offense": 0.0,
               "defense": 1.0,
-              "strength_index": -1.09
+              "strength_index": -1.122
             }
           },
           "projection": {
@@ -1801,12 +1801,20 @@
     "champions_league": {
       "power_table": [
         {
+          "team": "Paris Saint-Germain",
+          "rating": 1516.74,
+          "form": 0.75,
+          "offense": 2.5,
+          "defense": 1.5,
+          "strength_index": 0.953
+        },
+        {
           "team": "Real Madrid",
           "rating": 1513.57,
           "form": 1.0,
           "offense": 2.0,
           "defense": 1.0,
-          "strength_index": 2.09
+          "strength_index": 0.869
         },
         {
           "team": "Barcelona",
@@ -1814,7 +1822,7 @@
           "form": 1.0,
           "offense": 2.0,
           "defense": 1.0,
-          "strength_index": 2.09
+          "strength_index": 0.869
         },
         {
           "team": "Arsenal",
@@ -1822,15 +1830,7 @@
           "form": 1.0,
           "offense": 1.0,
           "defense": 0.0,
-          "strength_index": 2.09
-        },
-        {
-          "team": "Paris Saint-Germain",
-          "rating": 1516.74,
-          "form": 0.75,
-          "offense": 2.5,
-          "defense": 1.5,
-          "strength_index": 1.862
+          "strength_index": 0.674
         },
         {
           "team": "Manchester City",
@@ -1838,7 +1838,7 @@
           "form": 0.5,
           "offense": 1.5,
           "defense": 1.5,
-          "strength_index": 0.497
+          "strength_index": -0.031
         },
         {
           "team": "Bayern Munich",
@@ -1846,7 +1846,7 @@
           "form": 0.25,
           "offense": 1.0,
           "defense": 1.5,
-          "strength_index": -0.352
+          "strength_index": -0.8
         },
         {
           "team": "Atlético Madrid",
@@ -1854,7 +1854,7 @@
           "form": 0.0,
           "offense": 0.0,
           "defense": 1.0,
-          "strength_index": -1.09
+          "strength_index": -1.095
         },
         {
           "team": "Inter Milan",
@@ -1862,7 +1862,7 @@
           "form": 0.0,
           "offense": 1.0,
           "defense": 2.5,
-          "strength_index": -1.687
+          "strength_index": -1.438
         }
       ],
       "projections": [
@@ -1920,14 +1920,14 @@
               "form": 0.0,
               "offense": 0.0,
               "defense": 1.0,
-              "strength_index": -1.09
+              "strength_index": -1.095
             },
             "away": {
               "rating": 1513.57,
               "form": 1.0,
               "offense": 2.0,
               "defense": 1.0,
-              "strength_index": 2.09
+              "strength_index": 0.869
             }
           },
           "projection": {
@@ -1958,7 +1958,7 @@
               "form": 0.75,
               "offense": 2.5,
               "defense": 1.5,
-              "strength_index": 1.862
+              "strength_index": 0.953
             }
           },
           "projection": {
@@ -1982,7 +1982,7 @@
               "form": 1.0,
               "offense": 1.0,
               "defense": 0.0,
-              "strength_index": 2.09
+              "strength_index": 0.674
             },
             "away": {
               "rating": 1500.0,
@@ -2013,14 +2013,14 @@
               "form": 0.25,
               "offense": 1.0,
               "defense": 1.5,
-              "strength_index": -0.352
+              "strength_index": -0.8
             },
             "away": {
               "rating": 1513.57,
               "form": 1.0,
               "offense": 2.0,
               "defense": 1.0,
-              "strength_index": 2.09
+              "strength_index": 0.869
             }
           },
           "projection": {
@@ -2041,20 +2041,20 @@
   "nba": {
     "power_table": [
       {
-        "team": "San Antonio Spurs",
-        "rating": 1654.56,
-        "form": 0.6,
-        "offense": 124.267,
-        "defense": 110.333,
-        "strength_index": 0.72
-      },
-      {
         "team": "Denver Nuggets",
         "rating": 1664.9,
         "form": 1.0,
         "offense": 128.786,
         "defense": 118.214,
-        "strength_index": 0.657
+        "strength_index": 1.432
+      },
+      {
+        "team": "San Antonio Spurs",
+        "rating": 1654.56,
+        "form": 0.6,
+        "offense": 124.267,
+        "defense": 110.333,
+        "strength_index": 1.287
       },
       {
         "team": "Detroit Pistons",
@@ -2062,15 +2062,7 @@
         "form": 0.8,
         "offense": 119.438,
         "defense": 109.562,
-        "strength_index": 0.618
-      },
-      {
-        "team": "Oklahoma City Thunder",
-        "rating": 1623.87,
-        "form": 0.6,
-        "offense": 121.067,
-        "defense": 108.333,
-        "strength_index": 0.601
+        "strength_index": 1.17
       },
       {
         "team": "Boston Celtics",
@@ -2078,7 +2070,15 @@
         "form": 0.8,
         "offense": 117.6,
         "defense": 107.867,
-        "strength_index": 0.557
+        "strength_index": 1.126
+      },
+      {
+        "team": "Oklahoma City Thunder",
+        "rating": 1623.87,
+        "form": 0.6,
+        "offense": 121.067,
+        "defense": 108.333,
+        "strength_index": 1.107
       },
       {
         "team": "Charlotte Hornets",
@@ -2086,7 +2086,7 @@
         "form": 0.6,
         "offense": 118.429,
         "defense": 105.643,
-        "strength_index": 0.475
+        "strength_index": 0.983
       },
       {
         "team": "Houston Rockets",
@@ -2094,7 +2094,7 @@
         "form": 0.8,
         "offense": 119.75,
         "defense": 110.438,
-        "strength_index": 0.446
+        "strength_index": 0.926
       },
       {
         "team": "Portland Trail Blazers",
@@ -2102,7 +2102,7 @@
         "form": 0.6,
         "offense": 116.467,
         "defense": 107.133,
-        "strength_index": 0.406
+        "strength_index": 0.798
       }
     ],
     "projections": [
@@ -2200,7 +2200,7 @@
             "form": 0.6,
             "offense": 118.429,
             "defense": 105.643,
-            "strength_index": 0.475,
+            "strength_index": 0.983,
             "net": 12.786
           },
           "away": {
@@ -2208,7 +2208,7 @@
             "form": 0.6,
             "offense": 123.071,
             "defense": 127.929,
-            "strength_index": -0.242,
+            "strength_index": -0.282,
             "net": -4.858
           }
         },
@@ -2232,7 +2232,7 @@
             "form": 0.6,
             "offense": 112.8,
             "defense": 110.933,
-            "strength_index": 0.014,
+            "strength_index": 0.168,
             "net": 1.867
           },
           "away": {
@@ -2240,7 +2240,7 @@
             "form": 0.6,
             "offense": 116.467,
             "defense": 107.133,
-            "strength_index": 0.406,
+            "strength_index": 0.798,
             "net": 9.334
           }
         },
@@ -2264,7 +2264,7 @@
             "form": 0.4,
             "offense": 116.867,
             "defense": 115.467,
-            "strength_index": 0.095,
+            "strength_index": 0.164,
             "net": 1.4
           },
           "away": {
@@ -2272,7 +2272,7 @@
             "form": 0.8,
             "offense": 116.0,
             "defense": 119.438,
-            "strength_index": -0.131,
+            "strength_index": 0.038,
             "net": -3.438
           }
         },
@@ -2296,7 +2296,7 @@
             "form": 0.6,
             "offense": 115.267,
             "defense": 112.867,
-            "strength_index": 0.069,
+            "strength_index": 0.251,
             "net": 2.4
           },
           "away": {
@@ -2304,7 +2304,7 @@
             "form": 0.2,
             "offense": 112.062,
             "defense": 118.25,
-            "strength_index": -0.488,
+            "strength_index": -0.821,
             "net": -6.188
           }
         },
@@ -2392,7 +2392,7 @@
             "form": 0.8,
             "offense": 121.533,
             "defense": 118.867,
-            "strength_index": 0.203,
+            "strength_index": 0.555,
             "net": 2.666
           },
           "away": {
@@ -2400,7 +2400,7 @@
             "form": 0.6,
             "offense": 119.125,
             "defense": 111.25,
-            "strength_index": 0.268,
+            "strength_index": 0.555,
             "net": 7.875
           }
         },
@@ -2424,7 +2424,7 @@
             "form": 1.0,
             "offense": 128.786,
             "defense": 118.214,
-            "strength_index": 0.657,
+            "strength_index": 1.432,
             "net": 10.572
           },
           "away": {
@@ -2432,7 +2432,7 @@
             "form": 0.6,
             "offense": 114.933,
             "defense": 112.4,
-            "strength_index": 0.093,
+            "strength_index": 0.286,
             "net": 2.533
           }
         },
@@ -2467,7 +2467,7 @@
         "form": 0.6,
         "offense": 118.429,
         "defense": 105.643,
-        "strength_index": 0.475,
+        "strength_index": 0.983,
         "net": 12.786
       },
       "away_metrics": {
@@ -2475,7 +2475,7 @@
         "form": 0.6,
         "offense": 123.071,
         "defense": 127.929,
-        "strength_index": -0.242,
+        "strength_index": -0.282,
         "net": -4.858
       },
       "home_team": "Charlotte Hornets",
@@ -2505,7 +2505,7 @@
         "form": 1.0,
         "offense": 128.786,
         "defense": 118.214,
-        "strength_index": 0.657,
+        "strength_index": 1.432,
         "net": 10.572
       },
       "away_metrics": {
@@ -2513,7 +2513,7 @@
         "form": 0.6,
         "offense": 114.933,
         "defense": 112.4,
-        "strength_index": 0.093,
+        "strength_index": 0.286,
         "net": 2.533
       },
       "home_team": "Denver Nuggets",
@@ -2543,7 +2543,7 @@
         "form": 0.6,
         "offense": 115.267,
         "defense": 112.867,
-        "strength_index": 0.069,
+        "strength_index": 0.251,
         "net": 2.4
       },
       "away_metrics": {
@@ -2551,7 +2551,7 @@
         "form": 0.2,
         "offense": 112.062,
         "defense": 118.25,
-        "strength_index": -0.488,
+        "strength_index": -0.821,
         "net": -6.188
       },
       "home_team": "LA Clippers",
@@ -2581,14 +2581,14 @@
         "form": 0.0,
         "offense": 0.5,
         "defense": 2.5,
-        "strength_index": -2.236
+        "strength_index": -1.603
       },
       "away_metrics": {
         "rating": 1514.28,
         "form": 1.0,
         "offense": 2.0,
         "defense": 0.0,
-        "strength_index": 3.095
+        "strength_index": 0.873
       },
       "home_team": "Chelsea",
       "away_team": "Manchester United",
@@ -2617,14 +2617,14 @@
         "form": 0.75,
         "offense": 1.5,
         "defense": 1.0,
-        "strength_index": 1.358
+        "strength_index": 0.766
       },
       "away_metrics": {
         "rating": 1484.77,
         "form": 0.0,
         "offense": 1.0,
         "defense": 3.0,
-        "strength_index": -2.102
+        "strength_index": -1.027
       },
       "home_team": "Napoli",
       "away_team": "Lazio",
@@ -2653,14 +2653,14 @@
         "form": 0.25,
         "offense": 1.0,
         "defense": 1.5,
-        "strength_index": -0.352
+        "strength_index": -0.8
       },
       "away_metrics": {
         "rating": 1513.57,
         "form": 1.0,
         "offense": 2.0,
         "defense": 1.0,
-        "strength_index": 2.09
+        "strength_index": 0.869
       },
       "home_team": "Bayern Munich",
       "away_team": "Real Madrid",
@@ -2689,14 +2689,14 @@
         "form": 0.0,
         "offense": 0.0,
         "defense": 1.0,
-        "strength_index": -1.09
+        "strength_index": -1.095
       },
       "away_metrics": {
         "rating": 1513.57,
         "form": 1.0,
         "offense": 2.0,
         "defense": 1.0,
-        "strength_index": 2.09
+        "strength_index": 0.869
       },
       "home_team": "Atlético Madrid",
       "away_team": "Barcelona",
@@ -2725,7 +2725,7 @@
         "form": 0.75,
         "offense": 1.5,
         "defense": 0.5,
-        "strength_index": 1.841
+        "strength_index": 0.746
       },
       "away_metrics": {
         "rating": 1500.0,
@@ -2761,7 +2761,7 @@
         "form": 0.0,
         "offense": 1.0,
         "defense": 3.0,
-        "strength_index": -2.107
+        "strength_index": -0.945
       },
       "away_metrics": {
         "rating": 1500.0,
@@ -2797,14 +2797,14 @@
         "form": 0.25,
         "offense": 1.0,
         "defense": 1.5,
-        "strength_index": -0.35
+        "strength_index": -0.683
       },
       "away_metrics": {
         "rating": 1466.03,
         "form": 0.0,
         "offense": 0.5,
         "defense": 2.0,
-        "strength_index": -1.726
+        "strength_index": -1.628
       },
       "home_team": "Eintracht Frankfurt",
       "away_team": "RB Leipzig",
@@ -2840,7 +2840,7 @@
         "form": 0.25,
         "offense": 1.0,
         "defense": 2.0,
-        "strength_index": -0.833
+        "strength_index": -0.744
       },
       "home_team": "Lorient",
       "away_team": "Marseille",
@@ -2876,7 +2876,7 @@
         "form": 0.0,
         "offense": 0.5,
         "defense": 1.5,
-        "strength_index": -1.213
+        "strength_index": -1.611
       },
       "home_team": "Hellas Verona",
       "away_team": "AC Milan",
@@ -2905,14 +2905,14 @@
         "form": 0.833,
         "offense": 2.0,
         "defense": 1.0,
-        "strength_index": 2.032
+        "strength_index": 1.407
       },
       "away_metrics": {
         "rating": 1502.2,
         "form": 0.5,
         "offense": 1.0,
         "defense": 1.0,
-        "strength_index": 0.515
+        "strength_index": 0.005
       },
       "home_team": "Bayern Munich",
       "away_team": "VfB Stuttgart",
@@ -2941,14 +2941,14 @@
         "form": 0.5,
         "offense": 1.5,
         "defense": 1.5,
-        "strength_index": 0.495
+        "strength_index": 0.077
       },
       "away_metrics": {
         "rating": 1486.43,
         "form": 0.0,
         "offense": 0.0,
         "defense": 1.0,
-        "strength_index": -1.09
+        "strength_index": -1.122
       },
       "home_team": "Lille",
       "away_team": "Nice",
@@ -2977,7 +2977,7 @@
         "form": 0.75,
         "offense": 2.0,
         "defense": 1.5,
-        "strength_index": 1.326
+        "strength_index": 0.701
       },
       "away_metrics": {
         "rating": 1500.0,
@@ -3020,7 +3020,7 @@
         "form": 0.25,
         "offense": 1.5,
         "defense": 2.0,
-        "strength_index": -0.349
+        "strength_index": -0.591
       },
       "home_team": "Everton",
       "away_team": "Liverpool",
@@ -3049,7 +3049,7 @@
         "form": 1.0,
         "offense": 1.0,
         "defense": 0.0,
-        "strength_index": 2.09
+        "strength_index": 0.674
       },
       "away_metrics": {
         "rating": 1500.0,
@@ -3085,14 +3085,14 @@
         "form": 0.5,
         "offense": 2.0,
         "defense": 2.0,
-        "strength_index": 0.485
+        "strength_index": 0.105
       },
       "away_metrics": {
         "rating": 1517.43,
         "form": 0.75,
         "offense": 2.5,
         "defense": 1.5,
-        "strength_index": 1.866
+        "strength_index": 1.089
       },
       "home_team": "AS Roma",
       "away_team": "Atalanta",
@@ -3128,7 +3128,7 @@
         "form": 0.75,
         "offense": 2.5,
         "defense": 1.5,
-        "strength_index": 1.862
+        "strength_index": 0.953
       },
       "home_team": "Liverpool",
       "away_team": "Paris Saint-Germain",
@@ -3164,7 +3164,7 @@
         "form": 0.5,
         "offense": 1.5,
         "defense": 2.0,
-        "strength_index": 0.022
+        "strength_index": 0.153
       },
       "home_team": "TSG Hoffenheim",
       "away_team": "Borussia Dortmund",
@@ -3193,7 +3193,7 @@
         "form": 0.0,
         "offense": 1.0,
         "defense": 2.0,
-        "strength_index": -1.09
+        "strength_index": -0.792
       },
       "away_metrics": {
         "rating": 1500.0,
@@ -3229,7 +3229,7 @@
         "form": 0.25,
         "offense": 1.0,
         "defense": 1.5,
-        "strength_index": -0.321
+        "strength_index": -0.598
       },
       "away_metrics": {
         "rating": 1500.0,
@@ -3265,7 +3265,7 @@
         "form": 0.4,
         "offense": 116.867,
         "defense": 115.467,
-        "strength_index": 0.095,
+        "strength_index": 0.164,
         "net": 1.4
       },
       "away_metrics": {
@@ -3273,7 +3273,7 @@
         "form": 0.8,
         "offense": 116.0,
         "defense": 119.438,
-        "strength_index": -0.131,
+        "strength_index": 0.038,
         "net": -3.438
       },
       "home_team": "Philadelphia 76ers",
@@ -4023,7 +4023,7 @@
         "form": 0.5,
         "offense": 1.0,
         "defense": 1.0,
-        "strength_index": 0.485
+        "strength_index": -0.206
       },
       "away_metrics": {
         "rating": 1500.0,
@@ -4059,7 +4059,7 @@
         "form": 0.6,
         "offense": 112.8,
         "defense": 110.933,
-        "strength_index": 0.014,
+        "strength_index": 0.168,
         "net": 1.867
       },
       "away_metrics": {
@@ -4067,7 +4067,7 @@
         "form": 0.6,
         "offense": 116.467,
         "defense": 107.133,
-        "strength_index": 0.406,
+        "strength_index": 0.798,
         "net": 9.334
       },
       "home_team": "Phoenix Suns",
@@ -4173,7 +4173,7 @@
         "form": 0.8,
         "offense": 121.533,
         "defense": 118.867,
-        "strength_index": 0.203,
+        "strength_index": 0.555,
         "net": 2.666
       },
       "away_metrics": {
@@ -4181,7 +4181,7 @@
         "form": 0.6,
         "offense": 119.125,
         "defense": 111.25,
-        "strength_index": 0.268,
+        "strength_index": 0.555,
         "net": 7.875
       },
       "home_team": "Cleveland Cavaliers",
@@ -4200,23 +4200,23 @@
       "sport": "football",
       "competition": "premier_league",
       "competition_label": "Premier League",
-      "team": "Manchester United",
-      "rating": 1514.28,
-      "form": 1.0,
-      "offense": 2.0,
-      "defense": 0.0,
-      "strength_index": 3.095
-    },
-    {
-      "sport": "football",
-      "competition": "premier_league",
-      "competition_label": "Premier League",
       "team": "Arsenal",
       "rating": 1531.46,
       "form": 1.0,
       "offense": 2.0,
       "defense": 1.0,
-      "strength_index": 2.21
+      "strength_index": 1.256
+    },
+    {
+      "sport": "football",
+      "competition": "premier_league",
+      "competition_label": "Premier League",
+      "team": "Manchester United",
+      "rating": 1514.28,
+      "form": 1.0,
+      "offense": 2.0,
+      "defense": 0.0,
+      "strength_index": 0.873
     },
     {
       "sport": "football",
@@ -4227,7 +4227,7 @@
       "form": 0.75,
       "offense": 2.5,
       "defense": 1.5,
-      "strength_index": 1.866
+      "strength_index": 0.868
     },
     {
       "sport": "football",
@@ -4238,18 +4238,7 @@
       "form": 0.5,
       "offense": 1.0,
       "defense": 1.0,
-      "strength_index": 0.485
-    },
-    {
-      "sport": "football",
-      "competition": "premier_league",
-      "competition_label": "Premier League",
-      "team": "Tottenham Hotspur",
-      "rating": 1489.36,
-      "form": 0.25,
-      "offense": 1.0,
-      "defense": 1.5,
-      "strength_index": -0.321
+      "strength_index": -0.206
     },
     {
       "sport": "football",
@@ -4260,7 +4249,18 @@
       "form": 0.25,
       "offense": 1.5,
       "defense": 2.0,
-      "strength_index": -0.349
+      "strength_index": -0.591
+    },
+    {
+      "sport": "football",
+      "competition": "premier_league",
+      "competition_label": "Premier League",
+      "team": "Tottenham Hotspur",
+      "rating": 1489.36,
+      "form": 0.25,
+      "offense": 1.0,
+      "defense": 1.5,
+      "strength_index": -0.598
     },
     {
       "sport": "football",
@@ -4271,7 +4271,7 @@
       "form": 0.0,
       "offense": 0.5,
       "defense": 2.5,
-      "strength_index": -2.236
+      "strength_index": -1.603
     },
     {
       "sport": "football",
@@ -4282,7 +4282,7 @@
       "form": 1.0,
       "offense": 2.0,
       "defense": 1.0,
-      "strength_index": 2.09
+      "strength_index": 0.932
     },
     {
       "sport": "football",
@@ -4293,7 +4293,7 @@
       "form": 0.667,
       "offense": 2.0,
       "defense": 1.0,
-      "strength_index": 1.78
+      "strength_index": 0.876
     },
     {
       "sport": "football",
@@ -4304,7 +4304,7 @@
       "form": 0.75,
       "offense": 1.5,
       "defense": 1.0,
-      "strength_index": 1.355
+      "strength_index": 0.734
     },
     {
       "sport": "football",
@@ -4315,7 +4315,7 @@
       "form": 0.75,
       "offense": 2.0,
       "defense": 1.5,
-      "strength_index": 1.326
+      "strength_index": 0.701
     },
     {
       "sport": "football",
@@ -4326,18 +4326,7 @@
       "form": 0.0,
       "offense": 1.0,
       "defense": 2.0,
-      "strength_index": -1.09
-    },
-    {
-      "sport": "football",
-      "competition": "la_liga",
-      "competition_label": "La Liga",
-      "team": "Sevilla",
-      "rating": 1471.9,
-      "form": 0.0,
-      "offense": 0.0,
-      "defense": 1.5,
-      "strength_index": -1.687
+      "strength_index": -0.792
     },
     {
       "sport": "football",
@@ -4348,7 +4337,18 @@
       "form": 0.0,
       "offense": 1.0,
       "defense": 3.0,
-      "strength_index": -2.107
+      "strength_index": -0.945
+    },
+    {
+      "sport": "football",
+      "competition": "la_liga",
+      "competition_label": "La Liga",
+      "team": "Sevilla",
+      "rating": 1471.9,
+      "form": 0.0,
+      "offense": 0.0,
+      "defense": 1.5,
+      "strength_index": -1.507
     },
     {
       "sport": "football",
@@ -4359,7 +4359,7 @@
       "form": 0.833,
       "offense": 2.0,
       "defense": 1.0,
-      "strength_index": 2.032
+      "strength_index": 1.407
     },
     {
       "sport": "football",
@@ -4370,18 +4370,7 @@
       "form": 0.75,
       "offense": 1.5,
       "defense": 0.5,
-      "strength_index": 1.841
-    },
-    {
-      "sport": "football",
-      "competition": "bundesliga",
-      "competition_label": "Bundesliga",
-      "team": "VfB Stuttgart",
-      "rating": 1502.2,
-      "form": 0.5,
-      "offense": 1.0,
-      "defense": 1.0,
-      "strength_index": 0.515
+      "strength_index": 0.746
     },
     {
       "sport": "football",
@@ -4392,7 +4381,18 @@
       "form": 0.5,
       "offense": 1.5,
       "defense": 2.0,
-      "strength_index": 0.022
+      "strength_index": 0.153
+    },
+    {
+      "sport": "football",
+      "competition": "bundesliga",
+      "competition_label": "Bundesliga",
+      "team": "VfB Stuttgart",
+      "rating": 1502.2,
+      "form": 0.5,
+      "offense": 1.0,
+      "defense": 1.0,
+      "strength_index": 0.005
     },
     {
       "sport": "football",
@@ -4403,7 +4403,7 @@
       "form": 0.25,
       "offense": 1.0,
       "defense": 1.5,
-      "strength_index": -0.35
+      "strength_index": -0.683
     },
     {
       "sport": "football",
@@ -4414,7 +4414,7 @@
       "form": 0.0,
       "offense": 0.5,
       "defense": 2.0,
-      "strength_index": -1.726
+      "strength_index": -1.628
     },
     {
       "sport": "football",
@@ -4425,7 +4425,7 @@
       "form": 0.75,
       "offense": 2.5,
       "defense": 1.5,
-      "strength_index": 1.866
+      "strength_index": 1.089
     },
     {
       "sport": "football",
@@ -4436,7 +4436,7 @@
       "form": 0.75,
       "offense": 1.5,
       "defense": 1.0,
-      "strength_index": 1.358
+      "strength_index": 0.766
     },
     {
       "sport": "football",
@@ -4447,18 +4447,7 @@
       "form": 0.75,
       "offense": 1.5,
       "defense": 1.0,
-      "strength_index": 1.356
-    },
-    {
-      "sport": "football",
-      "competition": "serie_a",
-      "competition_label": "Serie A",
-      "team": "Juventus",
-      "rating": 1499.77,
-      "form": 0.5,
-      "offense": 1.0,
-      "defense": 1.0,
-      "strength_index": 0.498
+      "strength_index": 0.758
     },
     {
       "sport": "football",
@@ -4469,18 +4458,18 @@
       "form": 0.5,
       "offense": 2.0,
       "defense": 2.0,
-      "strength_index": 0.485
+      "strength_index": 0.105
     },
     {
       "sport": "football",
       "competition": "serie_a",
       "competition_label": "Serie A",
-      "team": "AC Milan",
-      "rating": 1468.03,
-      "form": 0.0,
-      "offense": 0.5,
-      "defense": 1.5,
-      "strength_index": -1.213
+      "team": "Juventus",
+      "rating": 1499.77,
+      "form": 0.5,
+      "offense": 1.0,
+      "defense": 1.0,
+      "strength_index": -0.08
     },
     {
       "sport": "football",
@@ -4491,7 +4480,18 @@
       "form": 0.0,
       "offense": 1.0,
       "defense": 3.0,
-      "strength_index": -2.102
+      "strength_index": -1.027
+    },
+    {
+      "sport": "football",
+      "competition": "serie_a",
+      "competition_label": "Serie A",
+      "team": "AC Milan",
+      "rating": 1468.03,
+      "form": 0.0,
+      "offense": 0.5,
+      "defense": 1.5,
+      "strength_index": -1.611
     },
     {
       "sport": "football",
@@ -4502,7 +4502,7 @@
       "form": 0.833,
       "offense": 2.333,
       "defense": 1.333,
-      "strength_index": 2.041
+      "strength_index": 1.749
     },
     {
       "sport": "football",
@@ -4513,7 +4513,7 @@
       "form": 0.5,
       "offense": 2.0,
       "defense": 2.0,
-      "strength_index": 0.505
+      "strength_index": 0.198
     },
     {
       "sport": "football",
@@ -4524,7 +4524,7 @@
       "form": 0.5,
       "offense": 1.5,
       "defense": 1.5,
-      "strength_index": 0.495
+      "strength_index": 0.077
     },
     {
       "sport": "football",
@@ -4535,7 +4535,7 @@
       "form": 0.5,
       "offense": 1.0,
       "defense": 1.0,
-      "strength_index": 0.466
+      "strength_index": -0.157
     },
     {
       "sport": "football",
@@ -4546,7 +4546,7 @@
       "form": 0.25,
       "offense": 1.0,
       "defense": 2.0,
-      "strength_index": -0.833
+      "strength_index": -0.744
     },
     {
       "sport": "football",
@@ -4557,40 +4557,7 @@
       "form": 0.0,
       "offense": 0.0,
       "defense": 1.0,
-      "strength_index": -1.09
-    },
-    {
-      "sport": "football",
-      "competition": "champions_league",
-      "competition_label": "Champions League",
-      "team": "Real Madrid",
-      "rating": 1513.57,
-      "form": 1.0,
-      "offense": 2.0,
-      "defense": 1.0,
-      "strength_index": 2.09
-    },
-    {
-      "sport": "football",
-      "competition": "champions_league",
-      "competition_label": "Champions League",
-      "team": "Barcelona",
-      "rating": 1513.57,
-      "form": 1.0,
-      "offense": 2.0,
-      "defense": 1.0,
-      "strength_index": 2.09
-    },
-    {
-      "sport": "football",
-      "competition": "champions_league",
-      "competition_label": "Champions League",
-      "team": "Arsenal",
-      "rating": 1513.57,
-      "form": 1.0,
-      "offense": 1.0,
-      "defense": 0.0,
-      "strength_index": 2.09
+      "strength_index": -1.122
     },
     {
       "sport": "football",
@@ -4601,7 +4568,40 @@
       "form": 0.75,
       "offense": 2.5,
       "defense": 1.5,
-      "strength_index": 1.862
+      "strength_index": 0.953
+    },
+    {
+      "sport": "football",
+      "competition": "champions_league",
+      "competition_label": "Champions League",
+      "team": "Real Madrid",
+      "rating": 1513.57,
+      "form": 1.0,
+      "offense": 2.0,
+      "defense": 1.0,
+      "strength_index": 0.869
+    },
+    {
+      "sport": "football",
+      "competition": "champions_league",
+      "competition_label": "Champions League",
+      "team": "Barcelona",
+      "rating": 1513.57,
+      "form": 1.0,
+      "offense": 2.0,
+      "defense": 1.0,
+      "strength_index": 0.869
+    },
+    {
+      "sport": "football",
+      "competition": "champions_league",
+      "competition_label": "Champions League",
+      "team": "Arsenal",
+      "rating": 1513.57,
+      "form": 1.0,
+      "offense": 1.0,
+      "defense": 0.0,
+      "strength_index": 0.674
     },
     {
       "sport": "football",
@@ -4612,7 +4612,7 @@
       "form": 0.5,
       "offense": 1.5,
       "defense": 1.5,
-      "strength_index": 0.497
+      "strength_index": -0.031
     },
     {
       "sport": "football",
@@ -4623,7 +4623,7 @@
       "form": 0.25,
       "offense": 1.0,
       "defense": 1.5,
-      "strength_index": -0.352
+      "strength_index": -0.8
     },
     {
       "sport": "football",
@@ -4634,7 +4634,7 @@
       "form": 0.0,
       "offense": 0.0,
       "defense": 1.0,
-      "strength_index": -1.09
+      "strength_index": -1.095
     },
     {
       "sport": "football",
@@ -4645,18 +4645,7 @@
       "form": 0.0,
       "offense": 1.0,
       "defense": 2.5,
-      "strength_index": -1.687
-    },
-    {
-      "sport": "nba",
-      "competition": "nba",
-      "competition_label": "NBA",
-      "team": "San Antonio Spurs",
-      "rating": 1654.56,
-      "form": 0.6,
-      "offense": 124.267,
-      "defense": 110.333,
-      "strength_index": 0.72
+      "strength_index": -1.438
     },
     {
       "sport": "nba",
@@ -4667,7 +4656,18 @@
       "form": 1.0,
       "offense": 128.786,
       "defense": 118.214,
-      "strength_index": 0.657
+      "strength_index": 1.432
+    },
+    {
+      "sport": "nba",
+      "competition": "nba",
+      "competition_label": "NBA",
+      "team": "San Antonio Spurs",
+      "rating": 1654.56,
+      "form": 0.6,
+      "offense": 124.267,
+      "defense": 110.333,
+      "strength_index": 1.287
     },
     {
       "sport": "nba",
@@ -4678,18 +4678,7 @@
       "form": 0.8,
       "offense": 119.438,
       "defense": 109.562,
-      "strength_index": 0.618
-    },
-    {
-      "sport": "nba",
-      "competition": "nba",
-      "competition_label": "NBA",
-      "team": "Oklahoma City Thunder",
-      "rating": 1623.87,
-      "form": 0.6,
-      "offense": 121.067,
-      "defense": 108.333,
-      "strength_index": 0.601
+      "strength_index": 1.17
     },
     {
       "sport": "nba",
@@ -4700,7 +4689,18 @@
       "form": 0.8,
       "offense": 117.6,
       "defense": 107.867,
-      "strength_index": 0.557
+      "strength_index": 1.126
+    },
+    {
+      "sport": "nba",
+      "competition": "nba",
+      "competition_label": "NBA",
+      "team": "Oklahoma City Thunder",
+      "rating": 1623.87,
+      "form": 0.6,
+      "offense": 121.067,
+      "defense": 108.333,
+      "strength_index": 1.107
     },
     {
       "sport": "nba",
@@ -4711,7 +4711,7 @@
       "form": 0.6,
       "offense": 118.429,
       "defense": 105.643,
-      "strength_index": 0.475
+      "strength_index": 0.983
     },
     {
       "sport": "nba",
@@ -4722,7 +4722,7 @@
       "form": 0.8,
       "offense": 119.75,
       "defense": 110.438,
-      "strength_index": 0.446
+      "strength_index": 0.926
     },
     {
       "sport": "nba",
@@ -4733,7 +4733,7 @@
       "form": 0.6,
       "offense": 116.467,
       "defense": 107.133,
-      "strength_index": 0.406
+      "strength_index": 0.798
     }
   ],
   "top_picks": [
@@ -4754,7 +4754,7 @@
         "form": 0.6,
         "offense": 118.429,
         "defense": 105.643,
-        "strength_index": 0.475,
+        "strength_index": 0.983,
         "net": 12.786
       },
       "away_metrics": {
@@ -4762,7 +4762,7 @@
         "form": 0.6,
         "offense": 123.071,
         "defense": 127.929,
-        "strength_index": -0.242,
+        "strength_index": -0.282,
         "net": -4.858
       },
       "home_team": "Charlotte Hornets",
@@ -4792,7 +4792,7 @@
         "form": 1.0,
         "offense": 128.786,
         "defense": 118.214,
-        "strength_index": 0.657,
+        "strength_index": 1.432,
         "net": 10.572
       },
       "away_metrics": {
@@ -4800,7 +4800,7 @@
         "form": 0.6,
         "offense": 114.933,
         "defense": 112.4,
-        "strength_index": 0.093,
+        "strength_index": 0.286,
         "net": 2.533
       },
       "home_team": "Denver Nuggets",
@@ -4830,7 +4830,7 @@
         "form": 0.6,
         "offense": 115.267,
         "defense": 112.867,
-        "strength_index": 0.069,
+        "strength_index": 0.251,
         "net": 2.4
       },
       "away_metrics": {
@@ -4838,7 +4838,7 @@
         "form": 0.2,
         "offense": 112.062,
         "defense": 118.25,
-        "strength_index": -0.488,
+        "strength_index": -0.821,
         "net": -6.188
       },
       "home_team": "LA Clippers",
@@ -4868,14 +4868,14 @@
         "form": 0.0,
         "offense": 0.5,
         "defense": 2.5,
-        "strength_index": -2.236
+        "strength_index": -1.603
       },
       "away_metrics": {
         "rating": 1514.28,
         "form": 1.0,
         "offense": 2.0,
         "defense": 0.0,
-        "strength_index": 3.095
+        "strength_index": 0.873
       },
       "home_team": "Chelsea",
       "away_team": "Manchester United",
@@ -4904,14 +4904,14 @@
         "form": 0.75,
         "offense": 1.5,
         "defense": 1.0,
-        "strength_index": 1.358
+        "strength_index": 0.766
       },
       "away_metrics": {
         "rating": 1484.77,
         "form": 0.0,
         "offense": 1.0,
         "defense": 3.0,
-        "strength_index": -2.102
+        "strength_index": -1.027
       },
       "home_team": "Napoli",
       "away_team": "Lazio",
@@ -4940,14 +4940,14 @@
         "form": 0.25,
         "offense": 1.0,
         "defense": 1.5,
-        "strength_index": -0.352
+        "strength_index": -0.8
       },
       "away_metrics": {
         "rating": 1513.57,
         "form": 1.0,
         "offense": 2.0,
         "defense": 1.0,
-        "strength_index": 2.09
+        "strength_index": 0.869
       },
       "home_team": "Bayern Munich",
       "away_team": "Real Madrid",
@@ -4965,7 +4965,7 @@
     "football_matches": 40,
     "nba_games": 8,
     "competitions": 7,
-    "updated_at": "2026-04-14T03:49:30.656375+00:00",
+    "updated_at": "2026-04-14T03:53:42.047565+00:00",
     "top_picks": 6,
     "mode": "live",
     "sports": 2
