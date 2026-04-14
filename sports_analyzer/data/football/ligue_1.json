@@ -1,0 +1,10 @@
+[
+  {"competition":"ligue_1","season":"2025-26","date":"2026-03-01","home_team":"PSG","away_team":"Marseille","home_score":3,"away_score":1},
+  {"competition":"ligue_1","season":"2025-26","date":"2026-03-02","home_team":"Monaco","away_team":"Lille","home_score":2,"away_score":2},
+  {"competition":"ligue_1","season":"2025-26","date":"2026-03-03","home_team":"Lyon","away_team":"Nice","home_score":1,"away_score":0},
+  {"competition":"ligue_1","season":"2025-26","date":"2026-03-04","home_team":"Marseille","away_team":"Monaco","home_score":1,"away_score":2},
+  {"competition":"ligue_1","season":"2025-26","date":"2026-03-05","home_team":"Lille","away_team":"PSG","home_score":0,"away_score":1},
+  {"competition":"ligue_1","season":"2025-26","date":"2026-03-06","home_team":"Nice","away_team":"Rennes","home_score":1,"away_score":1},
+  {"competition":"ligue_1","season":"2025-26","date":"2026-03-07","home_team":"Rennes","away_team":"Lyon","home_score":0,"away_score":2},
+  {"competition":"ligue_1","season":"2025-26","date":"2026-03-08","home_team":"PSG","away_team":"Monaco","home_score":2,"away_score":2}
+]

@@ -1,0 +1,10 @@
+[
+  {"competition":"premier_league","season":"2025-26","date":"2026-03-01","home_team":"Arsenal","away_team":"Liverpool","home_score":2,"away_score":1},
+  {"competition":"premier_league","season":"2025-26","date":"2026-03-02","home_team":"Manchester City","away_team":"Chelsea","home_score":3,"away_score":1},
+  {"competition":"premier_league","season":"2025-26","date":"2026-03-03","home_team":"Tottenham","away_team":"Newcastle","home_score":1,"away_score":1},
+  {"competition":"premier_league","season":"2025-26","date":"2026-03-04","home_team":"Liverpool","away_team":"Manchester City","home_score":2,"away_score":2},
+  {"competition":"premier_league","season":"2025-26","date":"2026-03-05","home_team":"Chelsea","away_team":"Arsenal","home_score":0,"away_score":2},
+  {"competition":"premier_league","season":"2025-26","date":"2026-03-06","home_team":"Newcastle","away_team":"Manchester United","home_score":2,"away_score":0},
+  {"competition":"premier_league","season":"2025-26","date":"2026-03-07","home_team":"Aston Villa","away_team":"Tottenham","home_score":1,"away_score":3},
+  {"competition":"premier_league","season":"2025-26","date":"2026-03-08","home_team":"Manchester United","away_team":"Chelsea","home_score":1,"away_score":1}
+]

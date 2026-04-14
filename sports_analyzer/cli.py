@@ -1,0 +1,75 @@
+from __future__ import annotations
+
+import argparse
+
+from sports_analyzer.analyzers.football import FootballAnalyzer
+from sports_analyzer.analyzers.nba import NBAAnalyzer
+from sports_analyzer.providers.sample_data import SampleDataProvider
+from sports_analyzer.reporting import render_json, render_power_table, render_projections, rows_to_payload
+
+
+def build_parser() -> argparse.ArgumentParser:
+    parser = argparse.ArgumentParser(prog="sports_analyzer", description="Analizador deportivo local")
+    subparsers = parser.add_subparsers(dest="command", required=True)
+
+    competitions = subparsers.add_parser("competitions", help="Lista competiciones soportadas")
+    competitions.set_defaults(command="competitions")
+
+    football = subparsers.add_parser("football", help="Análisis de fútbol")
+    football.add_argument("--competition", required=True)
+    football.add_argument("--top", type=int, default=5)
+    football.add_argument("--format", choices=["table", "json"], default="table")
+
+    nba = subparsers.add_parser("nba", help="Análisis NBA")
+    nba.add_argument("--top", type=int, default=5)
+    nba.add_argument("--format", choices=["table", "json"], default="table")
+
+    return parser
+
+
+def run_competitions() -> None:
+    provider = SampleDataProvider()
+    for competition in provider.football_competitions():
+        print(competition)
+    print("nba")
+
+
+def run_football(competition: str, top: int, output_format: str) -> None:
+    provider = SampleDataProvider()
+    analyzer = FootballAnalyzer()
+    matches = provider.load_football_matches(competition)
+    rows = analyzer.power_table(matches)[:top]
+    projections = analyzer.project_next_matches(matches, top=top)
+    if output_format == "json":
+        render_json(rows_to_payload(rows, projections))
+        return
+    render_power_table(rows, f"Power ranking {competition}")
+    render_projections(projections, f"Proyecciones {competition}", include_draw=True)
+
+
+def run_nba(top: int, output_format: str) -> None:
+    provider = SampleDataProvider()
+    analyzer = NBAAnalyzer()
+    games = provider.load_nba_games()
+    rows = analyzer.power_table(games)[:top]
+    projections = analyzer.project_games(games, top=top)
+    if output_format == "json":
+        render_json(rows_to_payload(rows, projections))
+        return
+    render_power_table(rows, "Power ranking NBA")
+    render_projections(projections, "Proyecciones NBA", include_draw=False)
+
+
+def main() -> None:
+    parser = build_parser()
+    args = parser.parse_args()
+    if args.command == "competitions":
+        run_competitions()
+    elif args.command == "football":
+        run_football(args.competition, args.top, args.format)
+    elif args.command == "nba":
+        run_nba(args.top, args.format)
+
+
+if __name__ == "__main__":
+    main()

@@ -1,0 +1,10 @@
+[
+  {"competition":"serie_a","season":"2025-26","date":"2026-03-01","home_team":"Inter","away_team":"Juventus","home_score":2,"away_score":1},
+  {"competition":"serie_a","season":"2025-26","date":"2026-03-02","home_team":"Milan","away_team":"Napoli","home_score":1,"away_score":2},
+  {"competition":"serie_a","season":"2025-26","date":"2026-03-03","home_team":"Roma","away_team":"Atalanta","home_score":2,"away_score":2},
+  {"competition":"serie_a","season":"2025-26","date":"2026-03-04","home_team":"Juventus","away_team":"Milan","home_score":1,"away_score":0},
+  {"competition":"serie_a","season":"2025-26","date":"2026-03-05","home_team":"Napoli","away_team":"Inter","home_score":1,"away_score":1},
+  {"competition":"serie_a","season":"2025-26","date":"2026-03-06","home_team":"Atalanta","away_team":"Lazio","home_score":3,"away_score":1},
+  {"competition":"serie_a","season":"2025-26","date":"2026-03-07","home_team":"Lazio","away_team":"Roma","home_score":0,"away_score":1},
+  {"competition":"serie_a","season":"2025-26","date":"2026-03-08","home_team":"Inter","away_team":"Atalanta","home_score":2,"away_score":0}
+]

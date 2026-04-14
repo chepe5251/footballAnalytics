@@ -1,0 +1,10 @@
+[
+  {"competition":"bundesliga","season":"2025-26","date":"2026-03-01","home_team":"Bayern","away_team":"Dortmund","home_score":3,"away_score":2},
+  {"competition":"bundesliga","season":"2025-26","date":"2026-03-02","home_team":"Leverkusen","away_team":"Leipzig","home_score":2,"away_score":0},
+  {"competition":"bundesliga","season":"2025-26","date":"2026-03-03","home_team":"Stuttgart","away_team":"Frankfurt","home_score":1,"away_score":1},
+  {"competition":"bundesliga","season":"2025-26","date":"2026-03-04","home_team":"Dortmund","away_team":"Leverkusen","home_score":1,"away_score":2},
+  {"competition":"bundesliga","season":"2025-26","date":"2026-03-05","home_team":"Leipzig","away_team":"Bayern","home_score":1,"away_score":3},
+  {"competition":"bundesliga","season":"2025-26","date":"2026-03-06","home_team":"Frankfurt","away_team":"Wolfsburg","home_score":2,"away_score":1},
+  {"competition":"bundesliga","season":"2025-26","date":"2026-03-07","home_team":"Wolfsburg","away_team":"Stuttgart","home_score":0,"away_score":1},
+  {"competition":"bundesliga","season":"2025-26","date":"2026-03-08","home_team":"Bayern","away_team":"Frankfurt","home_score":2,"away_score":1}
+]

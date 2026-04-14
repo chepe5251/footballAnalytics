@@ -1,0 +1,10 @@
+[
+  {"competition":"la_liga","season":"2025-26","date":"2026-03-01","home_team":"Real Madrid","away_team":"Barcelona","home_score":2,"away_score":2},
+  {"competition":"la_liga","season":"2025-26","date":"2026-03-02","home_team":"Atletico Madrid","away_team":"Sevilla","home_score":1,"away_score":0},
+  {"competition":"la_liga","season":"2025-26","date":"2026-03-03","home_team":"Real Sociedad","away_team":"Athletic Club","home_score":2,"away_score":1},
+  {"competition":"la_liga","season":"2025-26","date":"2026-03-04","home_team":"Barcelona","away_team":"Girona","home_score":3,"away_score":1},
+  {"competition":"la_liga","season":"2025-26","date":"2026-03-05","home_team":"Sevilla","away_team":"Real Madrid","home_score":1,"away_score":2},
+  {"competition":"la_liga","season":"2025-26","date":"2026-03-06","home_team":"Girona","away_team":"Atletico Madrid","home_score":0,"away_score":1},
+  {"competition":"la_liga","season":"2025-26","date":"2026-03-07","home_team":"Athletic Club","away_team":"Barcelona","home_score":1,"away_score":2},
+  {"competition":"la_liga","season":"2025-26","date":"2026-03-08","home_team":"Real Madrid","away_team":"Real Sociedad","home_score":2,"away_score":0}
+]
