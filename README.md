@@ -1,25 +1,60 @@
-# Sports Analyzer
+# footballAnalytics
 
-Analizador local de partidos de fútbol y NBA.
+Plataforma local de análisis deportivo para fútbol y NBA, con modelos predictivos, dashboard premium y actualización regenerable.
 
-## Cobertura
+## Qué incluye
 
+### Fútbol
 - Premier League
 - La Liga
 - Bundesliga
 - Serie A
 - Ligue 1
-- UEFA Champions League
-- NBA
+- Champions League
 
-## Características
+### NBA
+- próximos juegos
+- ranking de fuerza
+- predicción de ganador y score esperado
 
-- CLI local
-- Funciona sin claves API
-- Usa datos reales próximos desde ESPN público cuando se activa `--live`
-- Tiene fallback local offline con datasets incluidos
-- Análisis basado en forma reciente, rating Elo, producción ofensiva y solidez defensiva
-- Reportes legibles en consola y en JSON
+## Modelos
+
+### Fútbol
+- modelo Poisson puro para 1X2 y goles esperados
+- lambdas ajustados por:
+  - ataque
+  - defensa
+  - ventaja local
+  - Elo
+  - forma reciente
+- probabilidades coherentes derivadas de una matriz Poisson truncada
+
+### NBA
+- modelo logístico puro para probabilidad de victoria
+- score esperado paralelo
+- shrinkage por pocos partidos
+- strength index con:
+  - Elo
+  - net rating
+  - forma reciente
+
+## Frontend
+- dashboard dark mode premium
+- filtros cliente
+- picks destacados
+- cards detalladas
+- rankings de fuerza
+- HTML local regenerable
+
+## Estructura principal
+
+- `sports_analyzer/analyzers/football.py`
+- `sports_analyzer/analyzers/nba.py`
+- `sports_analyzer/football_model.py`
+- `sports_analyzer/nba_model.py`
+- `sports_analyzer/live.py`
+- `sports_analyzer/providers/espn.py`
+- `sports_analyzer/site.py`
 
 ## Instalación
 
@@ -31,68 +66,43 @@ pip install -r requirements.txt
 
 ## Uso
 
-Reporte de fútbol offline:
+### Generar dashboard local
 
 ```bash
-python3 -m sports_analyzer football --competition premier_league --top 5
+python -m sports_analyzer site --days-ahead 7 --top 8
 ```
 
-Reporte de próximos partidos reales de fútbol:
+### Fútbol live
 
 ```bash
-python3 -m sports_analyzer football --competition premier_league --live --days-ahead 5 --top 5
+python -m sports_analyzer football --competition premier_league --live --days-ahead 5 --top 5
 ```
 
-Reporte de Champions en JSON:
+### NBA live
 
 ```bash
-python3 -m sports_analyzer football --competition champions_league --live --days-ahead 7 --format json
+python -m sports_analyzer nba --live --days-ahead 7 --top 5
 ```
 
-Reporte NBA offline:
+## Servir la web localmente
 
 ```bash
-python3 -m sports_analyzer nba --top 5
+python3 -m http.server 8765 --directory site
 ```
 
-Reporte de próximos juegos reales NBA:
+## Script de actualización
 
 ```bash
-python3 -m sports_analyzer nba --live --days-ahead 7 --top 5
+bash scripts/update_site.sh
 ```
-
-Ver competiciones:
-
-```bash
-python3 -m sports_analyzer competitions
-```
-
-## Estrategia de análisis
-
-### Fútbol
-
-- Elo base por equipo
-- Forma reciente ponderada
-- Producción ofensiva y defensiva por partido
-- Diferencia esperada de gol
-- Probabilidades heurísticas de victoria, empate y derrota
-
-### NBA
-
-- Rating base por equipo
-- Forma reciente
-- Net rating aproximado
-- Ritmo ofensivo/defensivo simplificado
-- Probabilidad heurística de victoria
-
-## Estructura
-
-- `sports_analyzer/cli.py`: entrada principal
-- `sports_analyzer/analyzers/`: motores de análisis
-- `sports_analyzer/data/`: datasets de ejemplo
-- `sports_analyzer/providers/`: carga de datos
-- `tests/`: pruebas básicas
 
 ## Notas
 
-En modo `--live`, consulta endpoints públicos de ESPN para próximos partidos y juegos. El modelo de predicción combina esos calendarios con forma histórica local o reciente.
+- usa endpoints públicos de ESPN para próximos eventos
+- mantiene fallback local/offline
+- no usa dependencias pesadas para modelado
+- el ranking de fuerza ya usa normalización z-score para evitar escalas incompatibles
+
+## Estado
+
+Proyecto listo para seguir iterando como base de una plataforma seria de análisis deportivo local.
