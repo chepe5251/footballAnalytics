@@ -1,13 +1,29 @@
 from __future__ import annotations
 
 from collections import defaultdict
-from math import exp
+from dataclasses import dataclass
+from math import exp, factorial
 
-from sports_analyzer.models import AnalysisRow, MatchProjection, MatchRecord, TeamMetrics, normalize_probability_map
+from sports_analyzer.models import AnalysisRow, MatchProjection, MatchRecord, TeamMetrics
 from sports_analyzer.providers.espn import UpcomingEvent
 
 K_FACTOR = 28.0
-HOME_ADVANTAGE = 55.0
+HOME_ADVANTAGE_ELO = 55.0
+DEFAULT_PARAMS = {
+    "home_advantage": 1.15,
+    "elo_k": 0.10,
+    "elo_escala": 400.0,
+    "forma_k": 0.10,
+    "n_max_forma": 5,
+    "max_goles": 6,
+}
+
+
+@dataclass
+class LeagueContext:
+    media_goles_equipo: float
+    ataque_medio: float
+    defensa_media: float
 
 
 def _expected_result(home_elo: float, away_elo: float) -> float:
@@ -22,7 +38,21 @@ def _result_value(goals_for: int, goals_against: int) -> float:
     return 0.0
 
 
+def _poisson_prob(lam: float, k: int) -> float:
+    return exp(-lam) * (lam**k) / factorial(k)
+
+
+def _forma_factor(forma: float, n_max: int, forma_k: float) -> float:
+    if n_max <= 0:
+        return 1.0
+    forma_norm = (forma / n_max) - 0.5
+    return 1.0 + forma_k * forma_norm * 2.0
+
+
 class FootballAnalyzer:
+    def __init__(self, params: dict | None = None):
+        self.params = {**DEFAULT_PARAMS, **(params or {})}
+
     def build_team_metrics(self, matches: list[MatchRecord]) -> dict[str, TeamMetrics]:
         metrics: dict[str, TeamMetrics] = defaultdict(lambda: TeamMetrics(team=""))
         for match in matches:
@@ -55,7 +85,7 @@ class FootballAnalyzer:
                 away.wins += 1
                 home.losses += 1
 
-            expected_home = _expected_result(home.elo + HOME_ADVANTAGE, away.elo)
+            expected_home = _expected_result(home.elo + HOME_ADVANTAGE_ELO, away.elo)
             expected_away = 1 - expected_home
             margin = abs(match.home_score - match.away_score)
             multiplier = 1 + (margin * 0.15)
@@ -64,16 +94,84 @@ class FootballAnalyzer:
 
         return dict(metrics)
 
+    def _league_context(self, metrics: dict[str, TeamMetrics]) -> LeagueContext:
+        teams = list(metrics.values())
+        if not teams:
+            return LeagueContext(media_goles_equipo=1.35, ataque_medio=1.35, defensa_media=1.35)
+        total_gf = sum(team.points_for for team in teams)
+        total_games = sum(team.games for team in teams)
+        per_team_attacks = [team.offense for team in teams if team.games]
+        per_team_defenses = [team.defense for team in teams if team.games]
+        fallback = 1.35
+        return LeagueContext(
+            media_goles_equipo=(total_gf / total_games) if total_games else fallback,
+            ataque_medio=(sum(per_team_attacks) / len(per_team_attacks)) if per_team_attacks else fallback,
+            defensa_media=(sum(per_team_defenses) / len(per_team_defenses)) if per_team_defenses else fallback,
+        )
+
+    def _compute_lambdas(self, home: TeamMetrics, away: TeamMetrics, league: LeagueContext) -> tuple[float, float]:
+        atk_local = home.offense if home.games else league.ataque_medio
+        def_local = home.defense if home.games else league.defensa_media
+        atk_visit = away.offense if away.games else league.ataque_medio
+        def_visit = away.defense if away.games else league.defensa_media
+
+        lam_local = league.media_goles_equipo * (atk_local / league.ataque_medio) * (def_visit / league.defensa_media)
+        lam_visit = league.media_goles_equipo * (atk_visit / league.ataque_medio) * (def_local / league.defensa_media)
+
+        lam_local *= self.params["home_advantage"]
+
+        diff_elo = (home.elo - away.elo) / self.params["elo_escala"]
+        factor_elo_local = max(0.5, min(1.5, 1.0 + self.params["elo_k"] * diff_elo))
+        factor_elo_visit = max(0.5, min(1.5, 1.0 - self.params["elo_k"] * diff_elo))
+
+        lam_local *= factor_elo_local
+        lam_visit *= factor_elo_visit
+
+        lam_local *= _forma_factor(home.recent_form, self.params["n_max_forma"], self.params["forma_k"])
+        lam_visit *= _forma_factor(away.recent_form, self.params["n_max_forma"], self.params["forma_k"])
+
+        lam_local = max(0.3, min(4.5, lam_local))
+        lam_visit = max(0.3, min(4.5, lam_visit))
+        return lam_local, lam_visit
+
+    def _poisson_projection(self, home: TeamMetrics, away: TeamMetrics, league: LeagueContext, home_team: str, away_team: str) -> MatchProjection:
+        lam_local, lam_visit = self._compute_lambdas(home, away, league)
+        max_goles = self.params["max_goles"]
+
+        p_local = 0.0
+        p_empate = 0.0
+        p_visit = 0.0
+        for i in range(max_goles + 1):
+            for j in range(max_goles + 1):
+                p = _poisson_prob(lam_local, i) * _poisson_prob(lam_visit, j)
+                if i > j:
+                    p_local += p
+                elif i == j:
+                    p_empate += p
+                else:
+                    p_visit += p
+        total = p_local + p_empate + p_visit
+        if total > 0:
+            p_local /= total
+            p_empate /= total
+            p_visit /= total
+        confidence = min(0.97, 0.45 + max(p_local, p_empate, p_visit))
+        return MatchProjection(
+            home_team=home_team,
+            away_team=away_team,
+            home_win_prob=round(p_local, 3),
+            draw_prob=round(p_empate, 3),
+            away_win_prob=round(p_visit, 3),
+            expected_home_score=round(lam_local, 2),
+            expected_away_score=round(lam_visit, 2),
+            confidence=round(confidence, 3),
+        )
+
     def power_table(self, matches: list[MatchRecord]) -> list[AnalysisRow]:
         metrics = self.build_team_metrics(matches)
         rows: list[AnalysisRow] = []
         for team, item in metrics.items():
-            strength = (
-                (item.elo - 1400) / 100
-                + item.recent_form * 2.4
-                + item.offense * 1.1
-                - item.defense * 0.9
-            )
+            strength = ((item.elo - 1500) / 150) + item.recent_form + (item.offense - item.defense)
             rows.append(
                 AnalysisRow(
                     team=team,
@@ -88,66 +186,20 @@ class FootballAnalyzer:
 
     def project_next_matches(self, matches: list[MatchRecord], top: int = 5) -> list[MatchProjection]:
         metrics = self.build_team_metrics(matches)
+        league = self._league_context(metrics)
         projections: list[MatchProjection] = []
         for match in matches[-top:]:
             home = metrics[match.home_team]
             away = metrics[match.away_team]
-            elo_delta = (home.elo + HOME_ADVANTAGE) - away.elo
-            form_delta = (home.recent_form - away.recent_form) * 100
-            attack_edge = (home.offense - away.defense) - (away.offense - home.defense)
-
-            raw_home = 1 / (1 + exp(-(elo_delta + form_delta + attack_edge * 25) / 120))
-            raw_away = 1 - raw_home
-            draw = max(0.12, 0.28 - abs(raw_home - raw_away) * 0.2)
-            probs = normalize_probability_map(
-                {"home": raw_home * 0.88, "draw": draw, "away": raw_away * 0.88}
-            )
-
-            expected_home = max(0.2, (home.offense + away.defense) / 2 + (home.recent_form * 0.35))
-            expected_away = max(0.2, (away.offense + home.defense) / 2 + (away.recent_form * 0.25))
-            confidence = min(0.95, 0.5 + abs(probs["home"] - probs["away"]))
-            projections.append(
-                MatchProjection(
-                    home_team=match.home_team,
-                    away_team=match.away_team,
-                    home_win_prob=round(probs["home"], 3),
-                    draw_prob=round(probs["draw"], 3),
-                    away_win_prob=round(probs["away"], 3),
-                    expected_home_score=round(expected_home, 2),
-                    expected_away_score=round(expected_away, 2),
-                    confidence=round(confidence, 3),
-                )
-            )
+            projections.append(self._poisson_projection(home, away, league, match.home_team, match.away_team))
         return projections
 
     def project_upcoming_events(self, history: list[MatchRecord], upcoming: list[UpcomingEvent]) -> list[MatchProjection]:
         metrics = self.build_team_metrics(history)
+        league = self._league_context(metrics)
         projections: list[MatchProjection] = []
         for event in upcoming:
             home = metrics.get(event.home_team, TeamMetrics(team=event.home_team))
             away = metrics.get(event.away_team, TeamMetrics(team=event.away_team))
-            elo_delta = (home.elo + HOME_ADVANTAGE) - away.elo
-            form_delta = (home.recent_form - away.recent_form) * 100
-            attack_edge = (home.offense - away.defense) - (away.offense - home.defense)
-
-            raw_home = 1 / (1 + exp(-(elo_delta + form_delta + attack_edge * 25) / 120))
-            raw_away = 1 - raw_home
-            draw = max(0.12, 0.28 - abs(raw_home - raw_away) * 0.2)
-            probs = normalize_probability_map({"home": raw_home * 0.88, "draw": draw, "away": raw_away * 0.88})
-
-            expected_home = max(0.4, (home.offense + away.defense) / 2 + (home.recent_form * 0.35))
-            expected_away = max(0.3, (away.offense + home.defense) / 2 + (away.recent_form * 0.25))
-            confidence = min(0.95, 0.5 + abs(probs["home"] - probs["away"]))
-            projections.append(
-                MatchProjection(
-                    home_team=event.home_team,
-                    away_team=event.away_team,
-                    home_win_prob=round(probs["home"], 3),
-                    draw_prob=round(probs["draw"], 3),
-                    away_win_prob=round(probs["away"], 3),
-                    expected_home_score=round(expected_home, 2),
-                    expected_away_score=round(expected_away, 2),
-                    confidence=round(confidence, 3),
-                )
-            )
+            projections.append(self._poisson_projection(home, away, league, event.home_team, event.away_team))
         return projections

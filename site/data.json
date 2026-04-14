@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-04-14T03:30:24.197831+00:00",
+  "generated_at": "2026-04-14T03:43:05.116780+00:00",
   "days_ahead": 7,
   "top": 8,
   "football": {
@@ -11,7 +11,7 @@
           "form": 1.0,
           "offense": 2.0,
           "defense": 0.0,
-          "strength_index": 5.743
+          "strength_index": 3.095
         },
         {
           "team": "Arsenal",
@@ -19,7 +19,7 @@
           "form": 1.0,
           "offense": 2.0,
           "defense": 1.0,
-          "strength_index": 5.015
+          "strength_index": 2.21
         },
         {
           "team": "Manchester City",
@@ -27,7 +27,7 @@
           "form": 0.75,
           "offense": 2.5,
           "defense": 1.5,
-          "strength_index": 4.373
+          "strength_index": 1.866
         },
         {
           "team": "Newcastle United",
@@ -35,15 +35,7 @@
           "form": 0.5,
           "offense": 1.0,
           "defense": 1.0,
-          "strength_index": 2.378
-        },
-        {
-          "team": "Liverpool",
-          "rating": 1485.1,
-          "form": 0.25,
-          "offense": 1.5,
-          "defense": 2.0,
-          "strength_index": 1.301
+          "strength_index": 0.485
         },
         {
           "team": "Tottenham Hotspur",
@@ -51,7 +43,15 @@
           "form": 0.25,
           "offense": 1.0,
           "defense": 1.5,
-          "strength_index": 1.244
+          "strength_index": -0.321
+        },
+        {
+          "team": "Liverpool",
+          "rating": 1485.1,
+          "form": 0.25,
+          "offense": 1.5,
+          "defense": 2.0,
+          "strength_index": -0.349
         },
         {
           "team": "Chelsea",
@@ -59,89 +59,89 @@
           "form": 0.0,
           "offense": 0.5,
           "defense": 2.5,
-          "strength_index": -1.053
+          "strength_index": -2.236
         }
       ],
       "projections": [
         {
           "home_team": "Brentford",
           "away_team": "Fulham",
-          "home_win_prob": 0.484,
-          "draw_prob": 0.211,
-          "away_win_prob": 0.306,
-          "expected_home_score": 0.4,
-          "expected_away_score": 0.3,
-          "confidence": 0.678
+          "home_win_prob": 0.422,
+          "draw_prob": 0.247,
+          "away_win_prob": 0.332,
+          "expected_home_score": 1.55,
+          "expected_away_score": 1.35,
+          "confidence": 0.872
         },
         {
           "home_team": "Leeds United",
           "away_team": "Wolverhampton Wanderers",
-          "home_win_prob": 0.484,
-          "draw_prob": 0.211,
-          "away_win_prob": 0.306,
-          "expected_home_score": 0.4,
-          "expected_away_score": 0.3,
-          "confidence": 0.678
+          "home_win_prob": 0.422,
+          "draw_prob": 0.247,
+          "away_win_prob": 0.332,
+          "expected_home_score": 1.55,
+          "expected_away_score": 1.35,
+          "confidence": 0.872
         },
         {
           "home_team": "Newcastle United",
           "away_team": "AFC Bournemouth",
-          "home_win_prob": 0.656,
-          "draw_prob": 0.16,
-          "away_win_prob": 0.184,
-          "expected_home_score": 0.68,
-          "expected_away_score": 0.5,
-          "confidence": 0.95
+          "home_win_prob": 0.364,
+          "draw_prob": 0.304,
+          "away_win_prob": 0.332,
+          "expected_home_score": 1.06,
+          "expected_away_score": 1.0,
+          "confidence": 0.814
         },
         {
           "home_team": "Tottenham Hotspur",
           "away_team": "Brighton & Hove Albion",
-          "home_win_prob": 0.623,
-          "draw_prob": 0.17,
-          "away_win_prob": 0.208,
-          "expected_home_score": 0.59,
-          "expected_away_score": 0.75,
-          "confidence": 0.915
+          "home_win_prob": 0.264,
+          "draw_prob": 0.26,
+          "away_win_prob": 0.476,
+          "expected_home_score": 1.04,
+          "expected_away_score": 1.5,
+          "confidence": 0.926
         },
         {
           "home_team": "Chelsea",
           "away_team": "Manchester United",
-          "home_win_prob": 0.286,
-          "draw_prob": 0.203,
-          "away_win_prob": 0.511,
-          "expected_home_score": 0.4,
-          "expected_away_score": 2.5,
-          "confidence": 0.725
+          "home_win_prob": 0.013,
+          "draw_prob": 0.056,
+          "away_win_prob": 0.931,
+          "expected_home_score": 0.3,
+          "expected_away_score": 3.51,
+          "confidence": 0.97
         },
         {
           "home_team": "Aston Villa",
           "away_team": "Sunderland",
-          "home_win_prob": 0.484,
-          "draw_prob": 0.211,
-          "away_win_prob": 0.306,
-          "expected_home_score": 0.4,
-          "expected_away_score": 0.3,
-          "confidence": 0.678
+          "home_win_prob": 0.422,
+          "draw_prob": 0.247,
+          "away_win_prob": 0.332,
+          "expected_home_score": 1.55,
+          "expected_away_score": 1.35,
+          "confidence": 0.872
         },
         {
           "home_team": "Everton",
           "away_team": "Liverpool",
-          "home_win_prob": 0.322,
-          "draw_prob": 0.218,
-          "away_win_prob": 0.46,
-          "expected_home_score": 1.0,
-          "expected_away_score": 0.81,
-          "confidence": 0.637
+          "home_win_prob": 0.581,
+          "draw_prob": 0.198,
+          "away_win_prob": 0.221,
+          "expected_home_score": 2.3,
+          "expected_away_score": 1.36,
+          "confidence": 0.97
         },
         {
           "home_team": "Nottingham Forest",
           "away_team": "Burnley",
-          "home_win_prob": 0.484,
-          "draw_prob": 0.211,
-          "away_win_prob": 0.306,
-          "expected_home_score": 0.4,
-          "expected_away_score": 0.3,
-          "confidence": 0.678
+          "home_win_prob": 0.422,
+          "draw_prob": 0.247,
+          "away_win_prob": 0.332,
+          "expected_home_score": 1.55,
+          "expected_away_score": 1.35,
+          "confidence": 0.872
         }
       ],
       "upcoming_detail": [
@@ -168,12 +168,12 @@
             }
           },
           "projection": {
-            "home_win_prob": 0.484,
-            "draw_prob": 0.211,
-            "away_win_prob": 0.306,
-            "expected_home_score": 0.4,
-            "expected_away_score": 0.3,
-            "confidence": 0.678
+            "home_win_prob": 0.422,
+            "draw_prob": 0.247,
+            "away_win_prob": 0.332,
+            "expected_home_score": 1.55,
+            "expected_away_score": 1.35,
+            "confidence": 0.872
           }
         },
         {
@@ -199,12 +199,12 @@
             }
           },
           "projection": {
-            "home_win_prob": 0.484,
-            "draw_prob": 0.211,
-            "away_win_prob": 0.306,
-            "expected_home_score": 0.4,
-            "expected_away_score": 0.3,
-            "confidence": 0.678
+            "home_win_prob": 0.422,
+            "draw_prob": 0.247,
+            "away_win_prob": 0.332,
+            "expected_home_score": 1.55,
+            "expected_away_score": 1.35,
+            "confidence": 0.872
           }
         },
         {
@@ -219,7 +219,7 @@
               "form": 0.5,
               "offense": 1.0,
               "defense": 1.0,
-              "strength_index": 2.378
+              "strength_index": 0.485
             },
             "away": {
               "rating": 1500.0,
@@ -230,12 +230,12 @@
             }
           },
           "projection": {
-            "home_win_prob": 0.656,
-            "draw_prob": 0.16,
-            "away_win_prob": 0.184,
-            "expected_home_score": 0.68,
-            "expected_away_score": 0.5,
-            "confidence": 0.95
+            "home_win_prob": 0.364,
+            "draw_prob": 0.304,
+            "away_win_prob": 0.332,
+            "expected_home_score": 1.06,
+            "expected_away_score": 1.0,
+            "confidence": 0.814
           }
         },
         {
@@ -250,7 +250,7 @@
               "form": 0.25,
               "offense": 1.0,
               "defense": 1.5,
-              "strength_index": 1.244
+              "strength_index": -0.321
             },
             "away": {
               "rating": 1500.0,
@@ -261,12 +261,12 @@
             }
           },
           "projection": {
-            "home_win_prob": 0.623,
-            "draw_prob": 0.17,
-            "away_win_prob": 0.208,
-            "expected_home_score": 0.59,
-            "expected_away_score": 0.75,
-            "confidence": 0.915
+            "home_win_prob": 0.264,
+            "draw_prob": 0.26,
+            "away_win_prob": 0.476,
+            "expected_home_score": 1.04,
+            "expected_away_score": 1.5,
+            "confidence": 0.926
           }
         },
         {
@@ -281,23 +281,23 @@
               "form": 0.0,
               "offense": 0.5,
               "defense": 2.5,
-              "strength_index": -1.053
+              "strength_index": -2.236
             },
             "away": {
               "rating": 1514.28,
               "form": 1.0,
               "offense": 2.0,
               "defense": 0.0,
-              "strength_index": 5.743
+              "strength_index": 3.095
             }
           },
           "projection": {
-            "home_win_prob": 0.286,
-            "draw_prob": 0.203,
-            "away_win_prob": 0.511,
-            "expected_home_score": 0.4,
-            "expected_away_score": 2.5,
-            "confidence": 0.725
+            "home_win_prob": 0.013,
+            "draw_prob": 0.056,
+            "away_win_prob": 0.931,
+            "expected_home_score": 0.3,
+            "expected_away_score": 3.51,
+            "confidence": 0.97
           }
         },
         {
@@ -323,12 +323,12 @@
             }
           },
           "projection": {
-            "home_win_prob": 0.484,
-            "draw_prob": 0.211,
-            "away_win_prob": 0.306,
-            "expected_home_score": 0.4,
-            "expected_away_score": 0.3,
-            "confidence": 0.678
+            "home_win_prob": 0.422,
+            "draw_prob": 0.247,
+            "away_win_prob": 0.332,
+            "expected_home_score": 1.55,
+            "expected_away_score": 1.35,
+            "confidence": 0.872
           }
         },
         {
@@ -350,16 +350,16 @@
               "form": 0.25,
               "offense": 1.5,
               "defense": 2.0,
-              "strength_index": 1.301
+              "strength_index": -0.349
             }
           },
           "projection": {
-            "home_win_prob": 0.322,
-            "draw_prob": 0.218,
-            "away_win_prob": 0.46,
-            "expected_home_score": 1.0,
-            "expected_away_score": 0.81,
-            "confidence": 0.637
+            "home_win_prob": 0.581,
+            "draw_prob": 0.198,
+            "away_win_prob": 0.221,
+            "expected_home_score": 2.3,
+            "expected_away_score": 1.36,
+            "confidence": 0.97
           }
         },
         {
@@ -385,12 +385,12 @@
             }
           },
           "projection": {
-            "home_win_prob": 0.484,
-            "draw_prob": 0.211,
-            "away_win_prob": 0.306,
-            "expected_home_score": 0.4,
-            "expected_away_score": 0.3,
-            "confidence": 0.678
+            "home_win_prob": 0.422,
+            "draw_prob": 0.247,
+            "away_win_prob": 0.332,
+            "expected_home_score": 1.55,
+            "expected_away_score": 1.35,
+            "confidence": 0.872
           }
         }
       ],
@@ -406,7 +406,7 @@
           "form": 1.0,
           "offense": 2.0,
           "defense": 1.0,
-          "strength_index": 4.836
+          "strength_index": 2.09
         },
         {
           "team": "Barcelona",
@@ -414,15 +414,7 @@
           "form": 0.667,
           "offense": 2.0,
           "defense": 1.0,
-          "strength_index": 4.07
-        },
-        {
-          "team": "Real Madrid",
-          "rating": 1511.37,
-          "form": 0.75,
-          "offense": 2.0,
-          "defense": 1.5,
-          "strength_index": 3.764
+          "strength_index": 1.78
         },
         {
           "team": "Atlético Madrid",
@@ -430,7 +422,15 @@
           "form": 0.75,
           "offense": 1.5,
           "defense": 1.0,
-          "strength_index": 3.708
+          "strength_index": 1.355
+        },
+        {
+          "team": "Real Madrid",
+          "rating": 1511.37,
+          "form": 0.75,
+          "offense": 2.0,
+          "defense": 1.5,
+          "strength_index": 1.326
         },
         {
           "team": "Athletic Club",
@@ -438,7 +438,7 @@
           "form": 0.0,
           "offense": 1.0,
           "defense": 2.0,
-          "strength_index": 0.164
+          "strength_index": -1.09
         },
         {
           "team": "Sevilla",
@@ -446,7 +446,7 @@
           "form": 0.0,
           "offense": 0.0,
           "defense": 1.5,
-          "strength_index": -0.631
+          "strength_index": -1.687
         },
         {
           "team": "Girona",
@@ -454,49 +454,49 @@
           "form": 0.0,
           "offense": 1.0,
           "defense": 3.0,
-          "strength_index": -0.76
+          "strength_index": -2.107
         }
       ],
       "projections": [
         {
           "home_team": "Athletic Club",
           "away_team": "Osasuna",
-          "home_win_prob": 0.596,
-          "draw_prob": 0.178,
-          "away_win_prob": 0.226,
-          "expected_home_score": 0.5,
-          "expected_away_score": 1.0,
-          "confidence": 0.87
+          "home_win_prob": 0.252,
+          "draw_prob": 0.247,
+          "away_win_prob": 0.501,
+          "expected_home_score": 1.08,
+          "expected_away_score": 1.63,
+          "confidence": 0.951
         },
         {
           "home_team": "Mallorca",
           "away_team": "Valencia",
-          "home_win_prob": 0.484,
-          "draw_prob": 0.211,
-          "away_win_prob": 0.306,
-          "expected_home_score": 0.4,
-          "expected_away_score": 0.3,
-          "confidence": 0.678
+          "home_win_prob": 0.416,
+          "draw_prob": 0.255,
+          "away_win_prob": 0.329,
+          "expected_home_score": 1.47,
+          "expected_away_score": 1.28,
+          "confidence": 0.866
         },
         {
           "home_team": "Girona",
           "away_team": "Real Betis",
-          "home_win_prob": 0.634,
-          "draw_prob": 0.166,
-          "away_win_prob": 0.199,
-          "expected_home_score": 0.5,
-          "expected_away_score": 1.5,
-          "confidence": 0.935
+          "home_win_prob": 0.151,
+          "draw_prob": 0.179,
+          "away_win_prob": 0.67,
+          "expected_home_score": 1.08,
+          "expected_away_score": 2.44,
+          "confidence": 0.97
         },
         {
           "home_team": "Real Madrid",
           "away_team": "Alavés",
-          "home_win_prob": 0.757,
-          "draw_prob": 0.13,
-          "away_win_prob": 0.112,
-          "expected_home_score": 1.26,
-          "expected_away_score": 0.75,
-          "confidence": 0.95
+          "home_win_prob": 0.602,
+          "draw_prob": 0.199,
+          "away_win_prob": 0.199,
+          "expected_home_score": 2.24,
+          "expected_away_score": 1.21,
+          "confidence": 0.97
         }
       ],
       "upcoming_detail": [
@@ -512,7 +512,7 @@
               "form": 0.0,
               "offense": 1.0,
               "defense": 2.0,
-              "strength_index": 0.164
+              "strength_index": -1.09
             },
             "away": {
               "rating": 1500.0,
@@ -523,12 +523,12 @@
             }
           },
           "projection": {
-            "home_win_prob": 0.596,
-            "draw_prob": 0.178,
-            "away_win_prob": 0.226,
-            "expected_home_score": 0.5,
-            "expected_away_score": 1.0,
-            "confidence": 0.87
+            "home_win_prob": 0.252,
+            "draw_prob": 0.247,
+            "away_win_prob": 0.501,
+            "expected_home_score": 1.08,
+            "expected_away_score": 1.63,
+            "confidence": 0.951
           }
         },
         {
@@ -554,12 +554,12 @@
             }
           },
           "projection": {
-            "home_win_prob": 0.484,
-            "draw_prob": 0.211,
-            "away_win_prob": 0.306,
-            "expected_home_score": 0.4,
-            "expected_away_score": 0.3,
-            "confidence": 0.678
+            "home_win_prob": 0.416,
+            "draw_prob": 0.255,
+            "away_win_prob": 0.329,
+            "expected_home_score": 1.47,
+            "expected_away_score": 1.28,
+            "confidence": 0.866
           }
         },
         {
@@ -574,7 +574,7 @@
               "form": 0.0,
               "offense": 1.0,
               "defense": 3.0,
-              "strength_index": -0.76
+              "strength_index": -2.107
             },
             "away": {
               "rating": 1500.0,
@@ -585,12 +585,12 @@
             }
           },
           "projection": {
-            "home_win_prob": 0.634,
-            "draw_prob": 0.166,
-            "away_win_prob": 0.199,
-            "expected_home_score": 0.5,
-            "expected_away_score": 1.5,
-            "confidence": 0.935
+            "home_win_prob": 0.151,
+            "draw_prob": 0.179,
+            "away_win_prob": 0.67,
+            "expected_home_score": 1.08,
+            "expected_away_score": 2.44,
+            "confidence": 0.97
           }
         },
         {
@@ -605,7 +605,7 @@
               "form": 0.75,
               "offense": 2.0,
               "defense": 1.5,
-              "strength_index": 3.764
+              "strength_index": 1.326
             },
             "away": {
               "rating": 1500.0,
@@ -616,12 +616,12 @@
             }
           },
           "projection": {
-            "home_win_prob": 0.757,
-            "draw_prob": 0.13,
-            "away_win_prob": 0.112,
-            "expected_home_score": 1.26,
-            "expected_away_score": 0.75,
-            "confidence": 0.95
+            "home_win_prob": 0.602,
+            "draw_prob": 0.199,
+            "away_win_prob": 0.199,
+            "expected_home_score": 2.24,
+            "expected_away_score": 1.21,
+            "confidence": 0.97
           }
         }
       ],
@@ -637,7 +637,7 @@
           "form": 0.833,
           "offense": 2.0,
           "defense": 1.0,
-          "strength_index": 4.598
+          "strength_index": 2.032
         },
         {
           "team": "Bayer Leverkusen",
@@ -645,7 +645,7 @@
           "form": 0.75,
           "offense": 1.5,
           "defense": 0.5,
-          "strength_index": 4.137
+          "strength_index": 1.841
         },
         {
           "team": "VfB Stuttgart",
@@ -653,7 +653,7 @@
           "form": 0.5,
           "offense": 1.0,
           "defense": 1.0,
-          "strength_index": 2.422
+          "strength_index": 0.515
         },
         {
           "team": "Borussia Dortmund",
@@ -661,7 +661,7 @@
           "form": 0.5,
           "offense": 1.5,
           "defense": 2.0,
-          "strength_index": 2.083
+          "strength_index": 0.022
         },
         {
           "team": "Eintracht Frankfurt",
@@ -669,7 +669,7 @@
           "form": 0.25,
           "offense": 1.0,
           "defense": 1.5,
-          "strength_index": 1.2
+          "strength_index": -0.35
         },
         {
           "team": "RB Leipzig",
@@ -677,89 +677,89 @@
           "form": 0.0,
           "offense": 0.5,
           "defense": 2.0,
-          "strength_index": -0.59
+          "strength_index": -1.726
         }
       ],
       "projections": [
         {
           "home_team": "St. Pauli",
           "away_team": "FC Cologne",
-          "home_win_prob": 0.484,
-          "draw_prob": 0.211,
-          "away_win_prob": 0.306,
-          "expected_home_score": 0.4,
-          "expected_away_score": 0.3,
-          "confidence": 0.678
+          "home_win_prob": 0.41,
+          "draw_prob": 0.264,
+          "away_win_prob": 0.326,
+          "expected_home_score": 1.38,
+          "expected_away_score": 1.2,
+          "confidence": 0.86
         },
         {
           "home_team": "1. FC Union Berlin",
           "away_team": "VfL Wolfsburg",
-          "home_win_prob": 0.484,
-          "draw_prob": 0.211,
-          "away_win_prob": 0.306,
-          "expected_home_score": 0.4,
-          "expected_away_score": 0.3,
-          "confidence": 0.678
+          "home_win_prob": 0.41,
+          "draw_prob": 0.264,
+          "away_win_prob": 0.326,
+          "expected_home_score": 1.38,
+          "expected_away_score": 1.2,
+          "confidence": 0.86
         },
         {
           "home_team": "Bayer Leverkusen",
           "away_team": "FC Augsburg",
-          "home_win_prob": 0.715,
-          "draw_prob": 0.143,
-          "away_win_prob": 0.142,
-          "expected_home_score": 1.01,
-          "expected_away_score": 0.3,
-          "confidence": 0.95
+          "home_win_prob": 0.687,
+          "draw_prob": 0.222,
+          "away_win_prob": 0.091,
+          "expected_home_score": 1.72,
+          "expected_away_score": 0.45,
+          "confidence": 0.97
         },
         {
           "home_team": "TSG Hoffenheim",
           "away_team": "Borussia Dortmund",
-          "home_win_prob": 0.265,
-          "draw_prob": 0.194,
-          "away_win_prob": 0.541,
-          "expected_home_score": 1.0,
-          "expected_away_score": 0.88,
-          "confidence": 0.777
+          "home_win_prob": 0.512,
+          "draw_prob": 0.213,
+          "away_win_prob": 0.275,
+          "expected_home_score": 2.07,
+          "expected_away_score": 1.47,
+          "confidence": 0.962
         },
         {
           "home_team": "Werder Bremen",
           "away_team": "Hamburg SV",
-          "home_win_prob": 0.484,
-          "draw_prob": 0.211,
-          "away_win_prob": 0.306,
-          "expected_home_score": 0.4,
-          "expected_away_score": 0.3,
-          "confidence": 0.678
+          "home_win_prob": 0.41,
+          "draw_prob": 0.264,
+          "away_win_prob": 0.326,
+          "expected_home_score": 1.38,
+          "expected_away_score": 1.2,
+          "confidence": 0.86
         },
         {
           "home_team": "Eintracht Frankfurt",
           "away_team": "RB Leipzig",
-          "home_win_prob": 0.566,
-          "draw_prob": 0.187,
-          "away_win_prob": 0.248,
-          "expected_home_score": 1.59,
-          "expected_away_score": 1.0,
-          "confidence": 0.818
+          "home_win_prob": 0.654,
+          "draw_prob": 0.232,
+          "away_win_prob": 0.114,
+          "expected_home_score": 1.68,
+          "expected_away_score": 0.54,
+          "confidence": 0.97
         },
         {
           "home_team": "SC Freiburg",
           "away_team": "1. FC Heidenheim 1846",
-          "home_win_prob": 0.484,
-          "draw_prob": 0.211,
-          "away_win_prob": 0.306,
-          "expected_home_score": 0.4,
-          "expected_away_score": 0.3,
-          "confidence": 0.678
+          "home_win_prob": 0.41,
+          "draw_prob": 0.264,
+          "away_win_prob": 0.326,
+          "expected_home_score": 1.38,
+          "expected_away_score": 1.2,
+          "confidence": 0.86
         },
         {
           "home_team": "Bayern Munich",
           "away_team": "VfB Stuttgart",
-          "home_win_prob": 0.638,
-          "draw_prob": 0.165,
-          "away_win_prob": 0.197,
-          "expected_home_score": 1.79,
-          "expected_away_score": 1.12,
-          "confidence": 0.941
+          "home_win_prob": 0.612,
+          "draw_prob": 0.233,
+          "away_win_prob": 0.155,
+          "expected_home_score": 1.73,
+          "expected_away_score": 0.73,
+          "confidence": 0.97
         }
       ],
       "upcoming_detail": [
@@ -786,12 +786,12 @@
             }
           },
           "projection": {
-            "home_win_prob": 0.484,
-            "draw_prob": 0.211,
-            "away_win_prob": 0.306,
-            "expected_home_score": 0.4,
-            "expected_away_score": 0.3,
-            "confidence": 0.678
+            "home_win_prob": 0.41,
+            "draw_prob": 0.264,
+            "away_win_prob": 0.326,
+            "expected_home_score": 1.38,
+            "expected_away_score": 1.2,
+            "confidence": 0.86
           }
         },
         {
@@ -817,12 +817,12 @@
             }
           },
           "projection": {
-            "home_win_prob": 0.484,
-            "draw_prob": 0.211,
-            "away_win_prob": 0.306,
-            "expected_home_score": 0.4,
-            "expected_away_score": 0.3,
-            "confidence": 0.678
+            "home_win_prob": 0.41,
+            "draw_prob": 0.264,
+            "away_win_prob": 0.326,
+            "expected_home_score": 1.38,
+            "expected_away_score": 1.2,
+            "confidence": 0.86
           }
         },
         {
@@ -837,7 +837,7 @@
               "form": 0.75,
               "offense": 1.5,
               "defense": 0.5,
-              "strength_index": 4.137
+              "strength_index": 1.841
             },
             "away": {
               "rating": 1500.0,
@@ -848,12 +848,12 @@
             }
           },
           "projection": {
-            "home_win_prob": 0.715,
-            "draw_prob": 0.143,
-            "away_win_prob": 0.142,
-            "expected_home_score": 1.01,
-            "expected_away_score": 0.3,
-            "confidence": 0.95
+            "home_win_prob": 0.687,
+            "draw_prob": 0.222,
+            "away_win_prob": 0.091,
+            "expected_home_score": 1.72,
+            "expected_away_score": 0.45,
+            "confidence": 0.97
           }
         },
         {
@@ -875,16 +875,16 @@
               "form": 0.5,
               "offense": 1.5,
               "defense": 2.0,
-              "strength_index": 2.083
+              "strength_index": 0.022
             }
           },
           "projection": {
-            "home_win_prob": 0.265,
-            "draw_prob": 0.194,
-            "away_win_prob": 0.541,
-            "expected_home_score": 1.0,
-            "expected_away_score": 0.88,
-            "confidence": 0.777
+            "home_win_prob": 0.512,
+            "draw_prob": 0.213,
+            "away_win_prob": 0.275,
+            "expected_home_score": 2.07,
+            "expected_away_score": 1.47,
+            "confidence": 0.962
           }
         },
         {
@@ -910,12 +910,12 @@
             }
           },
           "projection": {
-            "home_win_prob": 0.484,
-            "draw_prob": 0.211,
-            "away_win_prob": 0.306,
-            "expected_home_score": 0.4,
-            "expected_away_score": 0.3,
-            "confidence": 0.678
+            "home_win_prob": 0.41,
+            "draw_prob": 0.264,
+            "away_win_prob": 0.326,
+            "expected_home_score": 1.38,
+            "expected_away_score": 1.2,
+            "confidence": 0.86
           }
         },
         {
@@ -930,23 +930,23 @@
               "form": 0.25,
               "offense": 1.0,
               "defense": 1.5,
-              "strength_index": 1.2
+              "strength_index": -0.35
             },
             "away": {
               "rating": 1466.03,
               "form": 0.0,
               "offense": 0.5,
               "defense": 2.0,
-              "strength_index": -0.59
+              "strength_index": -1.726
             }
           },
           "projection": {
-            "home_win_prob": 0.566,
-            "draw_prob": 0.187,
-            "away_win_prob": 0.248,
-            "expected_home_score": 1.59,
-            "expected_away_score": 1.0,
-            "confidence": 0.818
+            "home_win_prob": 0.654,
+            "draw_prob": 0.232,
+            "away_win_prob": 0.114,
+            "expected_home_score": 1.68,
+            "expected_away_score": 0.54,
+            "confidence": 0.97
           }
         },
         {
@@ -972,12 +972,12 @@
             }
           },
           "projection": {
-            "home_win_prob": 0.484,
-            "draw_prob": 0.211,
-            "away_win_prob": 0.306,
-            "expected_home_score": 0.4,
-            "expected_away_score": 0.3,
-            "confidence": 0.678
+            "home_win_prob": 0.41,
+            "draw_prob": 0.264,
+            "away_win_prob": 0.326,
+            "expected_home_score": 1.38,
+            "expected_away_score": 1.2,
+            "confidence": 0.86
           }
         },
         {
@@ -992,23 +992,23 @@
               "form": 0.833,
               "offense": 2.0,
               "defense": 1.0,
-              "strength_index": 4.598
+              "strength_index": 2.032
             },
             "away": {
               "rating": 1502.2,
               "form": 0.5,
               "offense": 1.0,
               "defense": 1.0,
-              "strength_index": 2.422
+              "strength_index": 0.515
             }
           },
           "projection": {
-            "home_win_prob": 0.638,
-            "draw_prob": 0.165,
-            "away_win_prob": 0.197,
-            "expected_home_score": 1.79,
-            "expected_away_score": 1.12,
-            "confidence": 0.941
+            "home_win_prob": 0.612,
+            "draw_prob": 0.233,
+            "away_win_prob": 0.155,
+            "expected_home_score": 1.73,
+            "expected_away_score": 0.73,
+            "confidence": 0.97
           }
         }
       ],
@@ -1024,7 +1024,7 @@
           "form": 0.75,
           "offense": 2.5,
           "defense": 1.5,
-          "strength_index": 4.374
+          "strength_index": 1.866
         },
         {
           "team": "Napoli",
@@ -1032,7 +1032,7 @@
           "form": 0.75,
           "offense": 1.5,
           "defense": 1.0,
-          "strength_index": 3.712
+          "strength_index": 1.358
         },
         {
           "team": "Inter Milan",
@@ -1040,15 +1040,7 @@
           "form": 0.75,
           "offense": 1.5,
           "defense": 1.0,
-          "strength_index": 3.71
-        },
-        {
-          "team": "AS Roma",
-          "rating": 1497.8,
-          "form": 0.5,
-          "offense": 2.0,
-          "defense": 2.0,
-          "strength_index": 2.578
+          "strength_index": 1.356
         },
         {
           "team": "Juventus",
@@ -1056,7 +1048,15 @@
           "form": 0.5,
           "offense": 1.0,
           "defense": 1.0,
-          "strength_index": 2.398
+          "strength_index": 0.498
+        },
+        {
+          "team": "AS Roma",
+          "rating": 1497.8,
+          "form": 0.5,
+          "offense": 2.0,
+          "defense": 2.0,
+          "strength_index": 0.485
         },
         {
           "team": "AC Milan",
@@ -1064,7 +1064,7 @@
           "form": 0.0,
           "offense": 0.5,
           "defense": 1.5,
-          "strength_index": -0.12
+          "strength_index": -1.213
         },
         {
           "team": "Lazio",
@@ -1072,89 +1072,89 @@
           "form": 0.0,
           "offense": 1.0,
           "defense": 3.0,
-          "strength_index": -0.752
+          "strength_index": -2.102
         }
       ],
       "projections": [
         {
           "home_team": "Sassuolo",
           "away_team": "Como",
-          "home_win_prob": 0.484,
-          "draw_prob": 0.211,
-          "away_win_prob": 0.306,
-          "expected_home_score": 0.4,
-          "expected_away_score": 0.3,
-          "confidence": 0.678
+          "home_win_prob": 0.416,
+          "draw_prob": 0.255,
+          "away_win_prob": 0.329,
+          "expected_home_score": 1.47,
+          "expected_away_score": 1.28,
+          "confidence": 0.866
         },
         {
           "home_team": "Internazionale",
           "away_team": "Cagliari",
-          "home_win_prob": 0.484,
-          "draw_prob": 0.211,
-          "away_win_prob": 0.306,
-          "expected_home_score": 0.4,
-          "expected_away_score": 0.3,
-          "confidence": 0.678
+          "home_win_prob": 0.416,
+          "draw_prob": 0.255,
+          "away_win_prob": 0.329,
+          "expected_home_score": 1.47,
+          "expected_away_score": 1.28,
+          "confidence": 0.866
         },
         {
           "home_team": "Udinese",
           "away_team": "Parma",
-          "home_win_prob": 0.484,
-          "draw_prob": 0.211,
-          "away_win_prob": 0.306,
-          "expected_home_score": 0.4,
-          "expected_away_score": 0.3,
-          "confidence": 0.678
+          "home_win_prob": 0.416,
+          "draw_prob": 0.255,
+          "away_win_prob": 0.329,
+          "expected_home_score": 1.47,
+          "expected_away_score": 1.28,
+          "confidence": 0.866
         },
         {
           "home_team": "Napoli",
           "away_team": "Lazio",
-          "home_win_prob": 0.609,
-          "draw_prob": 0.174,
-          "away_win_prob": 0.217,
-          "expected_home_score": 2.51,
-          "expected_away_score": 1.0,
-          "confidence": 0.892
+          "home_win_prob": 0.857,
+          "draw_prob": 0.1,
+          "away_win_prob": 0.042,
+          "expected_home_score": 3.06,
+          "expected_away_score": 0.56,
+          "confidence": 0.97
         },
         {
           "home_team": "AS Roma",
           "away_team": "Atalanta",
-          "home_win_prob": 0.399,
-          "draw_prob": 0.236,
-          "away_win_prob": 0.366,
-          "expected_home_score": 1.93,
-          "expected_away_score": 2.44,
-          "confidence": 0.533
+          "home_win_prob": 0.257,
+          "draw_prob": 0.176,
+          "away_win_prob": 0.567,
+          "expected_home_score": 1.99,
+          "expected_away_score": 2.95,
+          "confidence": 0.97
         },
         {
           "home_team": "Cremonese",
           "away_team": "Torino",
-          "home_win_prob": 0.484,
-          "draw_prob": 0.211,
-          "away_win_prob": 0.306,
-          "expected_home_score": 0.4,
-          "expected_away_score": 0.3,
-          "confidence": 0.678
+          "home_win_prob": 0.416,
+          "draw_prob": 0.255,
+          "away_win_prob": 0.329,
+          "expected_home_score": 1.47,
+          "expected_away_score": 1.28,
+          "confidence": 0.866
         },
         {
           "home_team": "Hellas Verona",
           "away_team": "AC Milan",
-          "home_win_prob": 0.449,
-          "draw_prob": 0.221,
-          "away_win_prob": 0.33,
-          "expected_home_score": 0.75,
-          "expected_away_score": 0.3,
-          "confidence": 0.619
+          "home_win_prob": 0.614,
+          "draw_prob": 0.271,
+          "away_win_prob": 0.115,
+          "expected_home_score": 1.41,
+          "expected_away_score": 0.44,
+          "confidence": 0.97
         },
         {
           "home_team": "Pisa",
           "away_team": "Genoa",
-          "home_win_prob": 0.484,
-          "draw_prob": 0.211,
-          "away_win_prob": 0.306,
-          "expected_home_score": 0.4,
-          "expected_away_score": 0.3,
-          "confidence": 0.678
+          "home_win_prob": 0.416,
+          "draw_prob": 0.255,
+          "away_win_prob": 0.329,
+          "expected_home_score": 1.47,
+          "expected_away_score": 1.28,
+          "confidence": 0.866
         }
       ],
       "upcoming_detail": [
@@ -1181,12 +1181,12 @@
             }
           },
           "projection": {
-            "home_win_prob": 0.484,
-            "draw_prob": 0.211,
-            "away_win_prob": 0.306,
-            "expected_home_score": 0.4,
-            "expected_away_score": 0.3,
-            "confidence": 0.678
+            "home_win_prob": 0.416,
+            "draw_prob": 0.255,
+            "away_win_prob": 0.329,
+            "expected_home_score": 1.47,
+            "expected_away_score": 1.28,
+            "confidence": 0.866
           }
         },
         {
@@ -1212,12 +1212,12 @@
             }
           },
           "projection": {
-            "home_win_prob": 0.484,
-            "draw_prob": 0.211,
-            "away_win_prob": 0.306,
-            "expected_home_score": 0.4,
-            "expected_away_score": 0.3,
-            "confidence": 0.678
+            "home_win_prob": 0.416,
+            "draw_prob": 0.255,
+            "away_win_prob": 0.329,
+            "expected_home_score": 1.47,
+            "expected_away_score": 1.28,
+            "confidence": 0.866
           }
         },
         {
@@ -1243,12 +1243,12 @@
             }
           },
           "projection": {
-            "home_win_prob": 0.484,
-            "draw_prob": 0.211,
-            "away_win_prob": 0.306,
-            "expected_home_score": 0.4,
-            "expected_away_score": 0.3,
-            "confidence": 0.678
+            "home_win_prob": 0.416,
+            "draw_prob": 0.255,
+            "away_win_prob": 0.329,
+            "expected_home_score": 1.47,
+            "expected_away_score": 1.28,
+            "confidence": 0.866
           }
         },
         {
@@ -1263,23 +1263,23 @@
               "form": 0.75,
               "offense": 1.5,
               "defense": 1.0,
-              "strength_index": 3.712
+              "strength_index": 1.358
             },
             "away": {
               "rating": 1484.77,
               "form": 0.0,
               "offense": 1.0,
               "defense": 3.0,
-              "strength_index": -0.752
+              "strength_index": -2.102
             }
           },
           "projection": {
-            "home_win_prob": 0.609,
-            "draw_prob": 0.174,
-            "away_win_prob": 0.217,
-            "expected_home_score": 2.51,
-            "expected_away_score": 1.0,
-            "confidence": 0.892
+            "home_win_prob": 0.857,
+            "draw_prob": 0.1,
+            "away_win_prob": 0.042,
+            "expected_home_score": 3.06,
+            "expected_away_score": 0.56,
+            "confidence": 0.97
           }
         },
         {
@@ -1294,23 +1294,23 @@
               "form": 0.5,
               "offense": 2.0,
               "defense": 2.0,
-              "strength_index": 2.578
+              "strength_index": 0.485
             },
             "away": {
               "rating": 1517.43,
               "form": 0.75,
               "offense": 2.5,
               "defense": 1.5,
-              "strength_index": 4.374
+              "strength_index": 1.866
             }
           },
           "projection": {
-            "home_win_prob": 0.399,
-            "draw_prob": 0.236,
-            "away_win_prob": 0.366,
-            "expected_home_score": 1.93,
-            "expected_away_score": 2.44,
-            "confidence": 0.533
+            "home_win_prob": 0.257,
+            "draw_prob": 0.176,
+            "away_win_prob": 0.567,
+            "expected_home_score": 1.99,
+            "expected_away_score": 2.95,
+            "confidence": 0.97
           }
         },
         {
@@ -1336,12 +1336,12 @@
             }
           },
           "projection": {
-            "home_win_prob": 0.484,
-            "draw_prob": 0.211,
-            "away_win_prob": 0.306,
-            "expected_home_score": 0.4,
-            "expected_away_score": 0.3,
-            "confidence": 0.678
+            "home_win_prob": 0.416,
+            "draw_prob": 0.255,
+            "away_win_prob": 0.329,
+            "expected_home_score": 1.47,
+            "expected_away_score": 1.28,
+            "confidence": 0.866
           }
         },
         {
@@ -1363,16 +1363,16 @@
               "form": 0.0,
               "offense": 0.5,
               "defense": 1.5,
-              "strength_index": -0.12
+              "strength_index": -1.213
             }
           },
           "projection": {
-            "home_win_prob": 0.449,
-            "draw_prob": 0.221,
-            "away_win_prob": 0.33,
-            "expected_home_score": 0.75,
-            "expected_away_score": 0.3,
-            "confidence": 0.619
+            "home_win_prob": 0.614,
+            "draw_prob": 0.271,
+            "away_win_prob": 0.115,
+            "expected_home_score": 1.41,
+            "expected_away_score": 0.44,
+            "confidence": 0.97
           }
         },
         {
@@ -1398,12 +1398,12 @@
             }
           },
           "projection": {
-            "home_win_prob": 0.484,
-            "draw_prob": 0.211,
-            "away_win_prob": 0.306,
-            "expected_home_score": 0.4,
-            "expected_away_score": 0.3,
-            "confidence": 0.678
+            "home_win_prob": 0.416,
+            "draw_prob": 0.255,
+            "away_win_prob": 0.329,
+            "expected_home_score": 1.47,
+            "expected_away_score": 1.28,
+            "confidence": 0.866
           }
         }
       ],
@@ -1419,7 +1419,7 @@
           "form": 0.833,
           "offense": 2.333,
           "defense": 1.333,
-          "strength_index": 4.678
+          "strength_index": 2.041
         },
         {
           "team": "Monaco",
@@ -1427,7 +1427,7 @@
           "form": 0.5,
           "offense": 2.0,
           "defense": 2.0,
-          "strength_index": 2.607
+          "strength_index": 0.505
         },
         {
           "team": "Lille",
@@ -1435,7 +1435,7 @@
           "form": 0.5,
           "offense": 1.5,
           "defense": 1.5,
-          "strength_index": 2.493
+          "strength_index": 0.495
         },
         {
           "team": "Lyon",
@@ -1443,7 +1443,7 @@
           "form": 0.5,
           "offense": 1.0,
           "defense": 1.0,
-          "strength_index": 2.349
+          "strength_index": 0.466
         },
         {
           "team": "Marseille",
@@ -1451,7 +1451,7 @@
           "form": 0.25,
           "offense": 1.0,
           "defense": 2.0,
-          "strength_index": 0.775
+          "strength_index": -0.833
         },
         {
           "team": "Nice",
@@ -1459,89 +1459,89 @@
           "form": 0.0,
           "offense": 0.0,
           "defense": 1.0,
-          "strength_index": -0.036
+          "strength_index": -1.09
         }
       ],
       "projections": [
         {
           "home_team": "Lens",
           "away_team": "Toulouse",
-          "home_win_prob": 0.484,
-          "draw_prob": 0.211,
-          "away_win_prob": 0.306,
-          "expected_home_score": 0.4,
-          "expected_away_score": 0.3,
-          "confidence": 0.678
+          "home_win_prob": 0.422,
+          "draw_prob": 0.247,
+          "away_win_prob": 0.332,
+          "expected_home_score": 1.55,
+          "expected_away_score": 1.35,
+          "confidence": 0.872
         },
         {
           "home_team": "Lorient",
           "away_team": "Marseille",
-          "home_win_prob": 0.336,
-          "draw_prob": 0.223,
-          "away_win_prob": 0.441,
-          "expected_home_score": 1.0,
-          "expected_away_score": 0.56,
-          "confidence": 0.605
+          "home_win_prob": 0.617,
+          "draw_prob": 0.204,
+          "away_win_prob": 0.179,
+          "expected_home_score": 2.12,
+          "expected_away_score": 1.04,
+          "confidence": 0.97
         },
         {
           "home_team": "Angers",
           "away_team": "Le Havre AC",
-          "home_win_prob": 0.484,
-          "draw_prob": 0.211,
-          "away_win_prob": 0.306,
-          "expected_home_score": 0.4,
-          "expected_away_score": 0.3,
-          "confidence": 0.678
+          "home_win_prob": 0.422,
+          "draw_prob": 0.247,
+          "away_win_prob": 0.332,
+          "expected_home_score": 1.55,
+          "expected_away_score": 1.35,
+          "confidence": 0.872
         },
         {
           "home_team": "Lille",
           "away_team": "Nice",
-          "home_win_prob": 0.679,
-          "draw_prob": 0.153,
-          "away_win_prob": 0.168,
-          "expected_home_score": 1.43,
-          "expected_away_score": 0.75,
-          "confidence": 0.95
+          "home_win_prob": 0.61,
+          "draw_prob": 0.301,
+          "away_win_prob": 0.089,
+          "expected_home_score": 1.24,
+          "expected_away_score": 0.3,
+          "confidence": 0.97
         },
         {
           "home_team": "AS Monaco",
           "away_team": "AJ Auxerre",
-          "home_win_prob": 0.484,
-          "draw_prob": 0.211,
-          "away_win_prob": 0.306,
-          "expected_home_score": 0.4,
-          "expected_away_score": 0.3,
-          "confidence": 0.678
+          "home_win_prob": 0.422,
+          "draw_prob": 0.247,
+          "away_win_prob": 0.332,
+          "expected_home_score": 1.55,
+          "expected_away_score": 1.35,
+          "confidence": 0.872
         },
         {
           "home_team": "Metz",
           "away_team": "Paris FC",
-          "home_win_prob": 0.484,
-          "draw_prob": 0.211,
-          "away_win_prob": 0.306,
-          "expected_home_score": 0.4,
-          "expected_away_score": 0.3,
-          "confidence": 0.678
+          "home_win_prob": 0.422,
+          "draw_prob": 0.247,
+          "away_win_prob": 0.332,
+          "expected_home_score": 1.55,
+          "expected_away_score": 1.35,
+          "confidence": 0.872
         },
         {
           "home_team": "Nantes",
           "away_team": "Brest",
-          "home_win_prob": 0.484,
-          "draw_prob": 0.211,
-          "away_win_prob": 0.306,
-          "expected_home_score": 0.4,
-          "expected_away_score": 0.3,
-          "confidence": 0.678
+          "home_win_prob": 0.422,
+          "draw_prob": 0.247,
+          "away_win_prob": 0.332,
+          "expected_home_score": 1.55,
+          "expected_away_score": 1.35,
+          "confidence": 0.872
         },
         {
           "home_team": "Strasbourg",
           "away_team": "Stade Rennais",
-          "home_win_prob": 0.484,
-          "draw_prob": 0.211,
-          "away_win_prob": 0.306,
-          "expected_home_score": 0.4,
-          "expected_away_score": 0.3,
-          "confidence": 0.678
+          "home_win_prob": 0.422,
+          "draw_prob": 0.247,
+          "away_win_prob": 0.332,
+          "expected_home_score": 1.55,
+          "expected_away_score": 1.35,
+          "confidence": 0.872
         }
       ],
       "upcoming_detail": [
@@ -1568,12 +1568,12 @@
             }
           },
           "projection": {
-            "home_win_prob": 0.484,
-            "draw_prob": 0.211,
-            "away_win_prob": 0.306,
-            "expected_home_score": 0.4,
-            "expected_away_score": 0.3,
-            "confidence": 0.678
+            "home_win_prob": 0.422,
+            "draw_prob": 0.247,
+            "away_win_prob": 0.332,
+            "expected_home_score": 1.55,
+            "expected_away_score": 1.35,
+            "confidence": 0.872
           }
         },
         {
@@ -1595,16 +1595,16 @@
               "form": 0.25,
               "offense": 1.0,
               "defense": 2.0,
-              "strength_index": 0.775
+              "strength_index": -0.833
             }
           },
           "projection": {
-            "home_win_prob": 0.336,
-            "draw_prob": 0.223,
-            "away_win_prob": 0.441,
-            "expected_home_score": 1.0,
-            "expected_away_score": 0.56,
-            "confidence": 0.605
+            "home_win_prob": 0.617,
+            "draw_prob": 0.204,
+            "away_win_prob": 0.179,
+            "expected_home_score": 2.12,
+            "expected_away_score": 1.04,
+            "confidence": 0.97
           }
         },
         {
@@ -1630,12 +1630,12 @@
             }
           },
           "projection": {
-            "home_win_prob": 0.484,
-            "draw_prob": 0.211,
-            "away_win_prob": 0.306,
-            "expected_home_score": 0.4,
-            "expected_away_score": 0.3,
-            "confidence": 0.678
+            "home_win_prob": 0.422,
+            "draw_prob": 0.247,
+            "away_win_prob": 0.332,
+            "expected_home_score": 1.55,
+            "expected_away_score": 1.35,
+            "confidence": 0.872
           }
         },
         {
@@ -1650,23 +1650,23 @@
               "form": 0.5,
               "offense": 1.5,
               "defense": 1.5,
-              "strength_index": 2.493
+              "strength_index": 0.495
             },
             "away": {
               "rating": 1486.43,
               "form": 0.0,
               "offense": 0.0,
               "defense": 1.0,
-              "strength_index": -0.036
+              "strength_index": -1.09
             }
           },
           "projection": {
-            "home_win_prob": 0.679,
-            "draw_prob": 0.153,
-            "away_win_prob": 0.168,
-            "expected_home_score": 1.43,
-            "expected_away_score": 0.75,
-            "confidence": 0.95
+            "home_win_prob": 0.61,
+            "draw_prob": 0.301,
+            "away_win_prob": 0.089,
+            "expected_home_score": 1.24,
+            "expected_away_score": 0.3,
+            "confidence": 0.97
           }
         },
         {
@@ -1692,12 +1692,12 @@
             }
           },
           "projection": {
-            "home_win_prob": 0.484,
-            "draw_prob": 0.211,
-            "away_win_prob": 0.306,
-            "expected_home_score": 0.4,
-            "expected_away_score": 0.3,
-            "confidence": 0.678
+            "home_win_prob": 0.422,
+            "draw_prob": 0.247,
+            "away_win_prob": 0.332,
+            "expected_home_score": 1.55,
+            "expected_away_score": 1.35,
+            "confidence": 0.872
           }
         },
         {
@@ -1723,12 +1723,12 @@
             }
           },
           "projection": {
-            "home_win_prob": 0.484,
-            "draw_prob": 0.211,
-            "away_win_prob": 0.306,
-            "expected_home_score": 0.4,
-            "expected_away_score": 0.3,
-            "confidence": 0.678
+            "home_win_prob": 0.422,
+            "draw_prob": 0.247,
+            "away_win_prob": 0.332,
+            "expected_home_score": 1.55,
+            "expected_away_score": 1.35,
+            "confidence": 0.872
           }
         },
         {
@@ -1754,12 +1754,12 @@
             }
           },
           "projection": {
-            "home_win_prob": 0.484,
-            "draw_prob": 0.211,
-            "away_win_prob": 0.306,
-            "expected_home_score": 0.4,
-            "expected_away_score": 0.3,
-            "confidence": 0.678
+            "home_win_prob": 0.422,
+            "draw_prob": 0.247,
+            "away_win_prob": 0.332,
+            "expected_home_score": 1.55,
+            "expected_away_score": 1.35,
+            "confidence": 0.872
           }
         },
         {
@@ -1785,12 +1785,12 @@
             }
           },
           "projection": {
-            "home_win_prob": 0.484,
-            "draw_prob": 0.211,
-            "away_win_prob": 0.306,
-            "expected_home_score": 0.4,
-            "expected_away_score": 0.3,
-            "confidence": 0.678
+            "home_win_prob": 0.422,
+            "draw_prob": 0.247,
+            "away_win_prob": 0.332,
+            "expected_home_score": 1.55,
+            "expected_away_score": 1.35,
+            "confidence": 0.872
           }
         }
       ],
@@ -1806,7 +1806,7 @@
           "form": 1.0,
           "offense": 2.0,
           "defense": 1.0,
-          "strength_index": 4.836
+          "strength_index": 2.09
         },
         {
           "team": "Barcelona",
@@ -1814,7 +1814,7 @@
           "form": 1.0,
           "offense": 2.0,
           "defense": 1.0,
-          "strength_index": 4.836
+          "strength_index": 2.09
         },
         {
           "team": "Arsenal",
@@ -1822,7 +1822,7 @@
           "form": 1.0,
           "offense": 1.0,
           "defense": 0.0,
-          "strength_index": 4.636
+          "strength_index": 2.09
         },
         {
           "team": "Paris Saint-Germain",
@@ -1830,7 +1830,7 @@
           "form": 0.75,
           "offense": 2.5,
           "defense": 1.5,
-          "strength_index": 4.367
+          "strength_index": 1.862
         },
         {
           "team": "Manchester City",
@@ -1838,7 +1838,7 @@
           "form": 0.5,
           "offense": 1.5,
           "defense": 1.5,
-          "strength_index": 2.496
+          "strength_index": 0.497
         },
         {
           "team": "Bayern Munich",
@@ -1846,7 +1846,7 @@
           "form": 0.25,
           "offense": 1.0,
           "defense": 1.5,
-          "strength_index": 1.197
+          "strength_index": -0.352
         },
         {
           "team": "Atlético Madrid",
@@ -1854,7 +1854,7 @@
           "form": 0.0,
           "offense": 0.0,
           "defense": 1.0,
-          "strength_index": -0.036
+          "strength_index": -1.09
         },
         {
           "team": "Inter Milan",
@@ -1862,49 +1862,49 @@
           "form": 0.0,
           "offense": 1.0,
           "defense": 2.5,
-          "strength_index": -0.431
+          "strength_index": -1.687
         }
       ],
       "projections": [
         {
           "home_team": "Atlético Madrid",
           "away_team": "Barcelona",
-          "home_win_prob": 0.219,
-          "draw_prob": 0.175,
-          "away_win_prob": 0.606,
-          "expected_home_score": 0.5,
-          "expected_away_score": 1.75,
-          "confidence": 0.887
+          "home_win_prob": 0.068,
+          "draw_prob": 0.238,
+          "away_win_prob": 0.695,
+          "expected_home_score": 0.3,
+          "expected_away_score": 1.56,
+          "confidence": 0.97
         },
         {
           "home_team": "Liverpool",
           "away_team": "Paris Saint-Germain",
-          "home_win_prob": 0.202,
-          "draw_prob": 0.167,
-          "away_win_prob": 0.631,
-          "expected_home_score": 0.75,
-          "expected_away_score": 1.44,
-          "confidence": 0.929
+          "home_win_prob": 0.283,
+          "draw_prob": 0.197,
+          "away_win_prob": 0.521,
+          "expected_home_score": 1.75,
+          "expected_away_score": 2.41,
+          "confidence": 0.97
         },
         {
           "home_team": "Arsenal",
           "away_team": "Sporting CP",
-          "home_win_prob": 0.715,
-          "draw_prob": 0.143,
-          "away_win_prob": 0.142,
-          "expected_home_score": 0.85,
+          "home_win_prob": 0.57,
+          "draw_prob": 0.331,
+          "away_win_prob": 0.099,
+          "expected_home_score": 1.12,
           "expected_away_score": 0.3,
-          "confidence": 0.95
+          "confidence": 0.97
         },
         {
           "home_team": "Bayern Munich",
           "away_team": "Real Madrid",
-          "home_win_prob": 0.297,
-          "draw_prob": 0.207,
-          "away_win_prob": 0.496,
-          "expected_home_score": 1.09,
-          "expected_away_score": 2.0,
-          "confidence": 0.699
+          "home_win_prob": 0.122,
+          "draw_prob": 0.176,
+          "away_win_prob": 0.702,
+          "expected_home_score": 0.86,
+          "expected_away_score": 2.34,
+          "confidence": 0.97
         }
       ],
       "upcoming_detail": [
@@ -1920,23 +1920,23 @@
               "form": 0.0,
               "offense": 0.0,
               "defense": 1.0,
-              "strength_index": -0.036
+              "strength_index": -1.09
             },
             "away": {
               "rating": 1513.57,
               "form": 1.0,
               "offense": 2.0,
               "defense": 1.0,
-              "strength_index": 4.836
+              "strength_index": 2.09
             }
           },
           "projection": {
-            "home_win_prob": 0.219,
-            "draw_prob": 0.175,
-            "away_win_prob": 0.606,
-            "expected_home_score": 0.5,
-            "expected_away_score": 1.75,
-            "confidence": 0.887
+            "home_win_prob": 0.068,
+            "draw_prob": 0.238,
+            "away_win_prob": 0.695,
+            "expected_home_score": 0.3,
+            "expected_away_score": 1.56,
+            "confidence": 0.97
           }
         },
         {
@@ -1958,16 +1958,16 @@
               "form": 0.75,
               "offense": 2.5,
               "defense": 1.5,
-              "strength_index": 4.367
+              "strength_index": 1.862
             }
           },
           "projection": {
-            "home_win_prob": 0.202,
-            "draw_prob": 0.167,
-            "away_win_prob": 0.631,
-            "expected_home_score": 0.75,
-            "expected_away_score": 1.44,
-            "confidence": 0.929
+            "home_win_prob": 0.283,
+            "draw_prob": 0.197,
+            "away_win_prob": 0.521,
+            "expected_home_score": 1.75,
+            "expected_away_score": 2.41,
+            "confidence": 0.97
           }
         },
         {
@@ -1982,7 +1982,7 @@
               "form": 1.0,
               "offense": 1.0,
               "defense": 0.0,
-              "strength_index": 4.636
+              "strength_index": 2.09
             },
             "away": {
               "rating": 1500.0,
@@ -1993,12 +1993,12 @@
             }
           },
           "projection": {
-            "home_win_prob": 0.715,
-            "draw_prob": 0.143,
-            "away_win_prob": 0.142,
-            "expected_home_score": 0.85,
+            "home_win_prob": 0.57,
+            "draw_prob": 0.331,
+            "away_win_prob": 0.099,
+            "expected_home_score": 1.12,
             "expected_away_score": 0.3,
-            "confidence": 0.95
+            "confidence": 0.97
           }
         },
         {
@@ -2013,23 +2013,23 @@
               "form": 0.25,
               "offense": 1.0,
               "defense": 1.5,
-              "strength_index": 1.197
+              "strength_index": -0.352
             },
             "away": {
               "rating": 1513.57,
               "form": 1.0,
               "offense": 2.0,
               "defense": 1.0,
-              "strength_index": 4.836
+              "strength_index": 2.09
             }
           },
           "projection": {
-            "home_win_prob": 0.297,
-            "draw_prob": 0.207,
-            "away_win_prob": 0.496,
-            "expected_home_score": 1.09,
-            "expected_away_score": 2.0,
-            "confidence": 0.699
+            "home_win_prob": 0.122,
+            "draw_prob": 0.176,
+            "away_win_prob": 0.702,
+            "expected_home_score": 0.86,
+            "expected_away_score": 2.34,
+            "confidence": 0.97
           }
         }
       ],
@@ -2041,20 +2041,20 @@
   "nba": {
     "power_table": [
       {
-        "team": "Denver Nuggets",
-        "rating": 1664.9,
-        "form": 1.0,
-        "offense": 128.786,
-        "defense": 118.214,
-        "strength_index": 5.97
-      },
-      {
         "team": "San Antonio Spurs",
         "rating": 1654.56,
         "form": 0.6,
         "offense": 124.267,
         "defense": 110.333,
-        "strength_index": 5.487
+        "strength_index": 0.72
+      },
+      {
+        "team": "Denver Nuggets",
+        "rating": 1664.9,
+        "form": 1.0,
+        "offense": 128.786,
+        "defense": 118.214,
+        "strength_index": 0.657
       },
       {
         "team": "Detroit Pistons",
@@ -2062,15 +2062,7 @@
         "form": 0.8,
         "offense": 119.438,
         "defense": 109.562,
-        "strength_index": 5.222
-      },
-      {
-        "team": "Boston Celtics",
-        "rating": 1629.66,
-        "form": 0.8,
-        "offense": 117.6,
-        "defense": 107.867,
-        "strength_index": 5.113
+        "strength_index": 0.618
       },
       {
         "team": "Oklahoma City Thunder",
@@ -2078,7 +2070,15 @@
         "form": 0.6,
         "offense": 121.067,
         "defense": 108.333,
-        "strength_index": 5.03
+        "strength_index": 0.601
+      },
+      {
+        "team": "Boston Celtics",
+        "rating": 1629.66,
+        "form": 0.8,
+        "offense": 117.6,
+        "defense": 107.867,
+        "strength_index": 0.557
       },
       {
         "team": "Charlotte Hornets",
@@ -2086,7 +2086,7 @@
         "form": 0.6,
         "offense": 118.429,
         "defense": 105.643,
-        "strength_index": 4.736
+        "strength_index": 0.475
       },
       {
         "team": "Houston Rockets",
@@ -2094,7 +2094,7 @@
         "form": 0.8,
         "offense": 119.75,
         "defense": 110.438,
-        "strength_index": 4.625
+        "strength_index": 0.446
       },
       {
         "team": "Portland Trail Blazers",
@@ -2102,89 +2102,89 @@
         "form": 0.6,
         "offense": 116.467,
         "defense": 107.133,
-        "strength_index": 4.21
+        "strength_index": 0.406
       }
     ],
     "projections": [
       {
         "home_team": "Charlotte Hornets",
         "away_team": "Miami Heat",
-        "home_win_prob": 0.936,
+        "home_win_prob": 0.857,
         "draw_prob": 0.0,
-        "away_win_prob": 0.064,
-        "expected_home_score": 126.2,
-        "expected_away_score": 114.4,
-        "confidence": 0.97
+        "away_win_prob": 0.143,
+        "expected_home_score": 123.8,
+        "expected_away_score": 115.1,
+        "confidence": 0.98
       },
       {
         "home_team": "Phoenix Suns",
         "away_team": "Portland Trail Blazers",
-        "home_win_prob": 0.411,
+        "home_win_prob": 0.395,
         "draw_prob": 0.0,
-        "away_win_prob": 0.589,
-        "expected_home_score": 113.0,
-        "expected_away_score": 113.7,
-        "confidence": 0.697
+        "away_win_prob": 0.605,
+        "expected_home_score": 114.2,
+        "expected_away_score": 114.5,
+        "confidence": 0.709
       },
       {
         "home_team": "Philadelphia 76ers",
         "away_team": "Orlando Magic",
-        "home_win_prob": 0.706,
+        "home_win_prob": 0.692,
         "draw_prob": 0.0,
-        "away_win_prob": 0.294,
-        "expected_home_score": 121.2,
-        "expected_away_score": 115.7,
-        "confidence": 0.932
+        "away_win_prob": 0.308,
+        "expected_home_score": 120.4,
+        "expected_away_score": 116.0,
+        "confidence": 0.885
       },
       {
         "home_team": "LA Clippers",
         "away_team": "Golden State Warriors",
-        "home_win_prob": 0.936,
+        "home_win_prob": 0.814,
         "draw_prob": 0.0,
-        "away_win_prob": 0.064,
-        "expected_home_score": 119.8,
-        "expected_away_score": 112.5,
-        "confidence": 0.97
+        "away_win_prob": 0.186,
+        "expected_home_score": 119.3,
+        "expected_away_score": 113.5,
+        "confidence": 0.98
       },
       {
         "home_team": "TBD",
         "away_team": "TBD",
-        "home_win_prob": 0.673,
+        "home_win_prob": 0.589,
         "draw_prob": 0.0,
-        "away_win_prob": 0.327,
-        "expected_home_score": 90.0,
-        "expected_away_score": 88.0,
-        "confidence": 0.866
+        "away_win_prob": 0.411,
+        "expected_home_score": 119.5,
+        "expected_away_score": 117.0,
+        "confidence": 0.678
       },
       {
         "home_team": "TBD",
         "away_team": "TBD",
-        "home_win_prob": 0.673,
+        "home_win_prob": 0.589,
         "draw_prob": 0.0,
-        "away_win_prob": 0.327,
-        "expected_home_score": 90.0,
-        "expected_away_score": 88.0,
-        "confidence": 0.866
+        "away_win_prob": 0.411,
+        "expected_home_score": 119.5,
+        "expected_away_score": 117.0,
+        "confidence": 0.678
       },
       {
         "home_team": "Cleveland Cavaliers",
         "away_team": "Toronto Raptors",
-        "home_win_prob": 0.737,
+        "home_win_prob": 0.557,
         "draw_prob": 0.0,
-        "away_win_prob": 0.263,
-        "expected_home_score": 119.4,
-        "expected_away_score": 119.0,
-        "confidence": 0.97
+        "away_win_prob": 0.443,
+        "expected_home_score": 118.9,
+        "expected_away_score": 118.5,
+        "confidence": 0.615
       },
       {
         "home_team": "Denver Nuggets",
         "away_team": "Minnesota Timberwolves",
-        "home_win_prob": 0.949,
+        "home_win_prob": 0.816,
         "draw_prob": 0.0,
-        "away_win_prob": 0.051,
-        "expected_home_score": 123.6,
+        "away_win_prob": 0.184,
+        "expected_home_score": 121.9,
         "expected_away_score": 116.6,
-        "confidence": 0.97
+        "confidence": 0.98
       }
     ],
     "upcoming_detail": [
@@ -2200,7 +2200,7 @@
             "form": 0.6,
             "offense": 118.429,
             "defense": 105.643,
-            "strength_index": 4.736,
+            "strength_index": 0.475,
             "net": 12.786
           },
           "away": {
@@ -2208,16 +2208,16 @@
             "form": 0.6,
             "offense": 123.071,
             "defense": 127.929,
-            "strength_index": 1.293,
+            "strength_index": -0.242,
             "net": -4.858
           }
         },
         "projection": {
-          "home_win_prob": 0.936,
-          "away_win_prob": 0.064,
-          "expected_home_score": 126.2,
-          "expected_away_score": 114.4,
-          "confidence": 0.97
+          "home_win_prob": 0.857,
+          "away_win_prob": 0.143,
+          "expected_home_score": 123.8,
+          "expected_away_score": 115.1,
+          "confidence": 0.98
         }
       },
       {
@@ -2232,7 +2232,7 @@
             "form": 0.6,
             "offense": 112.8,
             "defense": 110.933,
-            "strength_index": 2.528,
+            "strength_index": 0.014,
             "net": 1.867
           },
           "away": {
@@ -2240,16 +2240,16 @@
             "form": 0.6,
             "offense": 116.467,
             "defense": 107.133,
-            "strength_index": 4.21,
+            "strength_index": 0.406,
             "net": 9.334
           }
         },
         "projection": {
-          "home_win_prob": 0.411,
-          "away_win_prob": 0.589,
-          "expected_home_score": 113.0,
-          "expected_away_score": 113.7,
-          "confidence": 0.697
+          "home_win_prob": 0.395,
+          "away_win_prob": 0.605,
+          "expected_home_score": 114.2,
+          "expected_away_score": 114.5,
+          "confidence": 0.709
         }
       },
       {
@@ -2264,7 +2264,7 @@
             "form": 0.4,
             "offense": 116.867,
             "defense": 115.467,
-            "strength_index": 2.398,
+            "strength_index": 0.095,
             "net": 1.4
           },
           "away": {
@@ -2272,16 +2272,16 @@
             "form": 0.8,
             "offense": 116.0,
             "defense": 119.438,
-            "strength_index": 2.199,
+            "strength_index": -0.131,
             "net": -3.438
           }
         },
         "projection": {
-          "home_win_prob": 0.706,
-          "away_win_prob": 0.294,
-          "expected_home_score": 121.2,
-          "expected_away_score": 115.7,
-          "confidence": 0.932
+          "home_win_prob": 0.692,
+          "away_win_prob": 0.308,
+          "expected_home_score": 120.4,
+          "expected_away_score": 116.0,
+          "confidence": 0.885
         }
       },
       {
@@ -2296,7 +2296,7 @@
             "form": 0.6,
             "offense": 115.267,
             "defense": 112.867,
-            "strength_index": 2.74,
+            "strength_index": 0.069,
             "net": 2.4
           },
           "away": {
@@ -2304,16 +2304,16 @@
             "form": 0.2,
             "offense": 112.062,
             "defense": 118.25,
-            "strength_index": -0.243,
+            "strength_index": -0.488,
             "net": -6.188
           }
         },
         "projection": {
-          "home_win_prob": 0.936,
-          "away_win_prob": 0.064,
-          "expected_home_score": 119.8,
-          "expected_away_score": 112.5,
-          "confidence": 0.97
+          "home_win_prob": 0.814,
+          "away_win_prob": 0.186,
+          "expected_home_score": 119.3,
+          "expected_away_score": 113.5,
+          "confidence": 0.98
         }
       },
       {
@@ -2341,11 +2341,11 @@
           }
         },
         "projection": {
-          "home_win_prob": 0.673,
-          "away_win_prob": 0.327,
-          "expected_home_score": 90.0,
-          "expected_away_score": 88.0,
-          "confidence": 0.866
+          "home_win_prob": 0.589,
+          "away_win_prob": 0.411,
+          "expected_home_score": 119.5,
+          "expected_away_score": 117.0,
+          "confidence": 0.678
         }
       },
       {
@@ -2373,11 +2373,11 @@
           }
         },
         "projection": {
-          "home_win_prob": 0.673,
-          "away_win_prob": 0.327,
-          "expected_home_score": 90.0,
-          "expected_away_score": 88.0,
-          "confidence": 0.866
+          "home_win_prob": 0.589,
+          "away_win_prob": 0.411,
+          "expected_home_score": 119.5,
+          "expected_away_score": 117.0,
+          "confidence": 0.678
         }
       },
       {
@@ -2392,7 +2392,7 @@
             "form": 0.8,
             "offense": 121.533,
             "defense": 118.867,
-            "strength_index": 3.58,
+            "strength_index": 0.203,
             "net": 2.666
           },
           "away": {
@@ -2400,16 +2400,16 @@
             "form": 0.6,
             "offense": 119.125,
             "defense": 111.25,
-            "strength_index": 3.595,
+            "strength_index": 0.268,
             "net": 7.875
           }
         },
         "projection": {
-          "home_win_prob": 0.737,
-          "away_win_prob": 0.263,
-          "expected_home_score": 119.4,
-          "expected_away_score": 119.0,
-          "confidence": 0.97
+          "home_win_prob": 0.557,
+          "away_win_prob": 0.443,
+          "expected_home_score": 118.9,
+          "expected_away_score": 118.5,
+          "confidence": 0.615
         }
       },
       {
@@ -2424,7 +2424,7 @@
             "form": 1.0,
             "offense": 128.786,
             "defense": 118.214,
-            "strength_index": 5.97,
+            "strength_index": 0.657,
             "net": 10.572
           },
           "away": {
@@ -2432,16 +2432,16 @@
             "form": 0.6,
             "offense": 114.933,
             "defense": 112.4,
-            "strength_index": 2.826,
+            "strength_index": 0.093,
             "net": 2.533
           }
         },
         "projection": {
-          "home_win_prob": 0.949,
-          "away_win_prob": 0.051,
-          "expected_home_score": 123.6,
+          "home_win_prob": 0.816,
+          "away_win_prob": 0.184,
+          "expected_home_score": 121.9,
           "expected_away_score": 116.6,
-          "confidence": 0.97
+          "confidence": 0.98
         }
       }
     ],
@@ -2456,46 +2456,8 @@
       "competition": "nba",
       "competition_label": "NBA",
       "mode": "live",
-      "favorite": "Denver Nuggets",
-      "favorite_prob": 0.949,
-      "confidence_bucket": "alta",
-      "date": "2026-04-18T19:30Z",
-      "home_abbr": "DEN",
-      "away_abbr": "MIN",
-      "home_metrics": {
-        "rating": 1664.9,
-        "form": 1.0,
-        "offense": 128.786,
-        "defense": 118.214,
-        "strength_index": 5.97,
-        "net": 10.572
-      },
-      "away_metrics": {
-        "rating": 1530.9,
-        "form": 0.6,
-        "offense": 114.933,
-        "defense": 112.4,
-        "strength_index": 2.826,
-        "net": 2.533
-      },
-      "home_team": "Denver Nuggets",
-      "away_team": "Minnesota Timberwolves",
-      "home_win_prob": 0.949,
-      "draw_prob": 0.0,
-      "away_win_prob": 0.051,
-      "expected_home_score": 123.6,
-      "expected_away_score": 116.6,
-      "confidence": 0.97,
-      "analysis_text": "Denver Nuggets proyecta ventaja clara con 95% de probabilidad y confianza 97%."
-    },
-    {
-      "sport": "nba",
-      "sport_label": "NBA",
-      "competition": "nba",
-      "competition_label": "NBA",
-      "mode": "live",
       "favorite": "Charlotte Hornets",
-      "favorite_prob": 0.936,
+      "favorite_prob": 0.857,
       "confidence_bucket": "alta",
       "date": "2026-04-14T23:30Z",
       "home_abbr": "CHA",
@@ -2505,7 +2467,7 @@
         "form": 0.6,
         "offense": 118.429,
         "defense": 105.643,
-        "strength_index": 4.736,
+        "strength_index": 0.475,
         "net": 12.786
       },
       "away_metrics": {
@@ -2513,18 +2475,56 @@
         "form": 0.6,
         "offense": 123.071,
         "defense": 127.929,
-        "strength_index": 1.293,
+        "strength_index": -0.242,
         "net": -4.858
       },
       "home_team": "Charlotte Hornets",
       "away_team": "Miami Heat",
-      "home_win_prob": 0.936,
+      "home_win_prob": 0.857,
       "draw_prob": 0.0,
-      "away_win_prob": 0.064,
-      "expected_home_score": 126.2,
-      "expected_away_score": 114.4,
-      "confidence": 0.97,
-      "analysis_text": "Charlotte Hornets proyecta ventaja clara con 94% de probabilidad y confianza 97%."
+      "away_win_prob": 0.143,
+      "expected_home_score": 123.8,
+      "expected_away_score": 115.1,
+      "confidence": 0.98,
+      "analysis_text": "Charlotte Hornets proyecta ventaja clara con 86% de probabilidad y confianza 98%."
+    },
+    {
+      "sport": "nba",
+      "sport_label": "NBA",
+      "competition": "nba",
+      "competition_label": "NBA",
+      "mode": "live",
+      "favorite": "Denver Nuggets",
+      "favorite_prob": 0.816,
+      "confidence_bucket": "alta",
+      "date": "2026-04-18T19:30Z",
+      "home_abbr": "DEN",
+      "away_abbr": "MIN",
+      "home_metrics": {
+        "rating": 1664.9,
+        "form": 1.0,
+        "offense": 128.786,
+        "defense": 118.214,
+        "strength_index": 0.657,
+        "net": 10.572
+      },
+      "away_metrics": {
+        "rating": 1530.9,
+        "form": 0.6,
+        "offense": 114.933,
+        "defense": 112.4,
+        "strength_index": 0.093,
+        "net": 2.533
+      },
+      "home_team": "Denver Nuggets",
+      "away_team": "Minnesota Timberwolves",
+      "home_win_prob": 0.816,
+      "draw_prob": 0.0,
+      "away_win_prob": 0.184,
+      "expected_home_score": 121.9,
+      "expected_away_score": 116.6,
+      "confidence": 0.98,
+      "analysis_text": "Denver Nuggets proyecta ventaja clara con 82% de probabilidad y confianza 98%."
     },
     {
       "sport": "nba",
@@ -2533,7 +2533,7 @@
       "competition_label": "NBA",
       "mode": "live",
       "favorite": "LA Clippers",
-      "favorite_prob": 0.936,
+      "favorite_prob": 0.814,
       "confidence_bucket": "alta",
       "date": "2026-04-16T02:00Z",
       "home_abbr": "LAC",
@@ -2543,7 +2543,7 @@
         "form": 0.6,
         "offense": 115.267,
         "defense": 112.867,
-        "strength_index": 2.74,
+        "strength_index": 0.069,
         "net": 2.4
       },
       "away_metrics": {
@@ -2551,92 +2551,162 @@
         "form": 0.2,
         "offense": 112.062,
         "defense": 118.25,
-        "strength_index": -0.243,
+        "strength_index": -0.488,
         "net": -6.188
       },
       "home_team": "LA Clippers",
       "away_team": "Golden State Warriors",
-      "home_win_prob": 0.936,
+      "home_win_prob": 0.814,
       "draw_prob": 0.0,
-      "away_win_prob": 0.064,
-      "expected_home_score": 119.8,
-      "expected_away_score": 112.5,
-      "confidence": 0.97,
-      "analysis_text": "LA Clippers proyecta ventaja clara con 94% de probabilidad y confianza 97%."
-    },
-    {
-      "sport": "nba",
-      "sport_label": "NBA",
-      "competition": "nba",
-      "competition_label": "NBA",
-      "mode": "live",
-      "favorite": "Cleveland Cavaliers",
-      "favorite_prob": 0.737,
-      "confidence_bucket": "alta",
-      "date": "2026-04-18T17:00Z",
-      "home_abbr": "CLE",
-      "away_abbr": "TOR",
-      "home_metrics": {
-        "rating": 1564.65,
-        "form": 0.8,
-        "offense": 121.533,
-        "defense": 118.867,
-        "strength_index": 3.58,
-        "net": 2.666
-      },
-      "away_metrics": {
-        "rating": 1541.07,
-        "form": 0.6,
-        "offense": 119.125,
-        "defense": 111.25,
-        "strength_index": 3.595,
-        "net": 7.875
-      },
-      "home_team": "Cleveland Cavaliers",
-      "away_team": "Toronto Raptors",
-      "home_win_prob": 0.737,
-      "draw_prob": 0.0,
-      "away_win_prob": 0.263,
-      "expected_home_score": 119.4,
-      "expected_away_score": 119.0,
-      "confidence": 0.97,
-      "analysis_text": "Cleveland Cavaliers proyecta ventaja clara con 74% de probabilidad y confianza 97%."
+      "away_win_prob": 0.186,
+      "expected_home_score": 119.3,
+      "expected_away_score": 113.5,
+      "confidence": 0.98,
+      "analysis_text": "LA Clippers proyecta ventaja clara con 81% de probabilidad y confianza 98%."
     },
     {
       "sport": "football",
       "sport_label": "Fútbol",
-      "competition": "la_liga",
-      "competition_label": "La Liga",
+      "competition": "premier_league",
+      "competition_label": "Premier League",
       "mode": "live",
-      "favorite": "Real Madrid",
-      "favorite_prob": 0.757,
+      "favorite": "Manchester United",
+      "favorite_prob": 0.931,
       "confidence_bucket": "alta",
-      "date": "2026-04-21T19:30Z",
-      "home_abbr": "RMA",
-      "away_abbr": "ALA",
+      "date": "2026-04-18T19:00Z",
+      "home_abbr": "CHE",
+      "away_abbr": "MAN",
       "home_metrics": {
-        "rating": 1511.37,
-        "form": 0.75,
-        "offense": 2.0,
-        "defense": 1.5,
-        "strength_index": 3.764
+        "rating": 1464.66,
+        "form": 0.0,
+        "offense": 0.5,
+        "defense": 2.5,
+        "strength_index": -2.236
       },
       "away_metrics": {
-        "rating": 1500.0,
+        "rating": 1514.28,
+        "form": 1.0,
+        "offense": 2.0,
+        "defense": 0.0,
+        "strength_index": 3.095
+      },
+      "home_team": "Chelsea",
+      "away_team": "Manchester United",
+      "home_win_prob": 0.013,
+      "draw_prob": 0.056,
+      "away_win_prob": 0.931,
+      "expected_home_score": 0.3,
+      "expected_away_score": 3.51,
+      "confidence": 0.97,
+      "analysis_text": "Manchester United parte como favorito con 93% de probabilidad estimada y confianza 97%."
+    },
+    {
+      "sport": "football",
+      "sport_label": "Fútbol",
+      "competition": "serie_a",
+      "competition_label": "Serie A",
+      "mode": "live",
+      "favorite": "Napoli",
+      "favorite_prob": 0.857,
+      "confidence_bucket": "alta",
+      "date": "2026-04-18T16:00Z",
+      "home_abbr": "NAP",
+      "away_abbr": "LAZ",
+      "home_metrics": {
+        "rating": 1516.23,
+        "form": 0.75,
+        "offense": 1.5,
+        "defense": 1.0,
+        "strength_index": 1.358
+      },
+      "away_metrics": {
+        "rating": 1484.77,
+        "form": 0.0,
+        "offense": 1.0,
+        "defense": 3.0,
+        "strength_index": -2.102
+      },
+      "home_team": "Napoli",
+      "away_team": "Lazio",
+      "home_win_prob": 0.857,
+      "draw_prob": 0.1,
+      "away_win_prob": 0.042,
+      "expected_home_score": 3.06,
+      "expected_away_score": 0.56,
+      "confidence": 0.97,
+      "analysis_text": "Napoli parte como favorito con 86% de probabilidad estimada y confianza 97%."
+    },
+    {
+      "sport": "football",
+      "sport_label": "Fútbol",
+      "competition": "champions_league",
+      "competition_label": "Champions League",
+      "mode": "live",
+      "favorite": "Real Madrid",
+      "favorite_prob": 0.702,
+      "confidence_bucket": "alta",
+      "date": "2026-04-15T19:00Z",
+      "home_abbr": "MUN",
+      "away_abbr": "RMA",
+      "home_metrics": {
+        "rating": 1484.68,
+        "form": 0.25,
+        "offense": 1.0,
+        "defense": 1.5,
+        "strength_index": -0.352
+      },
+      "away_metrics": {
+        "rating": 1513.57,
+        "form": 1.0,
+        "offense": 2.0,
+        "defense": 1.0,
+        "strength_index": 2.09
+      },
+      "home_team": "Bayern Munich",
+      "away_team": "Real Madrid",
+      "home_win_prob": 0.122,
+      "draw_prob": 0.176,
+      "away_win_prob": 0.702,
+      "expected_home_score": 0.86,
+      "expected_away_score": 2.34,
+      "confidence": 0.97,
+      "analysis_text": "Real Madrid parte como favorito con 70% de probabilidad estimada y confianza 97%."
+    },
+    {
+      "sport": "football",
+      "sport_label": "Fútbol",
+      "competition": "champions_league",
+      "competition_label": "Champions League",
+      "mode": "live",
+      "favorite": "Barcelona",
+      "favorite_prob": 0.695,
+      "confidence_bucket": "alta",
+      "date": "2026-04-14T19:00Z",
+      "home_abbr": "ATM",
+      "away_abbr": "BAR",
+      "home_metrics": {
+        "rating": 1486.43,
         "form": 0.0,
         "offense": 0.0,
-        "defense": 0.0,
-        "strength_index": 0.0
+        "defense": 1.0,
+        "strength_index": -1.09
       },
-      "home_team": "Real Madrid",
-      "away_team": "Alavés",
-      "home_win_prob": 0.757,
-      "draw_prob": 0.13,
-      "away_win_prob": 0.112,
-      "expected_home_score": 1.26,
-      "expected_away_score": 0.75,
-      "confidence": 0.95,
-      "analysis_text": "Real Madrid parte como favorito con 76% de probabilidad estimada y confianza 95%."
+      "away_metrics": {
+        "rating": 1513.57,
+        "form": 1.0,
+        "offense": 2.0,
+        "defense": 1.0,
+        "strength_index": 2.09
+      },
+      "home_team": "Atlético Madrid",
+      "away_team": "Barcelona",
+      "home_win_prob": 0.068,
+      "draw_prob": 0.238,
+      "away_win_prob": 0.695,
+      "expected_home_score": 0.3,
+      "expected_away_score": 1.56,
+      "confidence": 0.97,
+      "analysis_text": "Barcelona parte como favorito con 70% de probabilidad estimada y confianza 97%."
     },
     {
       "sport": "football",
@@ -2645,7 +2715,7 @@
       "competition_label": "Bundesliga",
       "mode": "live",
       "favorite": "Bayer Leverkusen",
-      "favorite_prob": 0.715,
+      "favorite_prob": 0.687,
       "confidence_bucket": "alta",
       "date": "2026-04-18T13:30Z",
       "home_abbr": "B04",
@@ -2655,7 +2725,7 @@
         "form": 0.75,
         "offense": 1.5,
         "defense": 0.5,
-        "strength_index": 4.137
+        "strength_index": 1.841
       },
       "away_metrics": {
         "rating": 1500.0,
@@ -2666,157 +2736,13 @@
       },
       "home_team": "Bayer Leverkusen",
       "away_team": "FC Augsburg",
-      "home_win_prob": 0.715,
-      "draw_prob": 0.143,
-      "away_win_prob": 0.142,
-      "expected_home_score": 1.01,
-      "expected_away_score": 0.3,
-      "confidence": 0.95,
-      "analysis_text": "Bayer Leverkusen parte como favorito con 72% de probabilidad estimada y confianza 95%."
-    },
-    {
-      "sport": "football",
-      "sport_label": "Fútbol",
-      "competition": "champions_league",
-      "competition_label": "Champions League",
-      "mode": "live",
-      "favorite": "Arsenal",
-      "favorite_prob": 0.715,
-      "confidence_bucket": "alta",
-      "date": "2026-04-15T19:00Z",
-      "home_abbr": "ARS",
-      "away_abbr": "SCP",
-      "home_metrics": {
-        "rating": 1513.57,
-        "form": 1.0,
-        "offense": 1.0,
-        "defense": 0.0,
-        "strength_index": 4.636
-      },
-      "away_metrics": {
-        "rating": 1500.0,
-        "form": 0.0,
-        "offense": 0.0,
-        "defense": 0.0,
-        "strength_index": 0.0
-      },
-      "home_team": "Arsenal",
-      "away_team": "Sporting CP",
-      "home_win_prob": 0.715,
-      "draw_prob": 0.143,
-      "away_win_prob": 0.142,
-      "expected_home_score": 0.85,
-      "expected_away_score": 0.3,
-      "confidence": 0.95,
-      "analysis_text": "Arsenal parte como favorito con 72% de probabilidad estimada y confianza 95%."
-    },
-    {
-      "sport": "football",
-      "sport_label": "Fútbol",
-      "competition": "ligue_1",
-      "competition_label": "Ligue 1",
-      "mode": "live",
-      "favorite": "Lille",
-      "favorite_prob": 0.679,
-      "confidence_bucket": "alta",
-      "date": "2026-04-18T19:05Z",
-      "home_abbr": "LILL",
-      "away_abbr": "NICE",
-      "home_metrics": {
-        "rating": 1499.32,
-        "form": 0.5,
-        "offense": 1.5,
-        "defense": 1.5,
-        "strength_index": 2.493
-      },
-      "away_metrics": {
-        "rating": 1486.43,
-        "form": 0.0,
-        "offense": 0.0,
-        "defense": 1.0,
-        "strength_index": -0.036
-      },
-      "home_team": "Lille",
-      "away_team": "Nice",
-      "home_win_prob": 0.679,
-      "draw_prob": 0.153,
-      "away_win_prob": 0.168,
-      "expected_home_score": 1.43,
-      "expected_away_score": 0.75,
-      "confidence": 0.95,
-      "analysis_text": "Lille parte como favorito con 68% de probabilidad estimada y confianza 95%."
-    },
-    {
-      "sport": "football",
-      "sport_label": "Fútbol",
-      "competition": "premier_league",
-      "competition_label": "Premier League",
-      "mode": "live",
-      "favorite": "Newcastle United",
-      "favorite_prob": 0.656,
-      "confidence_bucket": "alta",
-      "date": "2026-04-18T14:00Z",
-      "home_abbr": "NEW",
-      "away_abbr": "BOU",
-      "home_metrics": {
-        "rating": 1497.8,
-        "form": 0.5,
-        "offense": 1.0,
-        "defense": 1.0,
-        "strength_index": 2.378
-      },
-      "away_metrics": {
-        "rating": 1500.0,
-        "form": 0.0,
-        "offense": 0.0,
-        "defense": 0.0,
-        "strength_index": 0.0
-      },
-      "home_team": "Newcastle United",
-      "away_team": "AFC Bournemouth",
-      "home_win_prob": 0.656,
-      "draw_prob": 0.16,
-      "away_win_prob": 0.184,
-      "expected_home_score": 0.68,
-      "expected_away_score": 0.5,
-      "confidence": 0.95,
-      "analysis_text": "Newcastle United parte como favorito con 66% de probabilidad estimada y confianza 95%."
-    },
-    {
-      "sport": "football",
-      "sport_label": "Fútbol",
-      "competition": "bundesliga",
-      "competition_label": "Bundesliga",
-      "mode": "live",
-      "favorite": "Bayern Munich",
-      "favorite_prob": 0.638,
-      "confidence_bucket": "alta",
-      "date": "2026-04-19T15:30Z",
-      "home_abbr": "MUN",
-      "away_abbr": "VFB",
-      "home_metrics": {
-        "rating": 1529.82,
-        "form": 0.833,
-        "offense": 2.0,
-        "defense": 1.0,
-        "strength_index": 4.598
-      },
-      "away_metrics": {
-        "rating": 1502.2,
-        "form": 0.5,
-        "offense": 1.0,
-        "defense": 1.0,
-        "strength_index": 2.422
-      },
-      "home_team": "Bayern Munich",
-      "away_team": "VfB Stuttgart",
-      "home_win_prob": 0.638,
-      "draw_prob": 0.165,
-      "away_win_prob": 0.197,
-      "expected_home_score": 1.79,
-      "expected_away_score": 1.12,
-      "confidence": 0.941,
-      "analysis_text": "Bayern Munich parte como favorito con 64% de probabilidad estimada y confianza 94%."
+      "home_win_prob": 0.687,
+      "draw_prob": 0.222,
+      "away_win_prob": 0.091,
+      "expected_home_score": 1.72,
+      "expected_away_score": 0.45,
+      "confidence": 0.97,
+      "analysis_text": "Bayer Leverkusen parte como favorito con 69% de probabilidad estimada y confianza 97%."
     },
     {
       "sport": "football",
@@ -2824,8 +2750,8 @@
       "competition": "la_liga",
       "competition_label": "La Liga",
       "mode": "live",
-      "favorite": "Girona",
-      "favorite_prob": 0.634,
+      "favorite": "Real Betis",
+      "favorite_prob": 0.67,
       "confidence_bucket": "alta",
       "date": "2026-04-21T19:30Z",
       "home_abbr": "GIR",
@@ -2835,7 +2761,7 @@
         "form": 0.0,
         "offense": 1.0,
         "defense": 3.0,
-        "strength_index": -0.76
+        "strength_index": -2.107
       },
       "away_metrics": {
         "rating": 1500.0,
@@ -2846,51 +2772,337 @@
       },
       "home_team": "Girona",
       "away_team": "Real Betis",
-      "home_win_prob": 0.634,
-      "draw_prob": 0.166,
-      "away_win_prob": 0.199,
-      "expected_home_score": 0.5,
-      "expected_away_score": 1.5,
-      "confidence": 0.935,
-      "analysis_text": "Girona parte como favorito con 63% de probabilidad estimada y confianza 94%."
+      "home_win_prob": 0.151,
+      "draw_prob": 0.179,
+      "away_win_prob": 0.67,
+      "expected_home_score": 1.08,
+      "expected_away_score": 2.44,
+      "confidence": 0.97,
+      "analysis_text": "Real Betis parte como favorito con 67% de probabilidad estimada y confianza 97%."
     },
     {
-      "sport": "nba",
-      "sport_label": "NBA",
-      "competition": "nba",
-      "competition_label": "NBA",
+      "sport": "football",
+      "sport_label": "Fútbol",
+      "competition": "bundesliga",
+      "competition_label": "Bundesliga",
       "mode": "live",
-      "favorite": "Philadelphia 76ers",
-      "favorite_prob": 0.706,
+      "favorite": "Eintracht Frankfurt",
+      "favorite_prob": 0.654,
       "confidence_bucket": "alta",
-      "date": "2026-04-15T23:30Z",
-      "home_abbr": "PHI",
-      "away_abbr": "ORL",
+      "date": "2026-04-18T16:30Z",
+      "home_abbr": "SGE",
+      "away_abbr": "RBL",
       "home_metrics": {
-        "rating": 1542.26,
-        "form": 0.4,
-        "offense": 116.867,
-        "defense": 115.467,
-        "strength_index": 2.398,
-        "net": 1.4
+        "rating": 1485.02,
+        "form": 0.25,
+        "offense": 1.0,
+        "defense": 1.5,
+        "strength_index": -0.35
       },
       "away_metrics": {
-        "rating": 1502.83,
-        "form": 0.8,
-        "offense": 116.0,
-        "defense": 119.438,
-        "strength_index": 2.199,
-        "net": -3.438
+        "rating": 1466.03,
+        "form": 0.0,
+        "offense": 0.5,
+        "defense": 2.0,
+        "strength_index": -1.726
       },
-      "home_team": "Philadelphia 76ers",
-      "away_team": "Orlando Magic",
-      "home_win_prob": 0.706,
-      "draw_prob": 0.0,
-      "away_win_prob": 0.294,
-      "expected_home_score": 121.2,
-      "expected_away_score": 115.7,
-      "confidence": 0.932,
-      "analysis_text": "Philadelphia 76ers proyecta ventaja clara con 71% de probabilidad y confianza 93%."
+      "home_team": "Eintracht Frankfurt",
+      "away_team": "RB Leipzig",
+      "home_win_prob": 0.654,
+      "draw_prob": 0.232,
+      "away_win_prob": 0.114,
+      "expected_home_score": 1.68,
+      "expected_away_score": 0.54,
+      "confidence": 0.97,
+      "analysis_text": "Eintracht Frankfurt parte como favorito con 65% de probabilidad estimada y confianza 97%."
+    },
+    {
+      "sport": "football",
+      "sport_label": "Fútbol",
+      "competition": "ligue_1",
+      "competition_label": "Ligue 1",
+      "mode": "live",
+      "favorite": "Lorient",
+      "favorite_prob": 0.617,
+      "confidence_bucket": "alta",
+      "date": "2026-04-18T15:00Z",
+      "home_abbr": "LOR",
+      "away_abbr": "OLM",
+      "home_metrics": {
+        "rating": 1500.0,
+        "form": 0.0,
+        "offense": 0.0,
+        "defense": 0.0,
+        "strength_index": 0.0
+      },
+      "away_metrics": {
+        "rating": 1487.54,
+        "form": 0.25,
+        "offense": 1.0,
+        "defense": 2.0,
+        "strength_index": -0.833
+      },
+      "home_team": "Lorient",
+      "away_team": "Marseille",
+      "home_win_prob": 0.617,
+      "draw_prob": 0.204,
+      "away_win_prob": 0.179,
+      "expected_home_score": 2.12,
+      "expected_away_score": 1.04,
+      "confidence": 0.97,
+      "analysis_text": "Lorient parte como favorito con 62% de probabilidad estimada y confianza 97%."
+    },
+    {
+      "sport": "football",
+      "sport_label": "Fútbol",
+      "competition": "serie_a",
+      "competition_label": "Serie A",
+      "mode": "live",
+      "favorite": "Hellas Verona",
+      "favorite_prob": 0.614,
+      "confidence_bucket": "alta",
+      "date": "2026-04-19T13:00Z",
+      "home_abbr": "VER",
+      "away_abbr": "MIL",
+      "home_metrics": {
+        "rating": 1500.0,
+        "form": 0.0,
+        "offense": 0.0,
+        "defense": 0.0,
+        "strength_index": 0.0
+      },
+      "away_metrics": {
+        "rating": 1468.03,
+        "form": 0.0,
+        "offense": 0.5,
+        "defense": 1.5,
+        "strength_index": -1.213
+      },
+      "home_team": "Hellas Verona",
+      "away_team": "AC Milan",
+      "home_win_prob": 0.614,
+      "draw_prob": 0.271,
+      "away_win_prob": 0.115,
+      "expected_home_score": 1.41,
+      "expected_away_score": 0.44,
+      "confidence": 0.97,
+      "analysis_text": "Hellas Verona parte como favorito con 61% de probabilidad estimada y confianza 97%."
+    },
+    {
+      "sport": "football",
+      "sport_label": "Fútbol",
+      "competition": "bundesliga",
+      "competition_label": "Bundesliga",
+      "mode": "live",
+      "favorite": "Bayern Munich",
+      "favorite_prob": 0.612,
+      "confidence_bucket": "alta",
+      "date": "2026-04-19T15:30Z",
+      "home_abbr": "MUN",
+      "away_abbr": "VFB",
+      "home_metrics": {
+        "rating": 1529.82,
+        "form": 0.833,
+        "offense": 2.0,
+        "defense": 1.0,
+        "strength_index": 2.032
+      },
+      "away_metrics": {
+        "rating": 1502.2,
+        "form": 0.5,
+        "offense": 1.0,
+        "defense": 1.0,
+        "strength_index": 0.515
+      },
+      "home_team": "Bayern Munich",
+      "away_team": "VfB Stuttgart",
+      "home_win_prob": 0.612,
+      "draw_prob": 0.233,
+      "away_win_prob": 0.155,
+      "expected_home_score": 1.73,
+      "expected_away_score": 0.73,
+      "confidence": 0.97,
+      "analysis_text": "Bayern Munich parte como favorito con 61% de probabilidad estimada y confianza 97%."
+    },
+    {
+      "sport": "football",
+      "sport_label": "Fútbol",
+      "competition": "ligue_1",
+      "competition_label": "Ligue 1",
+      "mode": "live",
+      "favorite": "Lille",
+      "favorite_prob": 0.61,
+      "confidence_bucket": "alta",
+      "date": "2026-04-18T19:05Z",
+      "home_abbr": "LILL",
+      "away_abbr": "NICE",
+      "home_metrics": {
+        "rating": 1499.32,
+        "form": 0.5,
+        "offense": 1.5,
+        "defense": 1.5,
+        "strength_index": 0.495
+      },
+      "away_metrics": {
+        "rating": 1486.43,
+        "form": 0.0,
+        "offense": 0.0,
+        "defense": 1.0,
+        "strength_index": -1.09
+      },
+      "home_team": "Lille",
+      "away_team": "Nice",
+      "home_win_prob": 0.61,
+      "draw_prob": 0.301,
+      "away_win_prob": 0.089,
+      "expected_home_score": 1.24,
+      "expected_away_score": 0.3,
+      "confidence": 0.97,
+      "analysis_text": "Partido equilibrado. El empate tiene peso real, pero Lille llega con ligera ventaja."
+    },
+    {
+      "sport": "football",
+      "sport_label": "Fútbol",
+      "competition": "la_liga",
+      "competition_label": "La Liga",
+      "mode": "live",
+      "favorite": "Real Madrid",
+      "favorite_prob": 0.602,
+      "confidence_bucket": "alta",
+      "date": "2026-04-21T19:30Z",
+      "home_abbr": "RMA",
+      "away_abbr": "ALA",
+      "home_metrics": {
+        "rating": 1511.37,
+        "form": 0.75,
+        "offense": 2.0,
+        "defense": 1.5,
+        "strength_index": 1.326
+      },
+      "away_metrics": {
+        "rating": 1500.0,
+        "form": 0.0,
+        "offense": 0.0,
+        "defense": 0.0,
+        "strength_index": 0.0
+      },
+      "home_team": "Real Madrid",
+      "away_team": "Alavés",
+      "home_win_prob": 0.602,
+      "draw_prob": 0.199,
+      "away_win_prob": 0.199,
+      "expected_home_score": 2.24,
+      "expected_away_score": 1.21,
+      "confidence": 0.97,
+      "analysis_text": "Real Madrid parte como favorito con 60% de probabilidad estimada y confianza 97%."
+    },
+    {
+      "sport": "football",
+      "sport_label": "Fútbol",
+      "competition": "premier_league",
+      "competition_label": "Premier League",
+      "mode": "live",
+      "favorite": "Everton",
+      "favorite_prob": 0.581,
+      "confidence_bucket": "alta",
+      "date": "2026-04-19T13:00Z",
+      "home_abbr": "EVE",
+      "away_abbr": "LIV",
+      "home_metrics": {
+        "rating": 1500.0,
+        "form": 0.0,
+        "offense": 0.0,
+        "defense": 0.0,
+        "strength_index": 0.0
+      },
+      "away_metrics": {
+        "rating": 1485.1,
+        "form": 0.25,
+        "offense": 1.5,
+        "defense": 2.0,
+        "strength_index": -0.349
+      },
+      "home_team": "Everton",
+      "away_team": "Liverpool",
+      "home_win_prob": 0.581,
+      "draw_prob": 0.198,
+      "away_win_prob": 0.221,
+      "expected_home_score": 2.3,
+      "expected_away_score": 1.36,
+      "confidence": 0.97,
+      "analysis_text": "Everton parte como favorito con 58% de probabilidad estimada y confianza 97%."
+    },
+    {
+      "sport": "football",
+      "sport_label": "Fútbol",
+      "competition": "champions_league",
+      "competition_label": "Champions League",
+      "mode": "live",
+      "favorite": "Arsenal",
+      "favorite_prob": 0.57,
+      "confidence_bucket": "alta",
+      "date": "2026-04-15T19:00Z",
+      "home_abbr": "ARS",
+      "away_abbr": "SCP",
+      "home_metrics": {
+        "rating": 1513.57,
+        "form": 1.0,
+        "offense": 1.0,
+        "defense": 0.0,
+        "strength_index": 2.09
+      },
+      "away_metrics": {
+        "rating": 1500.0,
+        "form": 0.0,
+        "offense": 0.0,
+        "defense": 0.0,
+        "strength_index": 0.0
+      },
+      "home_team": "Arsenal",
+      "away_team": "Sporting CP",
+      "home_win_prob": 0.57,
+      "draw_prob": 0.331,
+      "away_win_prob": 0.099,
+      "expected_home_score": 1.12,
+      "expected_away_score": 0.3,
+      "confidence": 0.97,
+      "analysis_text": "Partido equilibrado. El empate tiene peso real, pero Arsenal llega con ligera ventaja."
+    },
+    {
+      "sport": "football",
+      "sport_label": "Fútbol",
+      "competition": "serie_a",
+      "competition_label": "Serie A",
+      "mode": "live",
+      "favorite": "Atalanta",
+      "favorite_prob": 0.567,
+      "confidence_bucket": "alta",
+      "date": "2026-04-18T18:45Z",
+      "home_abbr": "ROMA",
+      "away_abbr": "ATA",
+      "home_metrics": {
+        "rating": 1497.8,
+        "form": 0.5,
+        "offense": 2.0,
+        "defense": 2.0,
+        "strength_index": 0.485
+      },
+      "away_metrics": {
+        "rating": 1517.43,
+        "form": 0.75,
+        "offense": 2.5,
+        "defense": 1.5,
+        "strength_index": 1.866
+      },
+      "home_team": "AS Roma",
+      "away_team": "Atalanta",
+      "home_win_prob": 0.257,
+      "draw_prob": 0.176,
+      "away_win_prob": 0.567,
+      "expected_home_score": 1.99,
+      "expected_away_score": 2.95,
+      "confidence": 0.97,
+      "analysis_text": "Atalanta parte como favorito con 57% de probabilidad estimada y confianza 97%."
     },
     {
       "sport": "football",
@@ -2899,7 +3111,7 @@
       "competition_label": "Champions League",
       "mode": "live",
       "favorite": "Paris Saint-Germain",
-      "favorite_prob": 0.631,
+      "favorite_prob": 0.521,
       "confidence_bucket": "alta",
       "date": "2026-04-14T19:00Z",
       "home_abbr": "LIV",
@@ -2916,237 +3128,17 @@
         "form": 0.75,
         "offense": 2.5,
         "defense": 1.5,
-        "strength_index": 4.367
+        "strength_index": 1.862
       },
       "home_team": "Liverpool",
       "away_team": "Paris Saint-Germain",
-      "home_win_prob": 0.202,
-      "draw_prob": 0.167,
-      "away_win_prob": 0.631,
-      "expected_home_score": 0.75,
-      "expected_away_score": 1.44,
-      "confidence": 0.929,
-      "analysis_text": "Paris Saint-Germain parte como favorito con 63% de probabilidad estimada y confianza 93%."
-    },
-    {
-      "sport": "football",
-      "sport_label": "Fútbol",
-      "competition": "premier_league",
-      "competition_label": "Premier League",
-      "mode": "live",
-      "favorite": "Tottenham Hotspur",
-      "favorite_prob": 0.623,
-      "confidence_bucket": "alta",
-      "date": "2026-04-18T16:30Z",
-      "home_abbr": "TOT",
-      "away_abbr": "BHA",
-      "home_metrics": {
-        "rating": 1489.36,
-        "form": 0.25,
-        "offense": 1.0,
-        "defense": 1.5,
-        "strength_index": 1.244
-      },
-      "away_metrics": {
-        "rating": 1500.0,
-        "form": 0.0,
-        "offense": 0.0,
-        "defense": 0.0,
-        "strength_index": 0.0
-      },
-      "home_team": "Tottenham Hotspur",
-      "away_team": "Brighton & Hove Albion",
-      "home_win_prob": 0.623,
-      "draw_prob": 0.17,
-      "away_win_prob": 0.208,
-      "expected_home_score": 0.59,
-      "expected_away_score": 0.75,
-      "confidence": 0.915,
-      "analysis_text": "Tottenham Hotspur parte como favorito con 62% de probabilidad estimada y confianza 92%."
-    },
-    {
-      "sport": "football",
-      "sport_label": "Fútbol",
-      "competition": "serie_a",
-      "competition_label": "Serie A",
-      "mode": "live",
-      "favorite": "Napoli",
-      "favorite_prob": 0.609,
-      "confidence_bucket": "alta",
-      "date": "2026-04-18T16:00Z",
-      "home_abbr": "NAP",
-      "away_abbr": "LAZ",
-      "home_metrics": {
-        "rating": 1516.23,
-        "form": 0.75,
-        "offense": 1.5,
-        "defense": 1.0,
-        "strength_index": 3.712
-      },
-      "away_metrics": {
-        "rating": 1484.77,
-        "form": 0.0,
-        "offense": 1.0,
-        "defense": 3.0,
-        "strength_index": -0.752
-      },
-      "home_team": "Napoli",
-      "away_team": "Lazio",
-      "home_win_prob": 0.609,
-      "draw_prob": 0.174,
-      "away_win_prob": 0.217,
-      "expected_home_score": 2.51,
-      "expected_away_score": 1.0,
-      "confidence": 0.892,
-      "analysis_text": "Napoli parte como favorito con 61% de probabilidad estimada y confianza 89%."
-    },
-    {
-      "sport": "football",
-      "sport_label": "Fútbol",
-      "competition": "champions_league",
-      "competition_label": "Champions League",
-      "mode": "live",
-      "favorite": "Barcelona",
-      "favorite_prob": 0.606,
-      "confidence_bucket": "alta",
-      "date": "2026-04-14T19:00Z",
-      "home_abbr": "ATM",
-      "away_abbr": "BAR",
-      "home_metrics": {
-        "rating": 1486.43,
-        "form": 0.0,
-        "offense": 0.0,
-        "defense": 1.0,
-        "strength_index": -0.036
-      },
-      "away_metrics": {
-        "rating": 1513.57,
-        "form": 1.0,
-        "offense": 2.0,
-        "defense": 1.0,
-        "strength_index": 4.836
-      },
-      "home_team": "Atlético Madrid",
-      "away_team": "Barcelona",
-      "home_win_prob": 0.219,
-      "draw_prob": 0.175,
-      "away_win_prob": 0.606,
-      "expected_home_score": 0.5,
-      "expected_away_score": 1.75,
-      "confidence": 0.887,
-      "analysis_text": "Barcelona parte como favorito con 61% de probabilidad estimada y confianza 89%."
-    },
-    {
-      "sport": "football",
-      "sport_label": "Fútbol",
-      "competition": "la_liga",
-      "competition_label": "La Liga",
-      "mode": "live",
-      "favorite": "Athletic Club",
-      "favorite_prob": 0.596,
-      "confidence_bucket": "alta",
-      "date": "2026-04-21T17:00Z",
-      "home_abbr": "ATH",
-      "away_abbr": "OSA",
-      "home_metrics": {
-        "rating": 1486.43,
-        "form": 0.0,
-        "offense": 1.0,
-        "defense": 2.0,
-        "strength_index": 0.164
-      },
-      "away_metrics": {
-        "rating": 1500.0,
-        "form": 0.0,
-        "offense": 0.0,
-        "defense": 0.0,
-        "strength_index": 0.0
-      },
-      "home_team": "Athletic Club",
-      "away_team": "Osasuna",
-      "home_win_prob": 0.596,
-      "draw_prob": 0.178,
-      "away_win_prob": 0.226,
-      "expected_home_score": 0.5,
-      "expected_away_score": 1.0,
-      "confidence": 0.87,
-      "analysis_text": "Athletic Club parte como favorito con 60% de probabilidad estimada y confianza 87%."
-    },
-    {
-      "sport": "nba",
-      "sport_label": "NBA",
-      "competition": "nba",
-      "competition_label": "NBA",
-      "mode": "live",
-      "favorite": "TBD",
-      "favorite_prob": 0.673,
-      "confidence_bucket": "alta",
-      "date": "2026-04-18T02:00Z",
-      "home_abbr": "TBD",
-      "away_abbr": "TBD",
-      "home_metrics": {
-        "rating": 1500.0,
-        "form": 0.0,
-        "offense": 0.0,
-        "defense": 0.0,
-        "strength_index": 0.0,
-        "net": 0.0
-      },
-      "away_metrics": {
-        "rating": 1500.0,
-        "form": 0.0,
-        "offense": 0.0,
-        "defense": 0.0,
-        "strength_index": 0.0,
-        "net": 0.0
-      },
-      "home_team": "TBD",
-      "away_team": "TBD",
-      "home_win_prob": 0.673,
-      "draw_prob": 0.0,
-      "away_win_prob": 0.327,
-      "expected_home_score": 90.0,
-      "expected_away_score": 88.0,
-      "confidence": 0.866,
-      "analysis_text": "TBD proyecta ventaja clara con 67% de probabilidad y confianza 87%."
-    },
-    {
-      "sport": "nba",
-      "sport_label": "NBA",
-      "competition": "nba",
-      "competition_label": "NBA",
-      "mode": "live",
-      "favorite": "TBD",
-      "favorite_prob": 0.673,
-      "confidence_bucket": "alta",
-      "date": "2026-04-18T02:00Z",
-      "home_abbr": "TBD",
-      "away_abbr": "TBD",
-      "home_metrics": {
-        "rating": 1500.0,
-        "form": 0.0,
-        "offense": 0.0,
-        "defense": 0.0,
-        "strength_index": 0.0,
-        "net": 0.0
-      },
-      "away_metrics": {
-        "rating": 1500.0,
-        "form": 0.0,
-        "offense": 0.0,
-        "defense": 0.0,
-        "strength_index": 0.0,
-        "net": 0.0
-      },
-      "home_team": "TBD",
-      "away_team": "TBD",
-      "home_win_prob": 0.673,
-      "draw_prob": 0.0,
-      "away_win_prob": 0.327,
-      "expected_home_score": 90.0,
-      "expected_away_score": 88.0,
-      "confidence": 0.866,
-      "analysis_text": "TBD proyecta ventaja clara con 67% de probabilidad y confianza 87%."
+      "home_win_prob": 0.283,
+      "draw_prob": 0.197,
+      "away_win_prob": 0.521,
+      "expected_home_score": 1.75,
+      "expected_away_score": 2.41,
+      "confidence": 0.97,
+      "analysis_text": "Paris Saint-Germain parte como favorito con 52% de probabilidad estimada y confianza 97%."
     },
     {
       "sport": "football",
@@ -3154,45 +3146,9 @@
       "competition": "bundesliga",
       "competition_label": "Bundesliga",
       "mode": "live",
-      "favorite": "Eintracht Frankfurt",
-      "favorite_prob": 0.566,
+      "favorite": "TSG Hoffenheim",
+      "favorite_prob": 0.512,
       "confidence_bucket": "alta",
-      "date": "2026-04-18T16:30Z",
-      "home_abbr": "SGE",
-      "away_abbr": "RBL",
-      "home_metrics": {
-        "rating": 1485.02,
-        "form": 0.25,
-        "offense": 1.0,
-        "defense": 1.5,
-        "strength_index": 1.2
-      },
-      "away_metrics": {
-        "rating": 1466.03,
-        "form": 0.0,
-        "offense": 0.5,
-        "defense": 2.0,
-        "strength_index": -0.59
-      },
-      "home_team": "Eintracht Frankfurt",
-      "away_team": "RB Leipzig",
-      "home_win_prob": 0.566,
-      "draw_prob": 0.187,
-      "away_win_prob": 0.248,
-      "expected_home_score": 1.59,
-      "expected_away_score": 1.0,
-      "confidence": 0.818,
-      "analysis_text": "Eintracht Frankfurt parte como favorito con 57% de probabilidad estimada y confianza 82%."
-    },
-    {
-      "sport": "football",
-      "sport_label": "Fútbol",
-      "competition": "bundesliga",
-      "competition_label": "Bundesliga",
-      "mode": "live",
-      "favorite": "Borussia Dortmund",
-      "favorite_prob": 0.541,
-      "confidence_bucket": "media",
       "date": "2026-04-18T13:30Z",
       "home_abbr": "TSG",
       "away_abbr": "DOR",
@@ -3208,17 +3164,53 @@
         "form": 0.5,
         "offense": 1.5,
         "defense": 2.0,
-        "strength_index": 2.083
+        "strength_index": 0.022
       },
       "home_team": "TSG Hoffenheim",
       "away_team": "Borussia Dortmund",
-      "home_win_prob": 0.265,
-      "draw_prob": 0.194,
-      "away_win_prob": 0.541,
-      "expected_home_score": 1.0,
-      "expected_away_score": 0.88,
-      "confidence": 0.777,
-      "analysis_text": "Borussia Dortmund parte como favorito con 54% de probabilidad estimada y confianza 78%."
+      "home_win_prob": 0.512,
+      "draw_prob": 0.213,
+      "away_win_prob": 0.275,
+      "expected_home_score": 2.07,
+      "expected_away_score": 1.47,
+      "confidence": 0.962,
+      "analysis_text": "TSG Hoffenheim parte como favorito con 51% de probabilidad estimada y confianza 96%."
+    },
+    {
+      "sport": "football",
+      "sport_label": "Fútbol",
+      "competition": "la_liga",
+      "competition_label": "La Liga",
+      "mode": "live",
+      "favorite": "Osasuna",
+      "favorite_prob": 0.501,
+      "confidence_bucket": "alta",
+      "date": "2026-04-21T17:00Z",
+      "home_abbr": "ATH",
+      "away_abbr": "OSA",
+      "home_metrics": {
+        "rating": 1486.43,
+        "form": 0.0,
+        "offense": 1.0,
+        "defense": 2.0,
+        "strength_index": -1.09
+      },
+      "away_metrics": {
+        "rating": 1500.0,
+        "form": 0.0,
+        "offense": 0.0,
+        "defense": 0.0,
+        "strength_index": 0.0
+      },
+      "home_team": "Athletic Club",
+      "away_team": "Osasuna",
+      "home_win_prob": 0.252,
+      "draw_prob": 0.247,
+      "away_win_prob": 0.501,
+      "expected_home_score": 1.08,
+      "expected_away_score": 1.63,
+      "confidence": 0.951,
+      "analysis_text": "Osasuna parte como favorito con 50% de probabilidad estimada y confianza 95%."
     },
     {
       "sport": "football",
@@ -3226,71 +3218,35 @@
       "competition": "premier_league",
       "competition_label": "Premier League",
       "mode": "live",
-      "favorite": "Manchester United",
-      "favorite_prob": 0.511,
-      "confidence_bucket": "media",
-      "date": "2026-04-18T19:00Z",
-      "home_abbr": "CHE",
-      "away_abbr": "MAN",
+      "favorite": "Brighton & Hove Albion",
+      "favorite_prob": 0.476,
+      "confidence_bucket": "alta",
+      "date": "2026-04-18T16:30Z",
+      "home_abbr": "TOT",
+      "away_abbr": "BHA",
       "home_metrics": {
-        "rating": 1464.66,
-        "form": 0.0,
-        "offense": 0.5,
-        "defense": 2.5,
-        "strength_index": -1.053
-      },
-      "away_metrics": {
-        "rating": 1514.28,
-        "form": 1.0,
-        "offense": 2.0,
-        "defense": 0.0,
-        "strength_index": 5.743
-      },
-      "home_team": "Chelsea",
-      "away_team": "Manchester United",
-      "home_win_prob": 0.286,
-      "draw_prob": 0.203,
-      "away_win_prob": 0.511,
-      "expected_home_score": 0.4,
-      "expected_away_score": 2.5,
-      "confidence": 0.725,
-      "analysis_text": "Manchester United parte como favorito con 51% de probabilidad estimada y confianza 72%."
-    },
-    {
-      "sport": "football",
-      "sport_label": "Fútbol",
-      "competition": "champions_league",
-      "competition_label": "Champions League",
-      "mode": "live",
-      "favorite": "Real Madrid",
-      "favorite_prob": 0.496,
-      "confidence_bucket": "media",
-      "date": "2026-04-15T19:00Z",
-      "home_abbr": "MUN",
-      "away_abbr": "RMA",
-      "home_metrics": {
-        "rating": 1484.68,
+        "rating": 1489.36,
         "form": 0.25,
         "offense": 1.0,
         "defense": 1.5,
-        "strength_index": 1.197
+        "strength_index": -0.321
       },
       "away_metrics": {
-        "rating": 1513.57,
-        "form": 1.0,
-        "offense": 2.0,
-        "defense": 1.0,
-        "strength_index": 4.836
+        "rating": 1500.0,
+        "form": 0.0,
+        "offense": 0.0,
+        "defense": 0.0,
+        "strength_index": 0.0
       },
-      "home_team": "Bayern Munich",
-      "away_team": "Real Madrid",
-      "home_win_prob": 0.297,
-      "draw_prob": 0.207,
-      "away_win_prob": 0.496,
-      "expected_home_score": 1.09,
-      "expected_away_score": 2.0,
-      "confidence": 0.699,
-      "analysis_text": "Real Madrid parte como favorito con 50% de probabilidad estimada y confianza 70%."
+      "home_team": "Tottenham Hotspur",
+      "away_team": "Brighton & Hove Albion",
+      "home_win_prob": 0.264,
+      "draw_prob": 0.26,
+      "away_win_prob": 0.476,
+      "expected_home_score": 1.04,
+      "expected_away_score": 1.5,
+      "confidence": 0.926,
+      "analysis_text": "Brighton & Hove Albion parte como favorito con 48% de probabilidad estimada y confianza 93%."
     },
     {
       "sport": "nba",
@@ -3298,37 +3254,37 @@
       "competition": "nba",
       "competition_label": "NBA",
       "mode": "live",
-      "favorite": "Portland Trail Blazers",
-      "favorite_prob": 0.589,
-      "confidence_bucket": "media",
-      "date": "2026-04-15T02:00Z",
-      "home_abbr": "PHX",
-      "away_abbr": "POR",
+      "favorite": "Philadelphia 76ers",
+      "favorite_prob": 0.692,
+      "confidence_bucket": "alta",
+      "date": "2026-04-15T23:30Z",
+      "home_abbr": "PHI",
+      "away_abbr": "ORL",
       "home_metrics": {
-        "rating": 1509.5,
-        "form": 0.6,
-        "offense": 112.8,
-        "defense": 110.933,
-        "strength_index": 2.528,
-        "net": 1.867
+        "rating": 1542.26,
+        "form": 0.4,
+        "offense": 116.867,
+        "defense": 115.467,
+        "strength_index": 0.095,
+        "net": 1.4
       },
       "away_metrics": {
-        "rating": 1584.36,
-        "form": 0.6,
-        "offense": 116.467,
-        "defense": 107.133,
-        "strength_index": 4.21,
-        "net": 9.334
+        "rating": 1502.83,
+        "form": 0.8,
+        "offense": 116.0,
+        "defense": 119.438,
+        "strength_index": -0.131,
+        "net": -3.438
       },
-      "home_team": "Phoenix Suns",
-      "away_team": "Portland Trail Blazers",
-      "home_win_prob": 0.411,
+      "home_team": "Philadelphia 76ers",
+      "away_team": "Orlando Magic",
+      "home_win_prob": 0.692,
       "draw_prob": 0.0,
-      "away_win_prob": 0.589,
-      "expected_home_score": 113.0,
-      "expected_away_score": 113.7,
-      "confidence": 0.697,
-      "analysis_text": "Portland Trail Blazers proyecta ventaja clara con 59% de probabilidad y confianza 70%."
+      "away_win_prob": 0.308,
+      "expected_home_score": 120.4,
+      "expected_away_score": 116.0,
+      "confidence": 0.885,
+      "analysis_text": "Philadelphia 76ers proyecta ventaja clara con 69% de probabilidad y confianza 88%."
     },
     {
       "sport": "football",
@@ -3337,8 +3293,8 @@
       "competition_label": "Premier League",
       "mode": "live",
       "favorite": "Brentford",
-      "favorite_prob": 0.484,
-      "confidence_bucket": "media",
+      "favorite_prob": 0.422,
+      "confidence_bucket": "alta",
       "date": "2026-04-18T11:30Z",
       "home_abbr": "BRE",
       "away_abbr": "FUL",
@@ -3358,13 +3314,13 @@
       },
       "home_team": "Brentford",
       "away_team": "Fulham",
-      "home_win_prob": 0.484,
-      "draw_prob": 0.211,
-      "away_win_prob": 0.306,
-      "expected_home_score": 0.4,
-      "expected_away_score": 0.3,
-      "confidence": 0.678,
-      "analysis_text": "Brentford parte como favorito con 48% de probabilidad estimada y confianza 68%."
+      "home_win_prob": 0.422,
+      "draw_prob": 0.247,
+      "away_win_prob": 0.332,
+      "expected_home_score": 1.55,
+      "expected_away_score": 1.35,
+      "confidence": 0.872,
+      "analysis_text": "Brentford parte como favorito con 42% de probabilidad estimada y confianza 87%."
     },
     {
       "sport": "football",
@@ -3373,8 +3329,8 @@
       "competition_label": "Premier League",
       "mode": "live",
       "favorite": "Leeds United",
-      "favorite_prob": 0.484,
-      "confidence_bucket": "media",
+      "favorite_prob": 0.422,
+      "confidence_bucket": "alta",
       "date": "2026-04-18T14:00Z",
       "home_abbr": "LEE",
       "away_abbr": "WOL",
@@ -3394,13 +3350,13 @@
       },
       "home_team": "Leeds United",
       "away_team": "Wolverhampton Wanderers",
-      "home_win_prob": 0.484,
-      "draw_prob": 0.211,
-      "away_win_prob": 0.306,
-      "expected_home_score": 0.4,
-      "expected_away_score": 0.3,
-      "confidence": 0.678,
-      "analysis_text": "Leeds United parte como favorito con 48% de probabilidad estimada y confianza 68%."
+      "home_win_prob": 0.422,
+      "draw_prob": 0.247,
+      "away_win_prob": 0.332,
+      "expected_home_score": 1.55,
+      "expected_away_score": 1.35,
+      "confidence": 0.872,
+      "analysis_text": "Leeds United parte como favorito con 42% de probabilidad estimada y confianza 87%."
     },
     {
       "sport": "football",
@@ -3409,8 +3365,8 @@
       "competition_label": "Premier League",
       "mode": "live",
       "favorite": "Aston Villa",
-      "favorite_prob": 0.484,
-      "confidence_bucket": "media",
+      "favorite_prob": 0.422,
+      "confidence_bucket": "alta",
       "date": "2026-04-19T13:00Z",
       "home_abbr": "AVL",
       "away_abbr": "SUN",
@@ -3430,13 +3386,13 @@
       },
       "home_team": "Aston Villa",
       "away_team": "Sunderland",
-      "home_win_prob": 0.484,
-      "draw_prob": 0.211,
-      "away_win_prob": 0.306,
-      "expected_home_score": 0.4,
-      "expected_away_score": 0.3,
-      "confidence": 0.678,
-      "analysis_text": "Aston Villa parte como favorito con 48% de probabilidad estimada y confianza 68%."
+      "home_win_prob": 0.422,
+      "draw_prob": 0.247,
+      "away_win_prob": 0.332,
+      "expected_home_score": 1.55,
+      "expected_away_score": 1.35,
+      "confidence": 0.872,
+      "analysis_text": "Aston Villa parte como favorito con 42% de probabilidad estimada y confianza 87%."
     },
     {
       "sport": "football",
@@ -3445,8 +3401,8 @@
       "competition_label": "Premier League",
       "mode": "live",
       "favorite": "Nottingham Forest",
-      "favorite_prob": 0.484,
-      "confidence_bucket": "media",
+      "favorite_prob": 0.422,
+      "confidence_bucket": "alta",
       "date": "2026-04-19T13:00Z",
       "home_abbr": "NFO",
       "away_abbr": "BUR",
@@ -3466,373 +3422,13 @@
       },
       "home_team": "Nottingham Forest",
       "away_team": "Burnley",
-      "home_win_prob": 0.484,
-      "draw_prob": 0.211,
-      "away_win_prob": 0.306,
-      "expected_home_score": 0.4,
-      "expected_away_score": 0.3,
-      "confidence": 0.678,
-      "analysis_text": "Nottingham Forest parte como favorito con 48% de probabilidad estimada y confianza 68%."
-    },
-    {
-      "sport": "football",
-      "sport_label": "Fútbol",
-      "competition": "la_liga",
-      "competition_label": "La Liga",
-      "mode": "live",
-      "favorite": "Mallorca",
-      "favorite_prob": 0.484,
-      "confidence_bucket": "media",
-      "date": "2026-04-21T17:00Z",
-      "home_abbr": "MLL",
-      "away_abbr": "VAL",
-      "home_metrics": {
-        "rating": 1500.0,
-        "form": 0.0,
-        "offense": 0.0,
-        "defense": 0.0,
-        "strength_index": 0.0
-      },
-      "away_metrics": {
-        "rating": 1500.0,
-        "form": 0.0,
-        "offense": 0.0,
-        "defense": 0.0,
-        "strength_index": 0.0
-      },
-      "home_team": "Mallorca",
-      "away_team": "Valencia",
-      "home_win_prob": 0.484,
-      "draw_prob": 0.211,
-      "away_win_prob": 0.306,
-      "expected_home_score": 0.4,
-      "expected_away_score": 0.3,
-      "confidence": 0.678,
-      "analysis_text": "Mallorca parte como favorito con 48% de probabilidad estimada y confianza 68%."
-    },
-    {
-      "sport": "football",
-      "sport_label": "Fútbol",
-      "competition": "bundesliga",
-      "competition_label": "Bundesliga",
-      "mode": "live",
-      "favorite": "St. Pauli",
-      "favorite_prob": 0.484,
-      "confidence_bucket": "media",
-      "date": "2026-04-17T18:30Z",
-      "home_abbr": "STP",
-      "away_abbr": "KOE",
-      "home_metrics": {
-        "rating": 1500.0,
-        "form": 0.0,
-        "offense": 0.0,
-        "defense": 0.0,
-        "strength_index": 0.0
-      },
-      "away_metrics": {
-        "rating": 1500.0,
-        "form": 0.0,
-        "offense": 0.0,
-        "defense": 0.0,
-        "strength_index": 0.0
-      },
-      "home_team": "St. Pauli",
-      "away_team": "FC Cologne",
-      "home_win_prob": 0.484,
-      "draw_prob": 0.211,
-      "away_win_prob": 0.306,
-      "expected_home_score": 0.4,
-      "expected_away_score": 0.3,
-      "confidence": 0.678,
-      "analysis_text": "St. Pauli parte como favorito con 48% de probabilidad estimada y confianza 68%."
-    },
-    {
-      "sport": "football",
-      "sport_label": "Fútbol",
-      "competition": "bundesliga",
-      "competition_label": "Bundesliga",
-      "mode": "live",
-      "favorite": "1. FC Union Berlin",
-      "favorite_prob": 0.484,
-      "confidence_bucket": "media",
-      "date": "2026-04-18T13:30Z",
-      "home_abbr": "FCU",
-      "away_abbr": "WOB",
-      "home_metrics": {
-        "rating": 1500.0,
-        "form": 0.0,
-        "offense": 0.0,
-        "defense": 0.0,
-        "strength_index": 0.0
-      },
-      "away_metrics": {
-        "rating": 1500.0,
-        "form": 0.0,
-        "offense": 0.0,
-        "defense": 0.0,
-        "strength_index": 0.0
-      },
-      "home_team": "1. FC Union Berlin",
-      "away_team": "VfL Wolfsburg",
-      "home_win_prob": 0.484,
-      "draw_prob": 0.211,
-      "away_win_prob": 0.306,
-      "expected_home_score": 0.4,
-      "expected_away_score": 0.3,
-      "confidence": 0.678,
-      "analysis_text": "1. FC Union Berlin parte como favorito con 48% de probabilidad estimada y confianza 68%."
-    },
-    {
-      "sport": "football",
-      "sport_label": "Fútbol",
-      "competition": "bundesliga",
-      "competition_label": "Bundesliga",
-      "mode": "live",
-      "favorite": "Werder Bremen",
-      "favorite_prob": 0.484,
-      "confidence_bucket": "media",
-      "date": "2026-04-18T13:30Z",
-      "home_abbr": "SVW",
-      "away_abbr": "HSV",
-      "home_metrics": {
-        "rating": 1500.0,
-        "form": 0.0,
-        "offense": 0.0,
-        "defense": 0.0,
-        "strength_index": 0.0
-      },
-      "away_metrics": {
-        "rating": 1500.0,
-        "form": 0.0,
-        "offense": 0.0,
-        "defense": 0.0,
-        "strength_index": 0.0
-      },
-      "home_team": "Werder Bremen",
-      "away_team": "Hamburg SV",
-      "home_win_prob": 0.484,
-      "draw_prob": 0.211,
-      "away_win_prob": 0.306,
-      "expected_home_score": 0.4,
-      "expected_away_score": 0.3,
-      "confidence": 0.678,
-      "analysis_text": "Werder Bremen parte como favorito con 48% de probabilidad estimada y confianza 68%."
-    },
-    {
-      "sport": "football",
-      "sport_label": "Fútbol",
-      "competition": "bundesliga",
-      "competition_label": "Bundesliga",
-      "mode": "live",
-      "favorite": "SC Freiburg",
-      "favorite_prob": 0.484,
-      "confidence_bucket": "media",
-      "date": "2026-04-19T13:30Z",
-      "home_abbr": "SCF",
-      "away_abbr": "HDH",
-      "home_metrics": {
-        "rating": 1500.0,
-        "form": 0.0,
-        "offense": 0.0,
-        "defense": 0.0,
-        "strength_index": 0.0
-      },
-      "away_metrics": {
-        "rating": 1500.0,
-        "form": 0.0,
-        "offense": 0.0,
-        "defense": 0.0,
-        "strength_index": 0.0
-      },
-      "home_team": "SC Freiburg",
-      "away_team": "1. FC Heidenheim 1846",
-      "home_win_prob": 0.484,
-      "draw_prob": 0.211,
-      "away_win_prob": 0.306,
-      "expected_home_score": 0.4,
-      "expected_away_score": 0.3,
-      "confidence": 0.678,
-      "analysis_text": "SC Freiburg parte como favorito con 48% de probabilidad estimada y confianza 68%."
-    },
-    {
-      "sport": "football",
-      "sport_label": "Fútbol",
-      "competition": "serie_a",
-      "competition_label": "Serie A",
-      "mode": "live",
-      "favorite": "Sassuolo",
-      "favorite_prob": 0.484,
-      "confidence_bucket": "media",
-      "date": "2026-04-17T16:30Z",
-      "home_abbr": "SAS",
-      "away_abbr": "COMO",
-      "home_metrics": {
-        "rating": 1500.0,
-        "form": 0.0,
-        "offense": 0.0,
-        "defense": 0.0,
-        "strength_index": 0.0
-      },
-      "away_metrics": {
-        "rating": 1500.0,
-        "form": 0.0,
-        "offense": 0.0,
-        "defense": 0.0,
-        "strength_index": 0.0
-      },
-      "home_team": "Sassuolo",
-      "away_team": "Como",
-      "home_win_prob": 0.484,
-      "draw_prob": 0.211,
-      "away_win_prob": 0.306,
-      "expected_home_score": 0.4,
-      "expected_away_score": 0.3,
-      "confidence": 0.678,
-      "analysis_text": "Sassuolo parte como favorito con 48% de probabilidad estimada y confianza 68%."
-    },
-    {
-      "sport": "football",
-      "sport_label": "Fútbol",
-      "competition": "serie_a",
-      "competition_label": "Serie A",
-      "mode": "live",
-      "favorite": "Internazionale",
-      "favorite_prob": 0.484,
-      "confidence_bucket": "media",
-      "date": "2026-04-17T18:45Z",
-      "home_abbr": "INT",
-      "away_abbr": "CAG",
-      "home_metrics": {
-        "rating": 1500.0,
-        "form": 0.0,
-        "offense": 0.0,
-        "defense": 0.0,
-        "strength_index": 0.0
-      },
-      "away_metrics": {
-        "rating": 1500.0,
-        "form": 0.0,
-        "offense": 0.0,
-        "defense": 0.0,
-        "strength_index": 0.0
-      },
-      "home_team": "Internazionale",
-      "away_team": "Cagliari",
-      "home_win_prob": 0.484,
-      "draw_prob": 0.211,
-      "away_win_prob": 0.306,
-      "expected_home_score": 0.4,
-      "expected_away_score": 0.3,
-      "confidence": 0.678,
-      "analysis_text": "Internazionale parte como favorito con 48% de probabilidad estimada y confianza 68%."
-    },
-    {
-      "sport": "football",
-      "sport_label": "Fútbol",
-      "competition": "serie_a",
-      "competition_label": "Serie A",
-      "mode": "live",
-      "favorite": "Udinese",
-      "favorite_prob": 0.484,
-      "confidence_bucket": "media",
-      "date": "2026-04-18T13:00Z",
-      "home_abbr": "UDI",
-      "away_abbr": "PAR",
-      "home_metrics": {
-        "rating": 1500.0,
-        "form": 0.0,
-        "offense": 0.0,
-        "defense": 0.0,
-        "strength_index": 0.0
-      },
-      "away_metrics": {
-        "rating": 1500.0,
-        "form": 0.0,
-        "offense": 0.0,
-        "defense": 0.0,
-        "strength_index": 0.0
-      },
-      "home_team": "Udinese",
-      "away_team": "Parma",
-      "home_win_prob": 0.484,
-      "draw_prob": 0.211,
-      "away_win_prob": 0.306,
-      "expected_home_score": 0.4,
-      "expected_away_score": 0.3,
-      "confidence": 0.678,
-      "analysis_text": "Udinese parte como favorito con 48% de probabilidad estimada y confianza 68%."
-    },
-    {
-      "sport": "football",
-      "sport_label": "Fútbol",
-      "competition": "serie_a",
-      "competition_label": "Serie A",
-      "mode": "live",
-      "favorite": "Cremonese",
-      "favorite_prob": 0.484,
-      "confidence_bucket": "media",
-      "date": "2026-04-19T10:30Z",
-      "home_abbr": "CRE",
-      "away_abbr": "TOR",
-      "home_metrics": {
-        "rating": 1500.0,
-        "form": 0.0,
-        "offense": 0.0,
-        "defense": 0.0,
-        "strength_index": 0.0
-      },
-      "away_metrics": {
-        "rating": 1500.0,
-        "form": 0.0,
-        "offense": 0.0,
-        "defense": 0.0,
-        "strength_index": 0.0
-      },
-      "home_team": "Cremonese",
-      "away_team": "Torino",
-      "home_win_prob": 0.484,
-      "draw_prob": 0.211,
-      "away_win_prob": 0.306,
-      "expected_home_score": 0.4,
-      "expected_away_score": 0.3,
-      "confidence": 0.678,
-      "analysis_text": "Cremonese parte como favorito con 48% de probabilidad estimada y confianza 68%."
-    },
-    {
-      "sport": "football",
-      "sport_label": "Fútbol",
-      "competition": "serie_a",
-      "competition_label": "Serie A",
-      "mode": "live",
-      "favorite": "Pisa",
-      "favorite_prob": 0.484,
-      "confidence_bucket": "media",
-      "date": "2026-04-19T16:00Z",
-      "home_abbr": "PIS",
-      "away_abbr": "GEN",
-      "home_metrics": {
-        "rating": 1500.0,
-        "form": 0.0,
-        "offense": 0.0,
-        "defense": 0.0,
-        "strength_index": 0.0
-      },
-      "away_metrics": {
-        "rating": 1500.0,
-        "form": 0.0,
-        "offense": 0.0,
-        "defense": 0.0,
-        "strength_index": 0.0
-      },
-      "home_team": "Pisa",
-      "away_team": "Genoa",
-      "home_win_prob": 0.484,
-      "draw_prob": 0.211,
-      "away_win_prob": 0.306,
-      "expected_home_score": 0.4,
-      "expected_away_score": 0.3,
-      "confidence": 0.678,
-      "analysis_text": "Pisa parte como favorito con 48% de probabilidad estimada y confianza 68%."
+      "home_win_prob": 0.422,
+      "draw_prob": 0.247,
+      "away_win_prob": 0.332,
+      "expected_home_score": 1.55,
+      "expected_away_score": 1.35,
+      "confidence": 0.872,
+      "analysis_text": "Nottingham Forest parte como favorito con 42% de probabilidad estimada y confianza 87%."
     },
     {
       "sport": "football",
@@ -3841,8 +3437,8 @@
       "competition_label": "Ligue 1",
       "mode": "live",
       "favorite": "Lens",
-      "favorite_prob": 0.484,
-      "confidence_bucket": "media",
+      "favorite_prob": 0.422,
+      "confidence_bucket": "alta",
       "date": "2026-04-17T18:45Z",
       "home_abbr": "RCL",
       "away_abbr": "TOU",
@@ -3862,13 +3458,13 @@
       },
       "home_team": "Lens",
       "away_team": "Toulouse",
-      "home_win_prob": 0.484,
-      "draw_prob": 0.211,
-      "away_win_prob": 0.306,
-      "expected_home_score": 0.4,
-      "expected_away_score": 0.3,
-      "confidence": 0.678,
-      "analysis_text": "Lens parte como favorito con 48% de probabilidad estimada y confianza 68%."
+      "home_win_prob": 0.422,
+      "draw_prob": 0.247,
+      "away_win_prob": 0.332,
+      "expected_home_score": 1.55,
+      "expected_away_score": 1.35,
+      "confidence": 0.872,
+      "analysis_text": "Lens parte como favorito con 42% de probabilidad estimada y confianza 87%."
     },
     {
       "sport": "football",
@@ -3877,8 +3473,8 @@
       "competition_label": "Ligue 1",
       "mode": "live",
       "favorite": "Angers",
-      "favorite_prob": 0.484,
-      "confidence_bucket": "media",
+      "favorite_prob": 0.422,
+      "confidence_bucket": "alta",
       "date": "2026-04-18T17:00Z",
       "home_abbr": "ANG",
       "away_abbr": "HAC",
@@ -3898,13 +3494,13 @@
       },
       "home_team": "Angers",
       "away_team": "Le Havre AC",
-      "home_win_prob": 0.484,
-      "draw_prob": 0.211,
-      "away_win_prob": 0.306,
-      "expected_home_score": 0.4,
-      "expected_away_score": 0.3,
-      "confidence": 0.678,
-      "analysis_text": "Angers parte como favorito con 48% de probabilidad estimada y confianza 68%."
+      "home_win_prob": 0.422,
+      "draw_prob": 0.247,
+      "away_win_prob": 0.332,
+      "expected_home_score": 1.55,
+      "expected_away_score": 1.35,
+      "confidence": 0.872,
+      "analysis_text": "Angers parte como favorito con 42% de probabilidad estimada y confianza 87%."
     },
     {
       "sport": "football",
@@ -3913,8 +3509,8 @@
       "competition_label": "Ligue 1",
       "mode": "live",
       "favorite": "AS Monaco",
-      "favorite_prob": 0.484,
-      "confidence_bucket": "media",
+      "favorite_prob": 0.422,
+      "confidence_bucket": "alta",
       "date": "2026-04-19T13:00Z",
       "home_abbr": "MON",
       "away_abbr": "AUX",
@@ -3934,13 +3530,13 @@
       },
       "home_team": "AS Monaco",
       "away_team": "AJ Auxerre",
-      "home_win_prob": 0.484,
-      "draw_prob": 0.211,
-      "away_win_prob": 0.306,
-      "expected_home_score": 0.4,
-      "expected_away_score": 0.3,
-      "confidence": 0.678,
-      "analysis_text": "AS Monaco parte como favorito con 48% de probabilidad estimada y confianza 68%."
+      "home_win_prob": 0.422,
+      "draw_prob": 0.247,
+      "away_win_prob": 0.332,
+      "expected_home_score": 1.55,
+      "expected_away_score": 1.35,
+      "confidence": 0.872,
+      "analysis_text": "AS Monaco parte como favorito con 42% de probabilidad estimada y confianza 87%."
     },
     {
       "sport": "football",
@@ -3949,8 +3545,8 @@
       "competition_label": "Ligue 1",
       "mode": "live",
       "favorite": "Metz",
-      "favorite_prob": 0.484,
-      "confidence_bucket": "media",
+      "favorite_prob": 0.422,
+      "confidence_bucket": "alta",
       "date": "2026-04-19T15:15Z",
       "home_abbr": "METZ",
       "away_abbr": "PAR",
@@ -3970,13 +3566,13 @@
       },
       "home_team": "Metz",
       "away_team": "Paris FC",
-      "home_win_prob": 0.484,
-      "draw_prob": 0.211,
-      "away_win_prob": 0.306,
-      "expected_home_score": 0.4,
-      "expected_away_score": 0.3,
-      "confidence": 0.678,
-      "analysis_text": "Metz parte como favorito con 48% de probabilidad estimada y confianza 68%."
+      "home_win_prob": 0.422,
+      "draw_prob": 0.247,
+      "away_win_prob": 0.332,
+      "expected_home_score": 1.55,
+      "expected_away_score": 1.35,
+      "confidence": 0.872,
+      "analysis_text": "Metz parte como favorito con 42% de probabilidad estimada y confianza 87%."
     },
     {
       "sport": "football",
@@ -3985,8 +3581,8 @@
       "competition_label": "Ligue 1",
       "mode": "live",
       "favorite": "Nantes",
-      "favorite_prob": 0.484,
-      "confidence_bucket": "media",
+      "favorite_prob": 0.422,
+      "confidence_bucket": "alta",
       "date": "2026-04-19T15:15Z",
       "home_abbr": "NAN",
       "away_abbr": "BRE",
@@ -4006,13 +3602,13 @@
       },
       "home_team": "Nantes",
       "away_team": "Brest",
-      "home_win_prob": 0.484,
-      "draw_prob": 0.211,
-      "away_win_prob": 0.306,
-      "expected_home_score": 0.4,
-      "expected_away_score": 0.3,
-      "confidence": 0.678,
-      "analysis_text": "Nantes parte como favorito con 48% de probabilidad estimada y confianza 68%."
+      "home_win_prob": 0.422,
+      "draw_prob": 0.247,
+      "away_win_prob": 0.332,
+      "expected_home_score": 1.55,
+      "expected_away_score": 1.35,
+      "confidence": 0.872,
+      "analysis_text": "Nantes parte como favorito con 42% de probabilidad estimada y confianza 87%."
     },
     {
       "sport": "football",
@@ -4021,8 +3617,8 @@
       "competition_label": "Ligue 1",
       "mode": "live",
       "favorite": "Strasbourg",
-      "favorite_prob": 0.484,
-      "confidence_bucket": "media",
+      "favorite_prob": 0.422,
+      "confidence_bucket": "alta",
       "date": "2026-04-19T15:15Z",
       "home_abbr": "STR",
       "away_abbr": "REN",
@@ -4042,13 +3638,373 @@
       },
       "home_team": "Strasbourg",
       "away_team": "Stade Rennais",
-      "home_win_prob": 0.484,
-      "draw_prob": 0.211,
-      "away_win_prob": 0.306,
-      "expected_home_score": 0.4,
-      "expected_away_score": 0.3,
-      "confidence": 0.678,
-      "analysis_text": "Strasbourg parte como favorito con 48% de probabilidad estimada y confianza 68%."
+      "home_win_prob": 0.422,
+      "draw_prob": 0.247,
+      "away_win_prob": 0.332,
+      "expected_home_score": 1.55,
+      "expected_away_score": 1.35,
+      "confidence": 0.872,
+      "analysis_text": "Strasbourg parte como favorito con 42% de probabilidad estimada y confianza 87%."
+    },
+    {
+      "sport": "football",
+      "sport_label": "Fútbol",
+      "competition": "la_liga",
+      "competition_label": "La Liga",
+      "mode": "live",
+      "favorite": "Mallorca",
+      "favorite_prob": 0.416,
+      "confidence_bucket": "alta",
+      "date": "2026-04-21T17:00Z",
+      "home_abbr": "MLL",
+      "away_abbr": "VAL",
+      "home_metrics": {
+        "rating": 1500.0,
+        "form": 0.0,
+        "offense": 0.0,
+        "defense": 0.0,
+        "strength_index": 0.0
+      },
+      "away_metrics": {
+        "rating": 1500.0,
+        "form": 0.0,
+        "offense": 0.0,
+        "defense": 0.0,
+        "strength_index": 0.0
+      },
+      "home_team": "Mallorca",
+      "away_team": "Valencia",
+      "home_win_prob": 0.416,
+      "draw_prob": 0.255,
+      "away_win_prob": 0.329,
+      "expected_home_score": 1.47,
+      "expected_away_score": 1.28,
+      "confidence": 0.866,
+      "analysis_text": "Mallorca parte como favorito con 42% de probabilidad estimada y confianza 87%."
+    },
+    {
+      "sport": "football",
+      "sport_label": "Fútbol",
+      "competition": "serie_a",
+      "competition_label": "Serie A",
+      "mode": "live",
+      "favorite": "Sassuolo",
+      "favorite_prob": 0.416,
+      "confidence_bucket": "alta",
+      "date": "2026-04-17T16:30Z",
+      "home_abbr": "SAS",
+      "away_abbr": "COMO",
+      "home_metrics": {
+        "rating": 1500.0,
+        "form": 0.0,
+        "offense": 0.0,
+        "defense": 0.0,
+        "strength_index": 0.0
+      },
+      "away_metrics": {
+        "rating": 1500.0,
+        "form": 0.0,
+        "offense": 0.0,
+        "defense": 0.0,
+        "strength_index": 0.0
+      },
+      "home_team": "Sassuolo",
+      "away_team": "Como",
+      "home_win_prob": 0.416,
+      "draw_prob": 0.255,
+      "away_win_prob": 0.329,
+      "expected_home_score": 1.47,
+      "expected_away_score": 1.28,
+      "confidence": 0.866,
+      "analysis_text": "Sassuolo parte como favorito con 42% de probabilidad estimada y confianza 87%."
+    },
+    {
+      "sport": "football",
+      "sport_label": "Fútbol",
+      "competition": "serie_a",
+      "competition_label": "Serie A",
+      "mode": "live",
+      "favorite": "Internazionale",
+      "favorite_prob": 0.416,
+      "confidence_bucket": "alta",
+      "date": "2026-04-17T18:45Z",
+      "home_abbr": "INT",
+      "away_abbr": "CAG",
+      "home_metrics": {
+        "rating": 1500.0,
+        "form": 0.0,
+        "offense": 0.0,
+        "defense": 0.0,
+        "strength_index": 0.0
+      },
+      "away_metrics": {
+        "rating": 1500.0,
+        "form": 0.0,
+        "offense": 0.0,
+        "defense": 0.0,
+        "strength_index": 0.0
+      },
+      "home_team": "Internazionale",
+      "away_team": "Cagliari",
+      "home_win_prob": 0.416,
+      "draw_prob": 0.255,
+      "away_win_prob": 0.329,
+      "expected_home_score": 1.47,
+      "expected_away_score": 1.28,
+      "confidence": 0.866,
+      "analysis_text": "Internazionale parte como favorito con 42% de probabilidad estimada y confianza 87%."
+    },
+    {
+      "sport": "football",
+      "sport_label": "Fútbol",
+      "competition": "serie_a",
+      "competition_label": "Serie A",
+      "mode": "live",
+      "favorite": "Udinese",
+      "favorite_prob": 0.416,
+      "confidence_bucket": "alta",
+      "date": "2026-04-18T13:00Z",
+      "home_abbr": "UDI",
+      "away_abbr": "PAR",
+      "home_metrics": {
+        "rating": 1500.0,
+        "form": 0.0,
+        "offense": 0.0,
+        "defense": 0.0,
+        "strength_index": 0.0
+      },
+      "away_metrics": {
+        "rating": 1500.0,
+        "form": 0.0,
+        "offense": 0.0,
+        "defense": 0.0,
+        "strength_index": 0.0
+      },
+      "home_team": "Udinese",
+      "away_team": "Parma",
+      "home_win_prob": 0.416,
+      "draw_prob": 0.255,
+      "away_win_prob": 0.329,
+      "expected_home_score": 1.47,
+      "expected_away_score": 1.28,
+      "confidence": 0.866,
+      "analysis_text": "Udinese parte como favorito con 42% de probabilidad estimada y confianza 87%."
+    },
+    {
+      "sport": "football",
+      "sport_label": "Fútbol",
+      "competition": "serie_a",
+      "competition_label": "Serie A",
+      "mode": "live",
+      "favorite": "Cremonese",
+      "favorite_prob": 0.416,
+      "confidence_bucket": "alta",
+      "date": "2026-04-19T10:30Z",
+      "home_abbr": "CRE",
+      "away_abbr": "TOR",
+      "home_metrics": {
+        "rating": 1500.0,
+        "form": 0.0,
+        "offense": 0.0,
+        "defense": 0.0,
+        "strength_index": 0.0
+      },
+      "away_metrics": {
+        "rating": 1500.0,
+        "form": 0.0,
+        "offense": 0.0,
+        "defense": 0.0,
+        "strength_index": 0.0
+      },
+      "home_team": "Cremonese",
+      "away_team": "Torino",
+      "home_win_prob": 0.416,
+      "draw_prob": 0.255,
+      "away_win_prob": 0.329,
+      "expected_home_score": 1.47,
+      "expected_away_score": 1.28,
+      "confidence": 0.866,
+      "analysis_text": "Cremonese parte como favorito con 42% de probabilidad estimada y confianza 87%."
+    },
+    {
+      "sport": "football",
+      "sport_label": "Fútbol",
+      "competition": "serie_a",
+      "competition_label": "Serie A",
+      "mode": "live",
+      "favorite": "Pisa",
+      "favorite_prob": 0.416,
+      "confidence_bucket": "alta",
+      "date": "2026-04-19T16:00Z",
+      "home_abbr": "PIS",
+      "away_abbr": "GEN",
+      "home_metrics": {
+        "rating": 1500.0,
+        "form": 0.0,
+        "offense": 0.0,
+        "defense": 0.0,
+        "strength_index": 0.0
+      },
+      "away_metrics": {
+        "rating": 1500.0,
+        "form": 0.0,
+        "offense": 0.0,
+        "defense": 0.0,
+        "strength_index": 0.0
+      },
+      "home_team": "Pisa",
+      "away_team": "Genoa",
+      "home_win_prob": 0.416,
+      "draw_prob": 0.255,
+      "away_win_prob": 0.329,
+      "expected_home_score": 1.47,
+      "expected_away_score": 1.28,
+      "confidence": 0.866,
+      "analysis_text": "Pisa parte como favorito con 42% de probabilidad estimada y confianza 87%."
+    },
+    {
+      "sport": "football",
+      "sport_label": "Fútbol",
+      "competition": "bundesliga",
+      "competition_label": "Bundesliga",
+      "mode": "live",
+      "favorite": "St. Pauli",
+      "favorite_prob": 0.41,
+      "confidence_bucket": "alta",
+      "date": "2026-04-17T18:30Z",
+      "home_abbr": "STP",
+      "away_abbr": "KOE",
+      "home_metrics": {
+        "rating": 1500.0,
+        "form": 0.0,
+        "offense": 0.0,
+        "defense": 0.0,
+        "strength_index": 0.0
+      },
+      "away_metrics": {
+        "rating": 1500.0,
+        "form": 0.0,
+        "offense": 0.0,
+        "defense": 0.0,
+        "strength_index": 0.0
+      },
+      "home_team": "St. Pauli",
+      "away_team": "FC Cologne",
+      "home_win_prob": 0.41,
+      "draw_prob": 0.264,
+      "away_win_prob": 0.326,
+      "expected_home_score": 1.38,
+      "expected_away_score": 1.2,
+      "confidence": 0.86,
+      "analysis_text": "St. Pauli parte como favorito con 41% de probabilidad estimada y confianza 86%."
+    },
+    {
+      "sport": "football",
+      "sport_label": "Fútbol",
+      "competition": "bundesliga",
+      "competition_label": "Bundesliga",
+      "mode": "live",
+      "favorite": "1. FC Union Berlin",
+      "favorite_prob": 0.41,
+      "confidence_bucket": "alta",
+      "date": "2026-04-18T13:30Z",
+      "home_abbr": "FCU",
+      "away_abbr": "WOB",
+      "home_metrics": {
+        "rating": 1500.0,
+        "form": 0.0,
+        "offense": 0.0,
+        "defense": 0.0,
+        "strength_index": 0.0
+      },
+      "away_metrics": {
+        "rating": 1500.0,
+        "form": 0.0,
+        "offense": 0.0,
+        "defense": 0.0,
+        "strength_index": 0.0
+      },
+      "home_team": "1. FC Union Berlin",
+      "away_team": "VfL Wolfsburg",
+      "home_win_prob": 0.41,
+      "draw_prob": 0.264,
+      "away_win_prob": 0.326,
+      "expected_home_score": 1.38,
+      "expected_away_score": 1.2,
+      "confidence": 0.86,
+      "analysis_text": "1. FC Union Berlin parte como favorito con 41% de probabilidad estimada y confianza 86%."
+    },
+    {
+      "sport": "football",
+      "sport_label": "Fútbol",
+      "competition": "bundesliga",
+      "competition_label": "Bundesliga",
+      "mode": "live",
+      "favorite": "Werder Bremen",
+      "favorite_prob": 0.41,
+      "confidence_bucket": "alta",
+      "date": "2026-04-18T13:30Z",
+      "home_abbr": "SVW",
+      "away_abbr": "HSV",
+      "home_metrics": {
+        "rating": 1500.0,
+        "form": 0.0,
+        "offense": 0.0,
+        "defense": 0.0,
+        "strength_index": 0.0
+      },
+      "away_metrics": {
+        "rating": 1500.0,
+        "form": 0.0,
+        "offense": 0.0,
+        "defense": 0.0,
+        "strength_index": 0.0
+      },
+      "home_team": "Werder Bremen",
+      "away_team": "Hamburg SV",
+      "home_win_prob": 0.41,
+      "draw_prob": 0.264,
+      "away_win_prob": 0.326,
+      "expected_home_score": 1.38,
+      "expected_away_score": 1.2,
+      "confidence": 0.86,
+      "analysis_text": "Werder Bremen parte como favorito con 41% de probabilidad estimada y confianza 86%."
+    },
+    {
+      "sport": "football",
+      "sport_label": "Fútbol",
+      "competition": "bundesliga",
+      "competition_label": "Bundesliga",
+      "mode": "live",
+      "favorite": "SC Freiburg",
+      "favorite_prob": 0.41,
+      "confidence_bucket": "alta",
+      "date": "2026-04-19T13:30Z",
+      "home_abbr": "SCF",
+      "away_abbr": "HDH",
+      "home_metrics": {
+        "rating": 1500.0,
+        "form": 0.0,
+        "offense": 0.0,
+        "defense": 0.0,
+        "strength_index": 0.0
+      },
+      "away_metrics": {
+        "rating": 1500.0,
+        "form": 0.0,
+        "offense": 0.0,
+        "defense": 0.0,
+        "strength_index": 0.0
+      },
+      "home_team": "SC Freiburg",
+      "away_team": "1. FC Heidenheim 1846",
+      "home_win_prob": 0.41,
+      "draw_prob": 0.264,
+      "away_win_prob": 0.326,
+      "expected_home_score": 1.38,
+      "expected_away_score": 1.2,
+      "confidence": 0.86,
+      "analysis_text": "SC Freiburg parte como favorito con 41% de probabilidad estimada y confianza 86%."
     },
     {
       "sport": "football",
@@ -4056,143 +4012,187 @@
       "competition": "premier_league",
       "competition_label": "Premier League",
       "mode": "live",
-      "favorite": "Liverpool",
-      "favorite_prob": 0.46,
-      "confidence_bucket": "baja",
-      "date": "2026-04-19T13:00Z",
-      "home_abbr": "EVE",
-      "away_abbr": "LIV",
-      "home_metrics": {
-        "rating": 1500.0,
-        "form": 0.0,
-        "offense": 0.0,
-        "defense": 0.0,
-        "strength_index": 0.0
-      },
-      "away_metrics": {
-        "rating": 1485.1,
-        "form": 0.25,
-        "offense": 1.5,
-        "defense": 2.0,
-        "strength_index": 1.301
-      },
-      "home_team": "Everton",
-      "away_team": "Liverpool",
-      "home_win_prob": 0.322,
-      "draw_prob": 0.218,
-      "away_win_prob": 0.46,
-      "expected_home_score": 1.0,
-      "expected_away_score": 0.81,
-      "confidence": 0.637,
-      "analysis_text": "Liverpool parte como favorito con 46% de probabilidad estimada y confianza 64%."
-    },
-    {
-      "sport": "football",
-      "sport_label": "Fútbol",
-      "competition": "serie_a",
-      "competition_label": "Serie A",
-      "mode": "live",
-      "favorite": "Hellas Verona",
-      "favorite_prob": 0.449,
-      "confidence_bucket": "baja",
-      "date": "2026-04-19T13:00Z",
-      "home_abbr": "VER",
-      "away_abbr": "MIL",
-      "home_metrics": {
-        "rating": 1500.0,
-        "form": 0.0,
-        "offense": 0.0,
-        "defense": 0.0,
-        "strength_index": 0.0
-      },
-      "away_metrics": {
-        "rating": 1468.03,
-        "form": 0.0,
-        "offense": 0.5,
-        "defense": 1.5,
-        "strength_index": -0.12
-      },
-      "home_team": "Hellas Verona",
-      "away_team": "AC Milan",
-      "home_win_prob": 0.449,
-      "draw_prob": 0.221,
-      "away_win_prob": 0.33,
-      "expected_home_score": 0.75,
-      "expected_away_score": 0.3,
-      "confidence": 0.619,
-      "analysis_text": "Hellas Verona parte como favorito con 45% de probabilidad estimada y confianza 62%."
-    },
-    {
-      "sport": "football",
-      "sport_label": "Fútbol",
-      "competition": "ligue_1",
-      "competition_label": "Ligue 1",
-      "mode": "live",
-      "favorite": "Marseille",
-      "favorite_prob": 0.441,
-      "confidence_bucket": "baja",
-      "date": "2026-04-18T15:00Z",
-      "home_abbr": "LOR",
-      "away_abbr": "OLM",
-      "home_metrics": {
-        "rating": 1500.0,
-        "form": 0.0,
-        "offense": 0.0,
-        "defense": 0.0,
-        "strength_index": 0.0
-      },
-      "away_metrics": {
-        "rating": 1487.54,
-        "form": 0.25,
-        "offense": 1.0,
-        "defense": 2.0,
-        "strength_index": 0.775
-      },
-      "home_team": "Lorient",
-      "away_team": "Marseille",
-      "home_win_prob": 0.336,
-      "draw_prob": 0.223,
-      "away_win_prob": 0.441,
-      "expected_home_score": 1.0,
-      "expected_away_score": 0.56,
-      "confidence": 0.605,
-      "analysis_text": "Marseille parte como favorito con 44% de probabilidad estimada y confianza 60%."
-    },
-    {
-      "sport": "football",
-      "sport_label": "Fútbol",
-      "competition": "serie_a",
-      "competition_label": "Serie A",
-      "mode": "live",
-      "favorite": "AS Roma",
-      "favorite_prob": 0.399,
-      "confidence_bucket": "baja",
-      "date": "2026-04-18T18:45Z",
-      "home_abbr": "ROMA",
-      "away_abbr": "ATA",
+      "favorite": "Newcastle United",
+      "favorite_prob": 0.364,
+      "confidence_bucket": "alta",
+      "date": "2026-04-18T14:00Z",
+      "home_abbr": "NEW",
+      "away_abbr": "BOU",
       "home_metrics": {
         "rating": 1497.8,
         "form": 0.5,
-        "offense": 2.0,
-        "defense": 2.0,
-        "strength_index": 2.578
+        "offense": 1.0,
+        "defense": 1.0,
+        "strength_index": 0.485
       },
       "away_metrics": {
-        "rating": 1517.43,
-        "form": 0.75,
-        "offense": 2.5,
-        "defense": 1.5,
-        "strength_index": 4.374
+        "rating": 1500.0,
+        "form": 0.0,
+        "offense": 0.0,
+        "defense": 0.0,
+        "strength_index": 0.0
       },
-      "home_team": "AS Roma",
-      "away_team": "Atalanta",
-      "home_win_prob": 0.399,
-      "draw_prob": 0.236,
-      "away_win_prob": 0.366,
-      "expected_home_score": 1.93,
-      "expected_away_score": 2.44,
-      "confidence": 0.533,
-      "analysis_text": "AS Roma parte como favorito con 40% de probabilidad estimada y confianza 53%."
+      "home_team": "Newcastle United",
+      "away_team": "AFC Bournemouth",
+      "home_win_prob": 0.364,
+      "draw_prob": 0.304,
+      "away_win_prob": 0.332,
+      "expected_home_score": 1.06,
+      "expected_away_score": 1.0,
+      "confidence": 0.814,
+      "analysis_text": "Partido equilibrado. El empate tiene peso real, pero Newcastle United llega con ligera ventaja."
+    },
+    {
+      "sport": "nba",
+      "sport_label": "NBA",
+      "competition": "nba",
+      "competition_label": "NBA",
+      "mode": "live",
+      "favorite": "Portland Trail Blazers",
+      "favorite_prob": 0.605,
+      "confidence_bucket": "media",
+      "date": "2026-04-15T02:00Z",
+      "home_abbr": "PHX",
+      "away_abbr": "POR",
+      "home_metrics": {
+        "rating": 1509.5,
+        "form": 0.6,
+        "offense": 112.8,
+        "defense": 110.933,
+        "strength_index": 0.014,
+        "net": 1.867
+      },
+      "away_metrics": {
+        "rating": 1584.36,
+        "form": 0.6,
+        "offense": 116.467,
+        "defense": 107.133,
+        "strength_index": 0.406,
+        "net": 9.334
+      },
+      "home_team": "Phoenix Suns",
+      "away_team": "Portland Trail Blazers",
+      "home_win_prob": 0.395,
+      "draw_prob": 0.0,
+      "away_win_prob": 0.605,
+      "expected_home_score": 114.2,
+      "expected_away_score": 114.5,
+      "confidence": 0.709,
+      "analysis_text": "Portland Trail Blazers proyecta ventaja clara con 60% de probabilidad y confianza 71%."
+    },
+    {
+      "sport": "nba",
+      "sport_label": "NBA",
+      "competition": "nba",
+      "competition_label": "NBA",
+      "mode": "live",
+      "favorite": "TBD",
+      "favorite_prob": 0.589,
+      "confidence_bucket": "media",
+      "date": "2026-04-18T02:00Z",
+      "home_abbr": "TBD",
+      "away_abbr": "TBD",
+      "home_metrics": {
+        "rating": 1500.0,
+        "form": 0.0,
+        "offense": 0.0,
+        "defense": 0.0,
+        "strength_index": 0.0,
+        "net": 0.0
+      },
+      "away_metrics": {
+        "rating": 1500.0,
+        "form": 0.0,
+        "offense": 0.0,
+        "defense": 0.0,
+        "strength_index": 0.0,
+        "net": 0.0
+      },
+      "home_team": "TBD",
+      "away_team": "TBD",
+      "home_win_prob": 0.589,
+      "draw_prob": 0.0,
+      "away_win_prob": 0.411,
+      "expected_home_score": 119.5,
+      "expected_away_score": 117.0,
+      "confidence": 0.678,
+      "analysis_text": "TBD proyecta ventaja clara con 59% de probabilidad y confianza 68%."
+    },
+    {
+      "sport": "nba",
+      "sport_label": "NBA",
+      "competition": "nba",
+      "competition_label": "NBA",
+      "mode": "live",
+      "favorite": "TBD",
+      "favorite_prob": 0.589,
+      "confidence_bucket": "media",
+      "date": "2026-04-18T02:00Z",
+      "home_abbr": "TBD",
+      "away_abbr": "TBD",
+      "home_metrics": {
+        "rating": 1500.0,
+        "form": 0.0,
+        "offense": 0.0,
+        "defense": 0.0,
+        "strength_index": 0.0,
+        "net": 0.0
+      },
+      "away_metrics": {
+        "rating": 1500.0,
+        "form": 0.0,
+        "offense": 0.0,
+        "defense": 0.0,
+        "strength_index": 0.0,
+        "net": 0.0
+      },
+      "home_team": "TBD",
+      "away_team": "TBD",
+      "home_win_prob": 0.589,
+      "draw_prob": 0.0,
+      "away_win_prob": 0.411,
+      "expected_home_score": 119.5,
+      "expected_away_score": 117.0,
+      "confidence": 0.678,
+      "analysis_text": "TBD proyecta ventaja clara con 59% de probabilidad y confianza 68%."
+    },
+    {
+      "sport": "nba",
+      "sport_label": "NBA",
+      "competition": "nba",
+      "competition_label": "NBA",
+      "mode": "live",
+      "favorite": "Cleveland Cavaliers",
+      "favorite_prob": 0.557,
+      "confidence_bucket": "baja",
+      "date": "2026-04-18T17:00Z",
+      "home_abbr": "CLE",
+      "away_abbr": "TOR",
+      "home_metrics": {
+        "rating": 1564.65,
+        "form": 0.8,
+        "offense": 121.533,
+        "defense": 118.867,
+        "strength_index": 0.203,
+        "net": 2.666
+      },
+      "away_metrics": {
+        "rating": 1541.07,
+        "form": 0.6,
+        "offense": 119.125,
+        "defense": 111.25,
+        "strength_index": 0.268,
+        "net": 7.875
+      },
+      "home_team": "Cleveland Cavaliers",
+      "away_team": "Toronto Raptors",
+      "home_win_prob": 0.557,
+      "draw_prob": 0.0,
+      "away_win_prob": 0.443,
+      "expected_home_score": 118.9,
+      "expected_away_score": 118.5,
+      "confidence": 0.615,
+      "analysis_text": "Cleveland Cavaliers proyecta ventaja clara con 56% de probabilidad y confianza 62%."
     }
   ],
   "rankings": [
@@ -4205,7 +4205,7 @@
       "form": 1.0,
       "offense": 2.0,
       "defense": 0.0,
-      "strength_index": 5.743
+      "strength_index": 3.095
     },
     {
       "sport": "football",
@@ -4216,7 +4216,7 @@
       "form": 1.0,
       "offense": 2.0,
       "defense": 1.0,
-      "strength_index": 5.015
+      "strength_index": 2.21
     },
     {
       "sport": "football",
@@ -4227,7 +4227,7 @@
       "form": 0.75,
       "offense": 2.5,
       "defense": 1.5,
-      "strength_index": 4.373
+      "strength_index": 1.866
     },
     {
       "sport": "football",
@@ -4238,18 +4238,7 @@
       "form": 0.5,
       "offense": 1.0,
       "defense": 1.0,
-      "strength_index": 2.378
-    },
-    {
-      "sport": "football",
-      "competition": "premier_league",
-      "competition_label": "Premier League",
-      "team": "Liverpool",
-      "rating": 1485.1,
-      "form": 0.25,
-      "offense": 1.5,
-      "defense": 2.0,
-      "strength_index": 1.301
+      "strength_index": 0.485
     },
     {
       "sport": "football",
@@ -4260,7 +4249,18 @@
       "form": 0.25,
       "offense": 1.0,
       "defense": 1.5,
-      "strength_index": 1.244
+      "strength_index": -0.321
+    },
+    {
+      "sport": "football",
+      "competition": "premier_league",
+      "competition_label": "Premier League",
+      "team": "Liverpool",
+      "rating": 1485.1,
+      "form": 0.25,
+      "offense": 1.5,
+      "defense": 2.0,
+      "strength_index": -0.349
     },
     {
       "sport": "football",
@@ -4271,7 +4271,7 @@
       "form": 0.0,
       "offense": 0.5,
       "defense": 2.5,
-      "strength_index": -1.053
+      "strength_index": -2.236
     },
     {
       "sport": "football",
@@ -4282,7 +4282,7 @@
       "form": 1.0,
       "offense": 2.0,
       "defense": 1.0,
-      "strength_index": 4.836
+      "strength_index": 2.09
     },
     {
       "sport": "football",
@@ -4293,18 +4293,7 @@
       "form": 0.667,
       "offense": 2.0,
       "defense": 1.0,
-      "strength_index": 4.07
-    },
-    {
-      "sport": "football",
-      "competition": "la_liga",
-      "competition_label": "La Liga",
-      "team": "Real Madrid",
-      "rating": 1511.37,
-      "form": 0.75,
-      "offense": 2.0,
-      "defense": 1.5,
-      "strength_index": 3.764
+      "strength_index": 1.78
     },
     {
       "sport": "football",
@@ -4315,7 +4304,18 @@
       "form": 0.75,
       "offense": 1.5,
       "defense": 1.0,
-      "strength_index": 3.708
+      "strength_index": 1.355
+    },
+    {
+      "sport": "football",
+      "competition": "la_liga",
+      "competition_label": "La Liga",
+      "team": "Real Madrid",
+      "rating": 1511.37,
+      "form": 0.75,
+      "offense": 2.0,
+      "defense": 1.5,
+      "strength_index": 1.326
     },
     {
       "sport": "football",
@@ -4326,7 +4326,7 @@
       "form": 0.0,
       "offense": 1.0,
       "defense": 2.0,
-      "strength_index": 0.164
+      "strength_index": -1.09
     },
     {
       "sport": "football",
@@ -4337,7 +4337,7 @@
       "form": 0.0,
       "offense": 0.0,
       "defense": 1.5,
-      "strength_index": -0.631
+      "strength_index": -1.687
     },
     {
       "sport": "football",
@@ -4348,7 +4348,7 @@
       "form": 0.0,
       "offense": 1.0,
       "defense": 3.0,
-      "strength_index": -0.76
+      "strength_index": -2.107
     },
     {
       "sport": "football",
@@ -4359,7 +4359,7 @@
       "form": 0.833,
       "offense": 2.0,
       "defense": 1.0,
-      "strength_index": 4.598
+      "strength_index": 2.032
     },
     {
       "sport": "football",
@@ -4370,7 +4370,7 @@
       "form": 0.75,
       "offense": 1.5,
       "defense": 0.5,
-      "strength_index": 4.137
+      "strength_index": 1.841
     },
     {
       "sport": "football",
@@ -4381,7 +4381,7 @@
       "form": 0.5,
       "offense": 1.0,
       "defense": 1.0,
-      "strength_index": 2.422
+      "strength_index": 0.515
     },
     {
       "sport": "football",
@@ -4392,7 +4392,7 @@
       "form": 0.5,
       "offense": 1.5,
       "defense": 2.0,
-      "strength_index": 2.083
+      "strength_index": 0.022
     },
     {
       "sport": "football",
@@ -4403,7 +4403,7 @@
       "form": 0.25,
       "offense": 1.0,
       "defense": 1.5,
-      "strength_index": 1.2
+      "strength_index": -0.35
     },
     {
       "sport": "football",
@@ -4414,7 +4414,7 @@
       "form": 0.0,
       "offense": 0.5,
       "defense": 2.0,
-      "strength_index": -0.59
+      "strength_index": -1.726
     },
     {
       "sport": "football",
@@ -4425,7 +4425,7 @@
       "form": 0.75,
       "offense": 2.5,
       "defense": 1.5,
-      "strength_index": 4.374
+      "strength_index": 1.866
     },
     {
       "sport": "football",
@@ -4436,7 +4436,7 @@
       "form": 0.75,
       "offense": 1.5,
       "defense": 1.0,
-      "strength_index": 3.712
+      "strength_index": 1.358
     },
     {
       "sport": "football",
@@ -4447,18 +4447,7 @@
       "form": 0.75,
       "offense": 1.5,
       "defense": 1.0,
-      "strength_index": 3.71
-    },
-    {
-      "sport": "football",
-      "competition": "serie_a",
-      "competition_label": "Serie A",
-      "team": "AS Roma",
-      "rating": 1497.8,
-      "form": 0.5,
-      "offense": 2.0,
-      "defense": 2.0,
-      "strength_index": 2.578
+      "strength_index": 1.356
     },
     {
       "sport": "football",
@@ -4469,7 +4458,18 @@
       "form": 0.5,
       "offense": 1.0,
       "defense": 1.0,
-      "strength_index": 2.398
+      "strength_index": 0.498
+    },
+    {
+      "sport": "football",
+      "competition": "serie_a",
+      "competition_label": "Serie A",
+      "team": "AS Roma",
+      "rating": 1497.8,
+      "form": 0.5,
+      "offense": 2.0,
+      "defense": 2.0,
+      "strength_index": 0.485
     },
     {
       "sport": "football",
@@ -4480,7 +4480,7 @@
       "form": 0.0,
       "offense": 0.5,
       "defense": 1.5,
-      "strength_index": -0.12
+      "strength_index": -1.213
     },
     {
       "sport": "football",
@@ -4491,7 +4491,7 @@
       "form": 0.0,
       "offense": 1.0,
       "defense": 3.0,
-      "strength_index": -0.752
+      "strength_index": -2.102
     },
     {
       "sport": "football",
@@ -4502,7 +4502,7 @@
       "form": 0.833,
       "offense": 2.333,
       "defense": 1.333,
-      "strength_index": 4.678
+      "strength_index": 2.041
     },
     {
       "sport": "football",
@@ -4513,7 +4513,7 @@
       "form": 0.5,
       "offense": 2.0,
       "defense": 2.0,
-      "strength_index": 2.607
+      "strength_index": 0.505
     },
     {
       "sport": "football",
@@ -4524,7 +4524,7 @@
       "form": 0.5,
       "offense": 1.5,
       "defense": 1.5,
-      "strength_index": 2.493
+      "strength_index": 0.495
     },
     {
       "sport": "football",
@@ -4535,7 +4535,7 @@
       "form": 0.5,
       "offense": 1.0,
       "defense": 1.0,
-      "strength_index": 2.349
+      "strength_index": 0.466
     },
     {
       "sport": "football",
@@ -4546,7 +4546,7 @@
       "form": 0.25,
       "offense": 1.0,
       "defense": 2.0,
-      "strength_index": 0.775
+      "strength_index": -0.833
     },
     {
       "sport": "football",
@@ -4557,7 +4557,7 @@
       "form": 0.0,
       "offense": 0.0,
       "defense": 1.0,
-      "strength_index": -0.036
+      "strength_index": -1.09
     },
     {
       "sport": "football",
@@ -4568,7 +4568,7 @@
       "form": 1.0,
       "offense": 2.0,
       "defense": 1.0,
-      "strength_index": 4.836
+      "strength_index": 2.09
     },
     {
       "sport": "football",
@@ -4579,7 +4579,7 @@
       "form": 1.0,
       "offense": 2.0,
       "defense": 1.0,
-      "strength_index": 4.836
+      "strength_index": 2.09
     },
     {
       "sport": "football",
@@ -4590,7 +4590,7 @@
       "form": 1.0,
       "offense": 1.0,
       "defense": 0.0,
-      "strength_index": 4.636
+      "strength_index": 2.09
     },
     {
       "sport": "football",
@@ -4601,7 +4601,7 @@
       "form": 0.75,
       "offense": 2.5,
       "defense": 1.5,
-      "strength_index": 4.367
+      "strength_index": 1.862
     },
     {
       "sport": "football",
@@ -4612,7 +4612,7 @@
       "form": 0.5,
       "offense": 1.5,
       "defense": 1.5,
-      "strength_index": 2.496
+      "strength_index": 0.497
     },
     {
       "sport": "football",
@@ -4623,7 +4623,7 @@
       "form": 0.25,
       "offense": 1.0,
       "defense": 1.5,
-      "strength_index": 1.197
+      "strength_index": -0.352
     },
     {
       "sport": "football",
@@ -4634,7 +4634,7 @@
       "form": 0.0,
       "offense": 0.0,
       "defense": 1.0,
-      "strength_index": -0.036
+      "strength_index": -1.09
     },
     {
       "sport": "football",
@@ -4645,18 +4645,7 @@
       "form": 0.0,
       "offense": 1.0,
       "defense": 2.5,
-      "strength_index": -0.431
-    },
-    {
-      "sport": "nba",
-      "competition": "nba",
-      "competition_label": "NBA",
-      "team": "Denver Nuggets",
-      "rating": 1664.9,
-      "form": 1.0,
-      "offense": 128.786,
-      "defense": 118.214,
-      "strength_index": 5.97
+      "strength_index": -1.687
     },
     {
       "sport": "nba",
@@ -4667,7 +4656,18 @@
       "form": 0.6,
       "offense": 124.267,
       "defense": 110.333,
-      "strength_index": 5.487
+      "strength_index": 0.72
+    },
+    {
+      "sport": "nba",
+      "competition": "nba",
+      "competition_label": "NBA",
+      "team": "Denver Nuggets",
+      "rating": 1664.9,
+      "form": 1.0,
+      "offense": 128.786,
+      "defense": 118.214,
+      "strength_index": 0.657
     },
     {
       "sport": "nba",
@@ -4678,18 +4678,7 @@
       "form": 0.8,
       "offense": 119.438,
       "defense": 109.562,
-      "strength_index": 5.222
-    },
-    {
-      "sport": "nba",
-      "competition": "nba",
-      "competition_label": "NBA",
-      "team": "Boston Celtics",
-      "rating": 1629.66,
-      "form": 0.8,
-      "offense": 117.6,
-      "defense": 107.867,
-      "strength_index": 5.113
+      "strength_index": 0.618
     },
     {
       "sport": "nba",
@@ -4700,7 +4689,18 @@
       "form": 0.6,
       "offense": 121.067,
       "defense": 108.333,
-      "strength_index": 5.03
+      "strength_index": 0.601
+    },
+    {
+      "sport": "nba",
+      "competition": "nba",
+      "competition_label": "NBA",
+      "team": "Boston Celtics",
+      "rating": 1629.66,
+      "form": 0.8,
+      "offense": 117.6,
+      "defense": 107.867,
+      "strength_index": 0.557
     },
     {
       "sport": "nba",
@@ -4711,7 +4711,7 @@
       "form": 0.6,
       "offense": 118.429,
       "defense": 105.643,
-      "strength_index": 4.736
+      "strength_index": 0.475
     },
     {
       "sport": "nba",
@@ -4722,7 +4722,7 @@
       "form": 0.8,
       "offense": 119.75,
       "defense": 110.438,
-      "strength_index": 4.625
+      "strength_index": 0.446
     },
     {
       "sport": "nba",
@@ -4733,7 +4733,7 @@
       "form": 0.6,
       "offense": 116.467,
       "defense": 107.133,
-      "strength_index": 4.21
+      "strength_index": 0.406
     }
   ],
   "top_picks": [
@@ -4743,46 +4743,8 @@
       "competition": "nba",
       "competition_label": "NBA",
       "mode": "live",
-      "favorite": "Denver Nuggets",
-      "favorite_prob": 0.949,
-      "confidence_bucket": "alta",
-      "date": "2026-04-18T19:30Z",
-      "home_abbr": "DEN",
-      "away_abbr": "MIN",
-      "home_metrics": {
-        "rating": 1664.9,
-        "form": 1.0,
-        "offense": 128.786,
-        "defense": 118.214,
-        "strength_index": 5.97,
-        "net": 10.572
-      },
-      "away_metrics": {
-        "rating": 1530.9,
-        "form": 0.6,
-        "offense": 114.933,
-        "defense": 112.4,
-        "strength_index": 2.826,
-        "net": 2.533
-      },
-      "home_team": "Denver Nuggets",
-      "away_team": "Minnesota Timberwolves",
-      "home_win_prob": 0.949,
-      "draw_prob": 0.0,
-      "away_win_prob": 0.051,
-      "expected_home_score": 123.6,
-      "expected_away_score": 116.6,
-      "confidence": 0.97,
-      "analysis_text": "Denver Nuggets proyecta ventaja clara con 95% de probabilidad y confianza 97%."
-    },
-    {
-      "sport": "nba",
-      "sport_label": "NBA",
-      "competition": "nba",
-      "competition_label": "NBA",
-      "mode": "live",
       "favorite": "Charlotte Hornets",
-      "favorite_prob": 0.936,
+      "favorite_prob": 0.857,
       "confidence_bucket": "alta",
       "date": "2026-04-14T23:30Z",
       "home_abbr": "CHA",
@@ -4792,7 +4754,7 @@
         "form": 0.6,
         "offense": 118.429,
         "defense": 105.643,
-        "strength_index": 4.736,
+        "strength_index": 0.475,
         "net": 12.786
       },
       "away_metrics": {
@@ -4800,18 +4762,56 @@
         "form": 0.6,
         "offense": 123.071,
         "defense": 127.929,
-        "strength_index": 1.293,
+        "strength_index": -0.242,
         "net": -4.858
       },
       "home_team": "Charlotte Hornets",
       "away_team": "Miami Heat",
-      "home_win_prob": 0.936,
+      "home_win_prob": 0.857,
       "draw_prob": 0.0,
-      "away_win_prob": 0.064,
-      "expected_home_score": 126.2,
-      "expected_away_score": 114.4,
-      "confidence": 0.97,
-      "analysis_text": "Charlotte Hornets proyecta ventaja clara con 94% de probabilidad y confianza 97%."
+      "away_win_prob": 0.143,
+      "expected_home_score": 123.8,
+      "expected_away_score": 115.1,
+      "confidence": 0.98,
+      "analysis_text": "Charlotte Hornets proyecta ventaja clara con 86% de probabilidad y confianza 98%."
+    },
+    {
+      "sport": "nba",
+      "sport_label": "NBA",
+      "competition": "nba",
+      "competition_label": "NBA",
+      "mode": "live",
+      "favorite": "Denver Nuggets",
+      "favorite_prob": 0.816,
+      "confidence_bucket": "alta",
+      "date": "2026-04-18T19:30Z",
+      "home_abbr": "DEN",
+      "away_abbr": "MIN",
+      "home_metrics": {
+        "rating": 1664.9,
+        "form": 1.0,
+        "offense": 128.786,
+        "defense": 118.214,
+        "strength_index": 0.657,
+        "net": 10.572
+      },
+      "away_metrics": {
+        "rating": 1530.9,
+        "form": 0.6,
+        "offense": 114.933,
+        "defense": 112.4,
+        "strength_index": 0.093,
+        "net": 2.533
+      },
+      "home_team": "Denver Nuggets",
+      "away_team": "Minnesota Timberwolves",
+      "home_win_prob": 0.816,
+      "draw_prob": 0.0,
+      "away_win_prob": 0.184,
+      "expected_home_score": 121.9,
+      "expected_away_score": 116.6,
+      "confidence": 0.98,
+      "analysis_text": "Denver Nuggets proyecta ventaja clara con 82% de probabilidad y confianza 98%."
     },
     {
       "sport": "nba",
@@ -4820,7 +4820,7 @@
       "competition_label": "NBA",
       "mode": "live",
       "favorite": "LA Clippers",
-      "favorite_prob": 0.936,
+      "favorite_prob": 0.814,
       "confidence_bucket": "alta",
       "date": "2026-04-16T02:00Z",
       "home_abbr": "LAC",
@@ -4830,7 +4830,7 @@
         "form": 0.6,
         "offense": 115.267,
         "defense": 112.867,
-        "strength_index": 2.74,
+        "strength_index": 0.069,
         "net": 2.4
       },
       "away_metrics": {
@@ -4838,128 +4838,126 @@
         "form": 0.2,
         "offense": 112.062,
         "defense": 118.25,
-        "strength_index": -0.243,
+        "strength_index": -0.488,
         "net": -6.188
       },
       "home_team": "LA Clippers",
       "away_team": "Golden State Warriors",
-      "home_win_prob": 0.936,
+      "home_win_prob": 0.814,
       "draw_prob": 0.0,
-      "away_win_prob": 0.064,
-      "expected_home_score": 119.8,
-      "expected_away_score": 112.5,
-      "confidence": 0.97,
-      "analysis_text": "LA Clippers proyecta ventaja clara con 94% de probabilidad y confianza 97%."
-    },
-    {
-      "sport": "nba",
-      "sport_label": "NBA",
-      "competition": "nba",
-      "competition_label": "NBA",
-      "mode": "live",
-      "favorite": "Cleveland Cavaliers",
-      "favorite_prob": 0.737,
-      "confidence_bucket": "alta",
-      "date": "2026-04-18T17:00Z",
-      "home_abbr": "CLE",
-      "away_abbr": "TOR",
-      "home_metrics": {
-        "rating": 1564.65,
-        "form": 0.8,
-        "offense": 121.533,
-        "defense": 118.867,
-        "strength_index": 3.58,
-        "net": 2.666
-      },
-      "away_metrics": {
-        "rating": 1541.07,
-        "form": 0.6,
-        "offense": 119.125,
-        "defense": 111.25,
-        "strength_index": 3.595,
-        "net": 7.875
-      },
-      "home_team": "Cleveland Cavaliers",
-      "away_team": "Toronto Raptors",
-      "home_win_prob": 0.737,
-      "draw_prob": 0.0,
-      "away_win_prob": 0.263,
-      "expected_home_score": 119.4,
-      "expected_away_score": 119.0,
-      "confidence": 0.97,
-      "analysis_text": "Cleveland Cavaliers proyecta ventaja clara con 74% de probabilidad y confianza 97%."
+      "away_win_prob": 0.186,
+      "expected_home_score": 119.3,
+      "expected_away_score": 113.5,
+      "confidence": 0.98,
+      "analysis_text": "LA Clippers proyecta ventaja clara con 81% de probabilidad y confianza 98%."
     },
     {
       "sport": "football",
       "sport_label": "Fútbol",
-      "competition": "la_liga",
-      "competition_label": "La Liga",
+      "competition": "premier_league",
+      "competition_label": "Premier League",
       "mode": "live",
-      "favorite": "Real Madrid",
-      "favorite_prob": 0.757,
+      "favorite": "Manchester United",
+      "favorite_prob": 0.931,
       "confidence_bucket": "alta",
-      "date": "2026-04-21T19:30Z",
-      "home_abbr": "RMA",
-      "away_abbr": "ALA",
+      "date": "2026-04-18T19:00Z",
+      "home_abbr": "CHE",
+      "away_abbr": "MAN",
       "home_metrics": {
-        "rating": 1511.37,
-        "form": 0.75,
-        "offense": 2.0,
-        "defense": 1.5,
-        "strength_index": 3.764
-      },
-      "away_metrics": {
-        "rating": 1500.0,
+        "rating": 1464.66,
         "form": 0.0,
-        "offense": 0.0,
-        "defense": 0.0,
-        "strength_index": 0.0
+        "offense": 0.5,
+        "defense": 2.5,
+        "strength_index": -2.236
       },
-      "home_team": "Real Madrid",
-      "away_team": "Alavés",
-      "home_win_prob": 0.757,
-      "draw_prob": 0.13,
-      "away_win_prob": 0.112,
-      "expected_home_score": 1.26,
-      "expected_away_score": 0.75,
-      "confidence": 0.95,
-      "analysis_text": "Real Madrid parte como favorito con 76% de probabilidad estimada y confianza 95%."
+      "away_metrics": {
+        "rating": 1514.28,
+        "form": 1.0,
+        "offense": 2.0,
+        "defense": 0.0,
+        "strength_index": 3.095
+      },
+      "home_team": "Chelsea",
+      "away_team": "Manchester United",
+      "home_win_prob": 0.013,
+      "draw_prob": 0.056,
+      "away_win_prob": 0.931,
+      "expected_home_score": 0.3,
+      "expected_away_score": 3.51,
+      "confidence": 0.97,
+      "analysis_text": "Manchester United parte como favorito con 93% de probabilidad estimada y confianza 97%."
     },
     {
       "sport": "football",
       "sport_label": "Fútbol",
-      "competition": "bundesliga",
-      "competition_label": "Bundesliga",
+      "competition": "serie_a",
+      "competition_label": "Serie A",
       "mode": "live",
-      "favorite": "Bayer Leverkusen",
-      "favorite_prob": 0.715,
+      "favorite": "Napoli",
+      "favorite_prob": 0.857,
       "confidence_bucket": "alta",
-      "date": "2026-04-18T13:30Z",
-      "home_abbr": "B04",
-      "away_abbr": "FCA",
+      "date": "2026-04-18T16:00Z",
+      "home_abbr": "NAP",
+      "away_abbr": "LAZ",
       "home_metrics": {
-        "rating": 1513.65,
+        "rating": 1516.23,
         "form": 0.75,
         "offense": 1.5,
-        "defense": 0.5,
-        "strength_index": 4.137
+        "defense": 1.0,
+        "strength_index": 1.358
       },
       "away_metrics": {
-        "rating": 1500.0,
+        "rating": 1484.77,
         "form": 0.0,
-        "offense": 0.0,
-        "defense": 0.0,
-        "strength_index": 0.0
+        "offense": 1.0,
+        "defense": 3.0,
+        "strength_index": -2.102
       },
-      "home_team": "Bayer Leverkusen",
-      "away_team": "FC Augsburg",
-      "home_win_prob": 0.715,
-      "draw_prob": 0.143,
-      "away_win_prob": 0.142,
-      "expected_home_score": 1.01,
-      "expected_away_score": 0.3,
-      "confidence": 0.95,
-      "analysis_text": "Bayer Leverkusen parte como favorito con 72% de probabilidad estimada y confianza 95%."
+      "home_team": "Napoli",
+      "away_team": "Lazio",
+      "home_win_prob": 0.857,
+      "draw_prob": 0.1,
+      "away_win_prob": 0.042,
+      "expected_home_score": 3.06,
+      "expected_away_score": 0.56,
+      "confidence": 0.97,
+      "analysis_text": "Napoli parte como favorito con 86% de probabilidad estimada y confianza 97%."
+    },
+    {
+      "sport": "football",
+      "sport_label": "Fútbol",
+      "competition": "champions_league",
+      "competition_label": "Champions League",
+      "mode": "live",
+      "favorite": "Real Madrid",
+      "favorite_prob": 0.702,
+      "confidence_bucket": "alta",
+      "date": "2026-04-15T19:00Z",
+      "home_abbr": "MUN",
+      "away_abbr": "RMA",
+      "home_metrics": {
+        "rating": 1484.68,
+        "form": 0.25,
+        "offense": 1.0,
+        "defense": 1.5,
+        "strength_index": -0.352
+      },
+      "away_metrics": {
+        "rating": 1513.57,
+        "form": 1.0,
+        "offense": 2.0,
+        "defense": 1.0,
+        "strength_index": 2.09
+      },
+      "home_team": "Bayern Munich",
+      "away_team": "Real Madrid",
+      "home_win_prob": 0.122,
+      "draw_prob": 0.176,
+      "away_win_prob": 0.702,
+      "expected_home_score": 0.86,
+      "expected_away_score": 2.34,
+      "confidence": 0.97,
+      "analysis_text": "Real Madrid parte como favorito con 70% de probabilidad estimada y confianza 97%."
     }
   ],
   "summary": {
@@ -4967,7 +4965,7 @@
     "football_matches": 40,
     "nba_games": 8,
     "competitions": 7,
-    "updated_at": "2026-04-14T03:30:24.197831+00:00",
+    "updated_at": "2026-04-14T03:43:05.116780+00:00",
     "top_picks": 6,
     "mode": "live",
     "sports": 2
