@@ -486,6 +486,10 @@ def render_dashboard_html(payload: dict) -> str:
         return matchesQuery && matchesSport && matchesCompetition && matchesConfidence && matchesFavorite;
       });
     }
+    function metricWidth(part, total) {
+      const safeTotal = total > 0 ? total : 1;
+      return Math.max(8, Math.min(92, (part / safeTotal) * 100));
+    }
     function renderMatches() {
       const matches = filterMatches();
       matchCounter.textContent = matches.length;
@@ -494,6 +498,21 @@ def render_dashboard_html(payload: dict) -> str:
         const middle = item.sport === 'football'
           ? `<div class="odd"><span>Empate</span><strong>${formatPct(item.draw_prob)}</strong></div>`
           : `<div class="odd"><span>Confianza</span><strong>${formatPct(item.confidence)}</strong></div>`;
+        const homeRating = item.home_metrics.rating || 1500;
+        const awayRating = item.away_metrics.rating || 1500;
+        const homeForm = (item.home_metrics.form || 0) + 1;
+        const awayForm = (item.away_metrics.form || 0) + 1;
+        const homeOff = item.home_metrics.offense || 0.01;
+        const awayOff = item.away_metrics.offense || 0.01;
+        const homeDef = item.home_metrics.defense || 0.01;
+        const awayDef = item.away_metrics.defense || 0.01;
+        const homeNet = (item.home_metrics.net || 0) + 10;
+        const awayNet = (item.away_metrics.net || 0) + 10;
+        const defensivePart = item.sport === 'nba' ? metricWidth(homeNet, homeNet + awayNet) : metricWidth(awayDef, homeDef + awayDef);
+        const defensiveLabel = item.sport === 'nba'
+          ? `${(item.home_metrics.net || 0).toFixed(2)} vs ${(item.away_metrics.net || 0).toFixed(2)}`
+          : `${homeDef.toFixed(2)} vs ${awayDef.toFixed(2)}`;
+        const defensiveTitle = item.sport === 'nba' ? 'Net rating simplificado' : 'Solidez defensiva';
         return `
           <article class="panel match-card">
             <div class="match-head">
@@ -526,20 +545,20 @@ def render_dashboard_html(payload: dict) -> str:
               </div>
               <div class="metric-bars">
                 <div class="metric-bar">
-                  <div class="metric-bar-head"><span>Elo comparado</span><span>${(item.home_metrics.rating || 1500).toFixed(1)} vs ${(item.away_metrics.rating || 1500).toFixed(1)}</span></div>
-                  <div class="metric-track"><div class="metric-fill" style="width:${Math.max(8, Math.min(92, ((item.home_metrics.rating || 1500) / ((item.home_metrics.rating || 1500) + (item.away_metrics.rating || 1500))) * 100))}%"></div></div>
+                  <div class="metric-bar-head"><span>Elo comparado</span><span>${homeRating.toFixed(1)} vs ${awayRating.toFixed(1)}</span></div>
+                  <div class="metric-track"><div class="metric-fill" style="width:${metricWidth(homeRating, homeRating + awayRating)}%"></div></div>
                 </div>
                 <div class="metric-bar">
-                  <div class="metric-bar-head"><span>Forma reciente</span><span>${((item.home_metrics.form || 0)).toFixed(3)} vs ${((item.away_metrics.form || 0)).toFixed(3)}</span></div>
-                  <div class="metric-track"><div class="metric-fill" style="width:${Math.max(8, Math.min(92, ((((item.home_metrics.form || 0)+1) / (((item.home_metrics.form || 0)+1) + ((item.away_metrics.form || 0)+1))) * 100))}%"></div></div>
+                  <div class="metric-bar-head"><span>Forma reciente</span><span>${(item.home_metrics.form || 0).toFixed(3)} vs ${(item.away_metrics.form || 0).toFixed(3)}</span></div>
+                  <div class="metric-track"><div class="metric-fill" style="width:${metricWidth(homeForm, homeForm + awayForm)}%"></div></div>
                 </div>
                 <div class="metric-bar">
-                  <div class="metric-bar-head"><span>Ataque</span><span>${((item.home_metrics.offense || 0)).toFixed(2)} vs ${((item.away_metrics.offense || 0)).toFixed(2)}</span></div>
-                  <div class="metric-track"><div class="metric-fill" style="width:${Math.max(8, Math.min(92, (((item.home_metrics.offense || 0.01) / ((item.home_metrics.offense || 0.01) + (item.away_metrics.offense || 0.01))) * 100))}%"></div></div>
+                  <div class="metric-bar-head"><span>Ataque</span><span>${homeOff.toFixed(2)} vs ${awayOff.toFixed(2)}</span></div>
+                  <div class="metric-track"><div class="metric-fill" style="width:${metricWidth(homeOff, homeOff + awayOff)}%"></div></div>
                 </div>
                 <div class="metric-bar">
-                  <div class="metric-bar-head"><span>${item.sport === 'nba' ? 'Net rating simplificado' : 'Solidez defensiva'}</span><span>${item.sport === 'nba' ? ((item.home_metrics.net || 0)).toFixed(2) + ' vs ' + ((item.away_metrics.net || 0)).toFixed(2) : ((item.home_metrics.defense || 0)).toFixed(2) + ' vs ' + ((item.away_metrics.defense || 0)).toFixed(2)}</span></div>
-                  <div class="metric-track"><div class="metric-fill" style="width:${item.sport === 'nba' ? Math.max(8, Math.min(92, ((((item.home_metrics.net || 0)+10) / (((item.home_metrics.net || 0)+10) + ((item.away_metrics.net || 0)+10))) * 100)) : Math.max(8, Math.min(92, (((item.away_metrics.defense || 0.01) / ((item.home_metrics.defense || 0.01) + (item.away_metrics.defense || 0.01))) * 100))}%"></div></div>
+                  <div class="metric-bar-head"><span>${defensiveTitle}</span><span>${defensiveLabel}</span></div>
+                  <div class="metric-track"><div class="metric-fill" style="width:${defensivePart}%"></div></div>
                 </div>
               </div>
             </details>
